@@ -1,0 +1,487 @@
+{
+  "date": "2026-11-29",
+  "status": "qa_failed",
+  "started_at": "2026-11-29T01:26:32+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-11-29T01:26:32+09:00",
+      "note": "",
+      "seconds": 31.1
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-11-29T01:27:03+09:00",
+      "note": "",
+      "seconds": 19.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-11-29T01:27:23+09:00",
+      "note": "",
+      "seconds": 26.9
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-11-29T01:27:50+09:00",
+      "note": "",
+      "seconds": 35.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-11-29T01:28:25+09:00",
+      "note": "1차",
+      "seconds": 24.5
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-11-29T01:28:50+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 38.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-11-29T01:29:28+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 30.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-11-29T01:29:58+09:00",
+      "note": "2차",
+      "seconds": 26.4
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-11-29T01:30:25+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 24.8
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-11-29T01:30:50+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 65.5
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-11-29T01:31:55+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 33.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-11-29T01:32:29+09:00",
+      "note": "3차",
+      "seconds": 21.4
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 55,
+        "clarity": 55,
+        "visual": 52,
+        "subtitle": 75,
+        "safety": 72
+      },
+      "overall": 59,
+      "pass": false,
+      "issues": [
+        "첫 프레임(0.6초) 이미지에 깨진 글자가 있음: 가격표는 'POLLON', 간판은 '5ILD'. 훅 구간에서 가장 눈에 띄고 품질이 떨어져 보임. 장면 4 배경에도 'FULE'이라는 이상한 글자가 있음.",
+        "장면 2의 여우 유니폼에 나이키 로고가 보임. 실제 브랜드 로고라 저작권·상표 위험이 있으니 제거하거나 로고 없는 유니폼으로 바꿔야 함.",
+        "설명란에 '30초에 풀었습니다'라고 썼지만 실제 길이는 52.3초라 서로 맞지 않음. 쇼츠 호흡에도 길고, 장면당 약 8.7초라 늘어짐.",
+        "훅과 장면 1에서 '640억 공격수'가 누구인지 밝히지 않음. 선수 이름(지르크지)은 장면 4에서야 나오고, 래시포드를 다루는 장면 3에서도 640억 선수와 같은 사람인지 다른 사람인지 헷갈림. 흐름이 불명확함.",
+        "장면 3의 사자 캐릭터와 장면 4의 코모/나폴리 동물 캐릭터가 누구를 가리키는지 시청자가 알기 어려움. 이미지와 내용의 연결이 약함.",
+        "드립이 '중고 장터', '지갑이 바쁘네요' 정도로 평범하고 반전이 없음. 뉴스 요약 톤에 가까워서 끝까지 볼 이유가 약함. 문장도 '~대요', '~나와요'처럼 전언 위주임.",
+        "숫자 검산: 640억 원은 약 4,000만 유로(1유로≈1,600원 기준 4,000만×1,600=640억)로 보면 말이 되고, 주급 6억 원은 약 30만 파운드 수준(1파운드≈2,000원 기준 30만×2,000=6억)이라 대략 말이 됨. 다만 이 환율과 금액이 맞는지는 확인 필요.",
+        "확인 필요: '코모가 맨유에 1대4로 이겼다'는 내용, '코모가 겨울에 지르크지를 노린다'는 내용, '나폴리도 관심'이라는 내용, 래시포드의 현재 소속과 주급, 매각설의 출처. 출처 없이 이적설을 단정적으로 전하면 허위 사실이 될 수 있음. 일단 '~설', '보도' 표기를 분명히 해야 함.",
+        "자막이 캐릭터 몸을 일부 가림(장면 2에서는 여우의 다리와 손 위에 걸침). 상단 제목 박스와 하단 자막이 같은 말을 반복해 화면이 복잡함. 읽기에는 무난함."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 장면 1 이미지를 다시 생성하세요. 가격표와 간판에 글자가 들어가지 않도록 프롬프트에 'no text, no letters, no logos'를 넣고, 가격표는 빈 태그나 숫자 없는 아이콘으로 바꾸세요. 장면 4의 배경 간판 글자(FULE)도 같은 방식으로 지우세요. 2) 장면 2의 유니폼은 'plain red jersey, no logo, no brand mark'로 다시 생성해 나이키 로고를 없애세요. 3) 장면 3의 사자 캐릭터는 래시포드를 암시하도록 간단한 상징(예: 10번 등번호나 주급 그래프)을 넣되 실존 인물의 얼굴이나 실제 구단 엠블럼은 피하세요. 4) 자막 위치는 인물 얼굴과 몸 중심을 가리지 않게 약간 아래로 내리세요. 개선 제안(planner 참고): 훅에 선수 이름(지르크지)을 바로 넣어 '640억 지르크지, 선발 나오자마자 방출설?'로 바꾸고, 전체 길이를 30~35초로 줄이며, 이적설이라는 점과 출처를 분명히 하세요. 마지막에 반전 드립을 하나 더 넣으면 좋습니다."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 55,
+        "hook": 55,
+        "clarity": 60,
+        "visual": 68,
+        "subtitle": 65,
+        "safety": 80
+      },
+      "overall": 62,
+      "pass": false,
+      "issues": [
+        "훅이 약함: '640억짜리 공격수'라고만 하고 선수 이름(지르크지)을 첫 문장에서 밝히지 않아 누구 얘기인지 알 수 없음. 첫 장면 자막 '선발하자마자?'도 맥락 없이 던져짐. 지르크지는 4번째 장면에서야 나옴.",
+        "도입부에 '검색량 터진 이유가 있습니다'라는 상투적 멘트가 먼저 나와 핵심(방출설)이 늦게 나옴.",
+        "재미 부족: 전체가 이적설을 나열하는 뉴스 요약 톤임. 반전이 없고 드립은 '중고 장터', '지갑이 바쁘네요' 정도뿐임. 마지막 댓글 유도만 있음.",
+        "명확성: 래시포드가 현재 맨유 소속인지 임대 중인지 설명이 없음. '래시포드 매각 가능성'과 640억 공격수 이야기가 이어지지 않아 흐름이 끊김. 래시포드가 29세라는 점이 왜 중요한지도 설명이 없음.",
+        "숫자 검산: 640억 원은 약 3,500만 파운드 안팎으로 지르크지 이적료 규모와 대체로 맞음. 주급 6억 원은 약 30만 파운드 수준으로 래시포드 주급과 대체로 맞음. 단위(억)에 큰 오류는 없어 보임. 다만 두 금액 모두 환율 기준이 없어 확인 필요.",
+        "'맨유한테 1대4로 이겼던 코모' 경기 결과는 사실 여부 확인 필요. 코모·나폴리의 지르크지 관심설은 출처가 없고 '~라는 말이 나와요'로만 처리돼 있음. 루머 단정은 피했으나 출처 표기가 필요함.",
+        "길이: 측정 결과 52.3초인데 설명란에는 '30초에 풀었습니다'라고 적혀 있어 불일치. 6장면 내용에 비해 호흡이 늘어져 이탈 위험이 있음.",
+        "자막: 화면 중앙~하단 자막이 캐릭터 몸통과 다리(여우 몸통, 사자·당나귀 하단, 악마 하단)를 가림. 상단 검은 박스 자막과 하단 내레이션 자막이 이중으로 떠서 시선이 분산됨.",
+        "비주얼: 이미지가 세로 화면을 다 채우지 못해 위아래가 블러 처리된 빈 띠로 남음. 마지막 장면(f3)은 악마 머리만 떠 있고 꼬리가 길 위에 떠 있는 듯 보여 구도가 어색함. 장면 3(래시포드)의 등번호 10 사자는 이번 프레임에서 확인하지 못함.",
+        "이미지와 내용의 연결: 여우, 사자, 당나귀 같은 동물 캐릭터가 실제 선수·구단과 직접 연결되지 않아 정보 전달력이 낮음. 장면 1의 빈 가격표도 640억이라는 숫자를 보여주지 못함."
+      ],
+      "retry_target": "planner",
+      "feedback": "(1) 첫 문장에 선수 이름과 반전을 바로 넣으세요. 예: '640억 주고 데려온 지르크지, 선발로 뛰자마자 \"대체자 구하면 팔겠다\"는 말이 나왔습니다.' '검색량 터진 이유' 같은 군더더기 도입은 삭제하세요. (2) 이적설 나열 대신 하나의 비유로 끌고 가세요. 예: '자리 맡아놓고 짐 싸라는 상황'을 중심으로 각 장면 끝에 한 줄 드립을 넣고, 마지막에 반전 한 번을 두세요. (3) 래시포드가 현재 어떤 상태인지(소속, 임대 여부)를 한 문장으로 명확히 하세요. 코모 1대4 경기 결과는 사실 확인 후 쓰고, 확인이 안 되면 빼세요. 루머는 '~라는 보도' 식으로 출처 성격을 밝히세요. (4) 대본을 줄여 30초 안팎으로 맞추거나, 길게 갈 거라면 설명란의 '30초' 문구를 고치세요. (5) 금액은 환율 기준을 밝히거나 '약'을 붙이세요. (6) 이미지 프롬프트는 640억, 주급 6억 같은 숫자를 소품으로 보여주고, 캐릭터가 화면 하단 자막 영역을 비우도록 상단 구도를 더 확실히 지정하세요. 상단 박스 자막과 하단 자막이 중복되지 않게 하나로 정리하는 것도 이펙터와 협의하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 60,
+        "hook": 55,
+        "clarity": 50,
+        "visual": 70,
+        "subtitle": 78,
+        "safety": 78
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "훅과 제목이 '640억 공격수'라고만 하고 선수 이름을 밝히지 않아 첫 3초에 궁금증을 끌 구체성이 약하다. 장면 4에서야 '지르크지'가 나와서 앞의 '640억 공격수'와 같은 선수인지 다른 선수인지 헷갈린다. '여기에 ~말까지 나옵니다'라는 연결도 다른 선수 이야기처럼 들린다.",
+        "금액 환산은 확인 필요. 640억 원이 어느 선수의 이적료인지 대본에 근거가 없다. 래시포드 주급 6억 원도 환산 기준(파운드 환율)이 없다. 장면 3은 '주급 6억 래시포드'라고 하고 장면 1은 '640억'이라고 해서 단위가 섞여 있다.",
+        "실제 영상 길이는 50.8초인데 description은 '30초 안팎'이라고 쓰고 있다. 쇼츠로는 길고 정보가 반복된다. 장면 2, 3, 4가 모두 '짐 싸라'는 같은 농담이라 후반부 리듬이 처진다.",
+        "'반전'이라고 한 장면 5의 이삿짐센터 드립은 앞 장면의 짐 싸기 은유를 그대로 반복해서 반전 효과가 약하다. 정보 나열 위주라 웃음 포인트가 하나뿐이다.",
+        "장면 5 이미지의 모자 글자가 'EMIR' 같은 의미 없는 글자로 깨져 있다. 장면 2의 여우는 손과 장갑 표현이 어색하다. 장면 4의 두 캐릭터는 카운터 앞에 나란히 서 있어서 '줄 서는 중'이라는 설명과 맞지 않는다.",
+        "장면 2의 자막 '싸라는 거죠'는 앞부분이 잘린 채 화면에 나왔다. 상단 검은 박스 텍스트와 하단 자막이 함께 떠서 화면이 조금 복잡하다.",
+        "이적설을 다루는 내용이라 확인 필요. 'ㅇㅇ하면 떠날 수도 있다'는 식의 보도를 인용하면서 출처 언급이 대본에 없다. description에만 '모두 보도 내용'이라는 문구가 있다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 첫 문장에 선수 이름을 넣는다. 예: '지르크지, 선발로 뛰자마자 방출설?'. 640억은 '이적료 약 640억'처럼 무엇의 금액인지 밝힌다. 환산 기준과 출처(예: 영국 매체 보도)도 대본에 한 번 넣는다. 2) 주인공이 지르크지인지 별개 선수인지 명확히 한다. 같은 선수라면 장면 4의 '여기에 ~까지' 연결을 고친다. 3) 길이를 30초 안팎으로 줄인다. '짐 싸라' 농담을 세 번 반복하지 말고 장면 2~4를 두 장면으로 합친다. 4) 이삿짐센터 은유를 진짜 반전으로 바꾼다. 예를 들어 영입 소식은 하나도 없는데 박스 값만 오른다는 식의 마지막 한 방을 넣는다. 5) 마지막 질문형 CTA는 유지한다. 6) 이미지 재작업 시 모자 글자를 빼고, 장면 4는 '줄'이 보이도록 프롬프트를 고친다."
+    }
+  ],
+  "marketer": {
+    "summary": "11월 28일 밤 맨유 홈경기(브렌트포드전)가 전 세계 검색어를 싹쓸이한 날. 전반 0-1 끌려가는 맨유, 포체티노 홈 데뷔 부상 걱정, 뮤엠보·쿠냐 제외 논란에 뮌헨의 김민재 선발, 블랙프라이데이 TV 특가까지 겹쳤다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "맨유",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "맨유 1-4 대파했던 이탈리아 코모, 겨울에 지르크지 영입에 관심…“나폴리도 영입 추진”",
+          "'드디어 선발 기회 잡았는데' 맨체스터 유나이티드 640억 공격수 끝내 방출 고려!…\"대체자 구하면 떠날 가능성 있다\"",
+          "맨유도 이제는 포기하나! 어느덧 29세…'주급 6억' 래시포드 \"매각 가능성 열어둬\""
+        ],
+        "topic": "맨유 640억 공격수 방출설, 래시포드 '주급 6억' 매각 가능성까지 — 맨유 이적시장 난장판 30초 정리",
+        "why_now": "뉴스 제목: '맨체스터 유나이티드 640억 공격수 끝내 방출 고려', '래시포드 주급 6억, 매각 가능성 열어둬', '맨유 1-4 대파했던 코모, 지르크지 영입 관심'",
+        "angle": "'이게 왜 난리냐면' 형식. 640억 원, 주급 6억 원을 일상 물건(치킨 몇 마리, 월급 몇 년치)으로 환산하는 숫자 충격 비교 + 선발 기회 잡자마자 방출설이 나오는 반전 드립",
+        "target": "20~40대 프리미어리그 팬, 이적시장 눈팅족",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "선수 개인 비방 없이 이적설/금액 중심으로만 다룰 것. 이적설은 '보도에 따르면'으로 표기"
+      },
+      {
+        "rank": 2,
+        "keyword": "리즈 유나이티드 대 코번트리",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "Pochettino faces injury concerns ahead of Manchester United home debut",
+          "Premier League: Brentford two up at Man Utd, Leeds lead Coventry",
+          "Why Bryan Mbeumo and Matheus Cunha have been dropped for Man Utd vs Brentford"
+        ],
+        "topic": "리즈가 코번트리 앞서는 사이 맨유는 브렌트포드에 두 골 뒤졌다? 프리미어리그 토요일 밤 실시간 스코어 요약",
+        "why_now": "뉴스 제목: 'Premier League: Brentford two up at Man Utd, Leeds lead Coventry', 'Pochettino faces injury concerns ahead of Manchester United home debut'",
+        "angle": "실시간 이슈 30초 정리. 포체티노 맨유 홈 데뷔전 분위기를 '신임 감독 홈 데뷔 vs 현실' 상황극으로 연출. 뮤엠보·쿠냐 제외 이유를 궁금증 훅으로 사용",
+        "target": "프리미어리그 시청자, 맨유 팬, 하이라이트 소비층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "경기 결과는 뉴스 제목 시점(전반/중반) 기준이므로 최종 스코어는 업로드 전 반드시 확인"
+      },
+      {
+        "rank": 3,
+        "keyword": "แมนยู พบ เบรนต์ฟอร์ด",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "LIVE ดูบอลสด แมนยู พบ เบรนท์ฟอร์ด บอลวันนี้ (28 พ.ย. 69) 22.00 น. พรีเมียร์ลีก 2026-27",
+          "ถ่ายทอดสด MU vs Brentford 0-0 (ครึ่งแรก): พลาด!!! MU รอดพ้นจากความพ่ายแพ้ไปได้อย่างหวุดหวิด",
+          "\"เต้ยเป๋าตุง\" ฟันธง (28 พ.ย.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง"
+        ],
+        "topic": "태국에서도 난리! 맨유 vs 브렌트포드 해외 팬들이 실시간으로 몰려드는 이유",
+        "why_now": "뉴스 제목: '맨유 vs 브렌트포드 0-0 (전반): 패배를 아슬아슬하게 모면', 태국어 라이브 중계 페이지 다수",
+        "angle": "'전 세계가 같은 경기를 보고 있다' 컨셉. 태국·베트남·스페인 등 각국 검색어가 동시에 뜬 점을 지도/국기 편집으로 보여주는 글로벌 관심도 쇼츠",
+        "target": "축구 팬, 글로벌 트렌드에 관심 있는 10~30대",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "태국어 기사 내용을 확대 해석하지 말고 검색 트렌드 현상 위주로 다룰 것"
+      },
+      {
+        "rank": 4,
+        "keyword": "웨스트 햄 대 스토크 시티",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "West Ham: Why Scott Parker is struggling to halt the slide after inheriting a host of problems",
+          "West Ham fan's view: Hammers must undo mistakes to be successful",
+          "West Ham are in danger of becoming the next Leicester"
+        ],
+        "topic": "'다음 레스터가 될 수도' 웨스트햄, 스콧 파커 감독이 끊지 못하는 추락의 늪",
+        "why_now": "뉴스 제목: 'Why Scott Parker is struggling to halt the slide', 'West Ham are in danger of becoming the next Leicester'",
+        "angle": "'웨스트햄에 무슨 일이?' 3포인트 요약. 팬 시점 '망치 든 팬의 한숨' 상황극으로 위기 분위기를 가볍게 표현",
+        "target": "프리미어리그 중하위권 팬, 잉글랜드 축구 입문자",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "감독 개인 조롱 금지, 팀 상황 분석 중심. 스토크 시티와의 경기 결과는 제목에 없으므로 언급하지 말 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "black tv",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "I test TVs for a living. Here are the 25 best Black Friday TV deals still available",
+          "Walmart Black Friday shoppers are rushing to get massive 85-inch QLED TV under $500",
+          "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday"
+        ],
+        "topic": "블랙프라이데이 TV 특가, 85인치 QLED가 500달러 아래? 직구 전 확인할 것",
+        "why_now": "뉴스 제목: 'Walmart shoppers rushing to get 85-inch QLED TV under $500', 'Sony, LG, TCL TVs over 50 percent off'",
+        "angle": "'85인치가 500달러?' 숫자 충격 + 반전 포인트(한국 직구 시 A/S, 전압, 배송 변수 체크). 가격 비교 형식",
+        "target": "20~40대 가전 관심층, 직구족, 신혼·이사 준비층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "가격과 재고는 미국 기준 뉴스이며 한국 판매가 아님. 구매를 단정적으로 권유하지 말고 '확인 필요' 표기"
+      },
+      {
+        "rank": 6,
+        "keyword": "바이에른 뮌헨",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "바르셀로나가 흔들리는 가운데, 바이에른 뮌헨이 니콜로 트레솔디 영입 경쟁에서 앞서나가고 있다.",
+          "'1위 BVB와 승점 2점 차' 자존심 상한 바이에른, 함부르크전 김민재 선발 출전...황희찬·이재성은 벤치 대기 - 머니투데이",
+          "Nhận định trận đấu Hamburger vs Bayern Munich, 21h30 ngày 28.11: Lết qua bão chấn thương"
+        ],
+        "topic": "1위 도르트문트와 승점 2점 차, 자존심 상한 뮌헨 — 함부르크전 김민재 선발 출전",
+        "why_now": "뉴스 제목: '1위 BVB와 승점 2점 차... 함부르크전 김민재 선발 출전, 황희찬·이재성은 벤치 대기', '뮌헨이 트레솔디 영입 경쟁에서 앞서나가고 있다', '부상 폭풍을 헤쳐 나가는 중'",
+        "angle": "'코리안 리거 라인업 한눈에' 30초 정리: 김민재 선발·황희찬·이재성 벤치. 부상자 속출한 뮌헨의 승점 2점 차 추격전을 긴장감 있게 연출",
+        "target": "한국 축구 팬, 분데스리가·코리안리거 관심층",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "선수 개인 평가·비하 금지. 경기 결과는 확인 후 반영. 황희찬·이재성이 같은 경기 소속인지는 제목 표기대로만 사용"
+      },
+      {
+        "rank": 7,
+        "keyword": "쾰른 대 엘버스베르크",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "🤯 El Moorla picks up steam! Köln overrun Elversberg from the off",
+          "FC Koln vs Elversberg Confirmed Lineups",
+          "Köln vs Elversberg: German Bundesliga stats & head-to-head"
+        ],
+        "topic": "'엘 무를라 시동 걸렸다!' 쾰른, 시작부터 엘버스베르크를 몰아붙인 이유",
+        "why_now": "뉴스 제목: 'El Moorla picks up steam! Köln overrun Elversberg from the off', 'FC Koln vs Elversberg Confirmed Lineups'",
+        "angle": "분데스리가 '덜 알려진 경기' 소개. 시작부터 몰아친 장면을 '초반 폭주' 밈 스타일로 짧게 정리",
+        "target": "분데스리가 팬, 하이라이트 숏폼 소비층",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "제목 외 득점자·스코어 등 구체 사실은 확인 전까지 단정 금지"
+      },
+      {
+        "rank": 8,
+        "keyword": "man utd đấu với brentford",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Previa del partido Manchester United vs. Brentford: Un punto clave en la lucha por el título.",
+          "Bruno Fernandes vượt qua cơn ốm để đá chính cho Man United",
+          "Man Utd 0-1 Brentford (hiệp 1): Callum Wilson mở tỷ số"
+        ],
+        "topic": "브루노 페르난데스 아픈 몸 이끌고 선발! 그런데 칼럼 윌슨이 선제골 — 맨유 전반 0-1",
+        "why_now": "뉴스 제목: 'Bruno Fernandes vượt qua cơn ốm để đá chính', 'Man Utd 0-1 Brentford (hiệp 1): Callum Wilson mở tỷ số', '타이틀 경쟁의 핵심 승점 1점'",
+        "angle": "'아파도 뛴 캡틴 vs 냉정한 스코어' 대비 드라마 구성. 타이틀 경쟁 변수라는 맥락을 훅으로, 베트남 팬 반응까지 인터넷 반응 형식으로 소개",
+        "target": "맨유 팬, 스포츠 드라마 선호층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "선수 질병은 보도된 내용 이상으로 추측 금지. 스코어는 경기 진행에 따라 변동되므로 최종 결과 확인 필수"
+      },
+      {
+        "rank": 9,
+        "keyword": "파이낸셜뉴스",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [],
+        "topic": "파이낸셜뉴스 검색 급상승 — 이유 불명, 제작 보류 권장",
+        "why_now": "뉴스 제목이 제공되지 않아 검색 급증 사유를 확인할 수 없음",
+        "angle": "근거 없이 이슈를 만들 수 없으므로 우선 순위 낮음. 굳이 한다면 '오늘 왜 파이낸셜뉴스를 검색했을까?' 호기심 질문형으로 사유 확인 후 제작",
+        "target": "경제·시사 뉴스 소비층",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "사유 불명이라 사건·정치·기업 이슈일 가능성 있음. 확인 전 제작 금지"
+      },
+      {
+        "rank": 10,
+        "keyword": "맨유 경기",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "맨유 경기 오늘 몇 시? 브렌트포드전 결과 한눈에 보기",
+        "why_now": "뉴스 제목은 없으나 '맨유' 관련 검색어들이 동시 급상승, 브렌트포드전(11/28 밤) 직후 결과를 찾는 검색으로 추정",
+        "angle": "'맨유 경기 결과 15초 요약' 정보형 + 한 줄 드립. 포체티노 홈 데뷔, 뮤엠보·쿠냐 제외, 브루노 선발 등 핵심 포인트를 카드 형식으로 압축",
+        "target": "경기 결과를 놓친 맨유 팬, 하이라이트 검색층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "이 항목은 '맨유' 관련 뉴스 흐름에서 추정한 것. 최종 스코어는 업로드 전 반드시 확인"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 3,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 2000+로 가장 높고 재미 점수도 8점으로 최고. QA 피드백대로 첫 문장에 반전을 바로 넣고, 짐 싸라는 상황 하나를 비유로 끌고 갔다. 640억 공격수와 지르크지가 같은 인물인지는 제목에 없어서 연결하지 않고 따로 언급했다. 래시포드의 소속과 임대 여부도 제목에 없어 지어내지 않고 '맨유가 매각 가능성을 열어뒀다는 보도'로만 썼다. 코모 1-4 결과는 확인이 안 되어 뺐다. 금액은 환율 기준 없이 쓸 수 없어서 '약'을 붙였다. 계산은 없고 640억, 주급 6억, 29세는 제목 숫자를 그대로 쓴다. 영상 길이는 약 230자로 30초 안팎이다.",
+    "title": "맨유 640억 공격수, 선발하자마자 짐 싸라고?",
+    "hook": "선발 기회 잡자마자 방출설이 터진 약 640억 공격수가 있습니다.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, bold colors, cute characters, clean background",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "선발 기회 잡자마자 방출설이 터진 약 640억 공격수가 있습니다. 맨유 얘기예요.",
+        "on_screen_text": "선발하자마자?",
+        "image_prompt": "A shocked cartoon red devil mascot standing next to a huge towering pile of shiny gold coins and a giant gold money bag, wide eyes, dramatic spotlight, all characters and props placed in the upper half of the frame, the bottom third of the image is an empty plain green pitch, clean flat vector illustration",
+        "id_note": ""
+      },
+      {
+        "id": 2,
+        "narration": "드디어 선발로 뛰나 했더니, 대체자만 구하면 떠날 수도 있다는 보도가 나왔어요. 자리 맡아 놓고 짐 싸라는 거죠.",
+        "on_screen_text": "짐 싸세요",
+        "image_prompt": "A cute cartoon fox in a plain red football jersey sitting on a wooden bench holding a seat cushion, a big packed brown suitcase beside it, confused expression, soft blurred stadium background, fox and suitcase placed in the upper half of the frame, the bottom third of the image is empty plain floor, clean flat illustration"
+      },
+      {
+        "id": 3,
+        "narration": "근데 끝이 아닙니다. 주급 6억 래시포드도 맨유가 매각 가능성을 열어뒀다는 보도예요. 짐 싸는 줄이 길어지는 중입니다.",
+        "on_screen_text": "주급 6억",
+        "image_prompt": "A cartoon lion with a golden mane in a plain red football jersey dragging a second packed suitcase, a medium stack of gold coins and a small money bag beside it, worried funny expression, lion and props placed in the upper half of the frame, the bottom third of the image is empty plain ground, clean flat vector illustration"
+      },
+      {
+        "id": 4,
+        "narration": "여기에 코모가 겨울에 지르크지 영입에 관심이라는 말까지 나옵니다. 나폴리도 영입을 추진한다네요. 짐 받아줄 사람은 줄 섰어요.",
+        "on_screen_text": "줄 서는 중",
+        "image_prompt": "Two cute cartoon animals, a blue lion and a sky-blue donkey, standing in a line at a wooden counter with open arms ready to receive luggage, playful market scene, animals placed in the upper half of the frame, the bottom third of the image is empty plain ground, clean flat illustration"
+      },
+      {
+        "id": 5,
+        "narration": "반전은요, 맨유 이적시장이 영입보다 이삿짐센터에 가깝다는 겁니다. 박스부터 쌓이고 있어요.",
+        "on_screen_text": "이삿짐센터?",
+        "image_prompt": "A sweating cartoon red devil mascot wearing a tiny moving company cap carrying a tall stack of cardboard boxes, a small moving truck behind it, chaotic and funny, mascot and boxes placed in the upper half of the frame, the bottom third of the image is empty plain pavement, clean flat illustration"
+      },
+      {
+        "id": 6,
+        "narration": "이러다 락커룸에 이삿짐 박스부터 들어오겠네요. 둘 중에 누굴 먼저 보내시겠어요?",
+        "on_screen_text": "누굴 보낼래?",
+        "image_prompt": "A cartoon red devil mascot grinning mischievously at a fork in a dirt road with two wooden arrow signs pointing left and right, holding a giant yellow question mark balloon, a gold coin purse and a suitcase on either side, bright sunny sky, mascot and props placed in the upper half of the frame, the bottom third of the image is empty plain road, clean flat illustration"
+      }
+    ],
+    "description": "선발 기회 잡자마자 방출설이 나온 맨유 640억 공격수와 래시포드 매각 가능성 보도까지, 맨유 이적시장 이슈를 30초 안팎으로 풀었습니다. 금액은 약 기준이고 이적설은 모두 보도 내용입니다.\n#맨유 #래시포드 #이적시장",
+    "tags": [
+      "맨유",
+      "맨체스터유나이티드",
+      "래시포드",
+      "이적시장",
+      "프리미어리그",
+      "지르크지",
+      "코모",
+      "축구이슈",
+      "쇼츠"
+    ],
+    "comment_question": "맨유가 둘 중 한 명만 보내야 한다면? 약 640억 공격수 vs 주급 6억 래시포드, 댓글로 편 갈라 봅시다!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 50.8,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Daily Beetle",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Daily Beetle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "선발 기회 잡자마자 방출설이 터진 약 640억 공격수가 있습니다. 맨유 얘기예요.",
+      "on_screen_text": "선발하자마자?",
+      "image": "runs/2026-11-29/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "드디어 선발로 뛰나 했더니, 대체자만 구하면 떠날 수도 있다는 보도가 나왔어요. 자리 맡아 놓고 짐 싸라는 거죠.",
+      "on_screen_text": "짐 싸세요",
+      "image": "runs/2026-11-29/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "근데 끝이 아닙니다. 주급 6억 래시포드도 맨유가 매각 가능성을 열어뒀다는 보도예요. 짐 싸는 줄이 길어지는 중입니다.",
+      "on_screen_text": "주급 6억",
+      "image": "runs/2026-11-29/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "여기에 코모가 겨울에 지르크지 영입에 관심이라는 말까지 나옵니다. 나폴리도 영입을 추진한다네요. 짐 받아줄 사람은 줄 섰어요.",
+      "on_screen_text": "줄 서는 중",
+      "image": "runs/2026-11-29/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "반전은요, 맨유 이적시장이 영입보다 이삿짐센터에 가깝다는 겁니다. 박스부터 쌓이고 있어요.",
+      "on_screen_text": "이삿짐센터?",
+      "image": "runs/2026-11-29/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "이러다 락커룸에 이삿짐 박스부터 들어오겠네요. 둘 중에 누굴 먼저 보내시겠어요?",
+      "on_screen_text": "누굴 보낼래?",
+      "image": "runs/2026-11-29/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-11-29/thumbnail.jpg",
+  "video_file": "videos/2026-11-29.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-11-29T01:32:50+09:00"
+}

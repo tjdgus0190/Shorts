@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-29",
+    "status": "qa_failed",
+    "title": "맨유 640억 공격수, 선발하자마자 짐 싸라고?",
+    "overall": 64,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-11-29/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 50.8
+  },
+  {
     "date": "2026-11-28",
     "status": "qa_failed",
     "title": "5억짜리 장구를 쳐야 한다면? 박서진 초긴장",
