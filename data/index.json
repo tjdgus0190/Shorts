@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "status": "success",
+    "title": "공사 끝났는데 입금이 안 와요 건설업계 근황",
+    "overall": 71,
+    "qa_attempts": 2,
+    "thumbnail": "runs/2026-11-30/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 43.5
+  },
+  {
     "date": "2026-11-29",
     "status": "qa_failed",
     "title": "맨유 640억 공격수, 선발하자마자 짐 싸라고?",
