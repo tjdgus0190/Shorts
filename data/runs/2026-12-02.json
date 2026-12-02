@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-02",
+  "status": "success",
+  "started_at": "2026-12-02T14:03:39+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-02T14:03:39+09:00",
+      "note": "",
+      "seconds": 19.6
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-02T14:03:59+09:00",
+      "note": "",
+      "seconds": 17.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-02T14:04:17+09:00",
+      "note": "",
+      "seconds": 28.9
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-02T14:04:45+09:00",
+      "note": "",
+      "seconds": 36.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-02T14:05:22+09:00",
+      "note": "1차",
+      "seconds": 20.9
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-02T14:05:43+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 24.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-02T14:06:07+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 25.9
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-02T14:06:33+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 34.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-02T14:07:08+09:00",
+      "note": "2차",
+      "seconds": 18.1
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-02T14:07:26+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 70,
+        "clarity": 75,
+        "visual": 68,
+        "subtitle": 70,
+        "safety": 78
+      },
+      "overall": 67,
+      "pass": false,
+      "issues": [
+        "계산 검산: 1524만원 ÷ 12개월 = 127만원 (127 × 12 = 1,524). 단위는 만원 기준으로 두 번 확인했고 맞습니다. 계산 오류는 없습니다.",
+        "확인 필요: '잠실 르엘 48평 1주택자 종부세 1524만원'의 출처와 정확성. 대본에 출처 언급이 없고 '계산서가 공개됐다'는 표현만 있습니다. 종부세 단독 금액인지 재산세 등을 합한 금액인지도 확인이 필요합니다.",
+        "씬 6 나레이션 '고지서는 매달 월세 두 번째 집 수준'은 문장이 어색하고 뜻이 불분명합니다. 씬 5의 '월세 하나 더 내는 느낌'과 내용도 겹칩니다.",
+        "영상 길이는 43.8초인데 description에는 '30초로 정리'라고 적혀 있어 서로 맞지 않습니다.",
+        "전체 구성이 '금액 공개 → 월 환산 → 찬반 질문'이라 반전이나 드립이 약하고 뉴스 요약 톤에 가깝습니다. 씬 2의 '검색량 폭발'은 군더더기입니다.",
+        "씬 1 프레임의 고지서가 '$0'으로 나오고 글자가 깨져 있어 훅의 핵심 소품(1524만원)과 맞지 않습니다. 달러 표기도 한국 이슈와 어울리지 않습니다.",
+        "씬 5 달력 이미지에 'IFT' 같은 깨진 글자가 있고 숫자 배열도 '1 2 3 7 8 0'으로 이상합니다. 12장의 페이지가 동전으로 바뀌는 연출은 구현되지 않았습니다.",
+        "씬 7 저울 이미지는 프롬프트의 '동물 둘이 논쟁'과 달리 동물이 한 마리뿐이고, 집 왼쪽에 정체불명의 꼬리나 선 같은 형체가 있습니다. 찬반 대결 구도가 전달되지 않습니다.",
+        "씬 3 계산기에 '165547' 같은 의미 없는 숫자가 표시되고, 건물이 '잠실 르엘'과 무관한 일반 건물이어서 장면과 맞지 않습니다.",
+        "중앙 자막이 캐릭터 몸통과 소품을 가립니다(씬 1 고양이, 씬 3 곰). 상단 on_screen_text와 하단 자막이 따로 놀아 시선이 분산됩니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 출처 확인: 1524만원이 종부세 단독 금액인지, 어떤 기준(공시가격, 연도)의 계산인지 확인하세요. 대본에 '커뮤니티 공개 모의계산 기준' 같은 출처 문구를 넣고, 확인되지 않으면 단정 표현을 줄이세요. 2) 재미 보강: 현재는 정보 나열 구조입니다. '월 127만원이면 ○○ 몇 개' 식의 생활 비교 드립이나 반전 한 번을 넣고, 마지막 질문 전에 감정 포인트를 만드세요. 3) 씬 6은 '월세 하나 더 내는 셈'을 한 번만 쓰고 어색한 문장을 고치세요. 씬 2는 삭제하거나 훅 직후 한 줄로 압축하세요. 4) 길이를 30초 안팎으로 줄이거나 description의 '30초' 표기를 실제 길이에 맞추세요. 5) image_prompt에서 글자와 숫자가 들어가는 소품(고지서, 달력, 계산기)은 텍스트 없이 그리라고 명시하세요. 'no text, no numbers' 지시를 넣고, 씬 7은 동물 두 마리가 양쪽에서 대립하는 구도로 구체화하세요. 개선 팁: 자막은 화면 하단 안전 영역으로 내려 캐릭터를 가리지 않게 하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 58,
+        "hook": 72,
+        "clarity": 82,
+        "visual": 80,
+        "subtitle": 78,
+        "safety": 75
+      },
+      "overall": 71,
+      "pass": true,
+      "issues": [
+        "숫자 검산: 1524만원 ÷ 12 = 127만원 (127×12=1524, 맞음). 1524만원 ÷ 2만원 = 762마리 (762×2만=1524만, 맞음). 762마리 ÷ 하루 2마리 = 381일이라 '하루 두 마리씩 1년 먹고도 남는다'는 표현도 맞음. 단위(만 단위)도 두 번 확인했고 오류 없음.",
+        "장면 5의 '반전'이 약함. 훅과 장면 2에서 이미 '집 한 채'라고 말했기 때문에 새로운 정보가 없고, 사실상 같은 말을 반복함. 반전이라기보다 강조에 그침.",
+        "훅이 숫자 충격에만 기댐. 장면 1 이미지는 귀엽지만 긴장감이나 궁금증을 만드는 장치가 없어서 첫 3초 이탈 가능성이 있음.",
+        "장면 1에서 '실화냐' 자막과 하단 자막이 둘 다 나와서 시선이 분산됨. 상단 on_screen_text는 검은 박스 때문에 다소 투박해 보임.",
+        "잠실르엘 48평 1주택자 종부세 1524만원이라는 구체적 수치와 단지명은 출처가 기획서에 없음. 실제 공개 계산서 수치와 일치하는지 확인 필요. 면책 문구는 들어 있음.",
+        "장면 2의 배경 아파트가 흐릿하게 처리되어 '대단지 고가 아파트' 느낌이 약함. 계산기 화면이 빈 칸이라 금액 연출을 놓침. 심각한 이미지 깨짐은 없음."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 다음 작업에서 개선하면 좋을 점이 있습니다. (1) 장면 5의 반전을 실제 새로운 정보로 바꿔 보세요. 예: '근데 이 금액이 재산세와 합친 게 아니라 종부세만이라는 점' 같은 내용입니다. 이런 내용은 출처 확인 후 쓰세요. 아니면 '월급 대부분이 세금으로 사라진다'처럼 드립이 터지는 비유로 바꿔도 됩니다. (2) 훅 첫 문장을 '집 한 채 있다고 1524만원 청구서 받았습니다' 같은 상황극 톤으로 바꾸면 몰입도가 올라갑니다. (3) 장면 3과 4의 월세·치킨 환산은 재미있으니 유지하되, 치킨 장면에서 '하루 두 마리 → 381일'처럼 숫자를 한 번 더 보여 주면 임팩트가 커집니다. (4) 상단 on_screen_text와 하단 자막이 중복되지 않게 하세요. (5) 잠실르엘 48평 1524만원이라는 수치는 업로드 전에 출처를 한 번 더 확인하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "종부세 고지서 충격부터 김정은 방중 열차, 엔비디아 칩 밀수 의혹, 사관학교 통폐합 논란, MLB·KBO 스토브리그까지 돈과 권력, 야구 이슈가 검색을 이끈 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "잠실 르엘",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "잠실르엘 48평 1주택자 종부세 공개···고지서에 찍힌 금액은?",
+          "잠실 1주택자 종부세 계산서에 '1524만원?'…금액에 '깜짝'",
+          "김우리, 종부세 불만에 악플 쏟아지자…“돈 벌면 범죄자 취급”"
+        ],
+        "topic": "잠실르엘 48평 1주택자 종부세 고지서에 찍힌 금액 1524만원, 이게 왜 난리냐면",
+        "why_now": "'잠실르엘 48평 1주택자 종부세 공개···고지서에 찍힌 금액은?', '잠실 1주택자 종부세 계산서에 1524만원?' 기사가 나오며 금액에 놀랐다는 반응이 이어짐",
+        "angle": "30초 이슈 정리 + 숫자로 보는 충격 비교. 고지서 금액을 월급·생활비·치킨 개수 등 일상 단위로 환산하고 댓글 반응을 짚는 형식",
+        "target": "20~40대 직장인, 부동산·세금 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "세금·부동산 정책은 정치 성향 논쟁으로 번질 수 있음. 특정 연예인 발언이나 개인 비난은 피하고 고지서 금액 중심으로 다룰 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "열차",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "김정은 부부, 인민일보 1면 장식...中, 우방 예우 부각",
+          "북 \"중국과 주권·안보 공동 수호 합의\"...배경은？",
+          "다시 인민대회당 쪽으로‥시진핑과 또 만나나?"
+        ],
+        "topic": "김정은 부부가 인민일보 1면을 장식한 이유, 열차 타고 또 인민대회당으로 향하는 동선 정리",
+        "why_now": "'김정은 부부, 인민일보 1면 장식...中, 우방 예우 부각', '다시 인민대회당 쪽으로‥시진핑과 또 만나나?' 등 방중 관련 보도가 이어짐",
+        "angle": "'이게 왜 난리냐면' 형식의 30초 정리. 1면 편집과 예우 포인트, 합의 내용 보도를 뉴스 제목 범위 안에서 정리",
+        "target": "시사·국제정세 관심층, 20~50대",
+        "fun_score": 5,
+        "risk": "high",
+        "risk_note": "북한·중국 외교와 정치 사안. 추측성 해석이나 조롱은 피하고 보도된 사실만 다룰 것"
+      },
+      {
+        "rank": 3,
+        "keyword": "엔비디아",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "'4조 GPU 중국으로 밀수'...앨리스 황 추적",
+          "아시아 증시, Nvidia 조사 여파에 AI 투자 불안 재점화하며 혼조",
+          "엔비디아, 거래금지 올린 기업에도 1조 원대 칩 판매"
+        ],
+        "topic": "4조 원어치 GPU 중국 밀수 의혹에 아시아 증시가 흔들린 이유",
+        "why_now": "''4조 GPU 중국으로 밀수'...앨리스 황 추적', '아시아 증시, Nvidia 조사 여파에 AI 투자 불안 재점화' 보도",
+        "angle": "'칩 한 장이 증시를 흔든 30초 요약'. 4조 원 규모를 직관적인 숫자 비교로 보여주고 투자자 반응을 짚는 형식",
+        "target": "주식·AI 관심층, 20~40대 투자자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "수사·조사 중인 사안이므로 단정 금지. 특정 인물을 범죄자로 몰지 말고 '추적 중', '조사' 등 보도 표현 유지. 투자 권유로 보이지 않게 주의"
+      },
+      {
+        "rank": 4,
+        "keyword": "육군사관학교",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "육사·해사·공사 통폐합…국민 10명 중 6명 이상 유지 원해",
+          "국민 66.6% “현행 사관학교 유지”…생도들에겐 통합 찬반 안 물은 국방부",
+          "[기고]혈세 2조 들여 국방력 무너뜨릴 사관학교 통폐합, 왜 기어코 밀어붙이나?"
+        ],
+        "topic": "육사·해사·공사 통폐합, 국민 66.6%는 유지 원하는데 생도들에겐 안 물었다?",
+        "why_now": "'국민 66.6% 현행 사관학교 유지', '생도들에겐 통합 찬반 안 물은 국방부' 기사가 나옴",
+        "angle": "반전 포인트 중심 30초 정리. 여론조사 수치와 '당사자 의견은 빠졌다'는 대비를 보여주는 형식",
+        "target": "시사 관심층, 군 관련 20~50대",
+        "fun_score": 4,
+        "risk": "high",
+        "risk_note": "국방 정책과 정치 쟁점. 찬반 어느 쪽도 편들지 말고 조사 수치와 쟁점만 전달할 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "샌디에이고 파드리스",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "샌디에이고, '특급 마무리' 밀러와 6년 1103억원 연장 계약",
+          "'스토브리그 마감 임박' ML 하루 만에 12명 5000억 계약, 그런데 노시환·구자욱·원태인은 무소식",
+          "MLB 샌디에이고, 마무리 메이슨 밀러와 '6년 1100억'에 계약"
+        ],
+        "topic": "밀러 6년 1103억 연장 계약, 그런데 노시환·구자욱·원태인은 아직 무소식",
+        "why_now": "'샌디에이고, 마무리 밀러와 6년 1103억원 연장 계약', 'ML 하루 만에 12명 5000억 계약, 노시환·구자욱·원태인은 무소식' 보도",
+        "angle": "숫자로 보는 충격 비교. 하루 12명 5000억 계약 vs 조용한 KBO 스토브리그를 대비하고 팬 반응 드립을 곁들임",
+        "target": "야구 팬, 20~40대 남성",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 6,
+        "keyword": "청주국제공항",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "에어로케이 승객 145만명…이면엔 자본잠식 압박",
+          "에어로케이, 청주발 국제선 11월 13만명…누적 145만명 돌파",
+          "에어로케이항공, 청주~야마가타 부정기편 운항…일본 관광객 유치 확대"
+        ],
+        "topic": "에어로케이 누적 승객 145만 명 돌파, 그 이면의 자본잠식 압박",
+        "why_now": "'에어로케이 승객 145만명…이면엔 자본잠식 압박', '청주발 국제선 11월 13만명', '청주~야마가타 부정기편 운항' 보도",
+        "angle": "반전 포인트 형식. 승객은 늘었는데 재무는 빠듯하다는 대비와 청주발 일본 노선 소개를 결합",
+        "target": "청주·충청권 거주자, 여행 관심층",
+        "fun_score": 4,
+        "risk": "medium",
+        "risk_note": "기업 재무 상황은 단정적 표현을 피하고 기사에 나온 '압박' 수준으로만 전달"
+      },
+      {
+        "rank": 7,
+        "keyword": "이수현",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
+          "악뮤, 크리스마스 선물 같은 신곡 '손님' 공개…독창적 캐럴",
+          "악뮤가 전하는 크리스마스 선물…신곡 ‘손님’ 12월 1일 공개"
+        ],
+        "topic": "악뮤 첫 캐럴 '손님', 크리스마스 노래가 이렇게 독창적일 일?",
+        "why_now": "'악뮤 첫 캐럴 발매…크리스마스 싱글 손님', '12월 1일 공개' 보도",
+        "angle": "연말 분위기 맞춘 신곡 포인트 정리 + 팬 반응 모음. 캐럴 플레이리스트에 넣고 싶은 이유를 짧게 소개",
+        "target": "10~30대 음악 팬, 악뮤 팬",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 8,
+        "keyword": "인천항",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
+          "인천항 ‘AI 선박 도착 예측 시간 서비스’ 도입…예측 오차 76% 줄었다",
+          "BPA, 부산항 신항 배후단지에 스마트물류 인프라 구축 본격화"
+        ],
+        "topic": "인천항 AI 선박 도착 예측 서비스, 예측 오차 76% 줄었다",
+        "why_now": "'인천항 AI 선박 도착 예측 시간 서비스 도입…예측 오차 76% 줄었다', 부산항 신항 자동화항만 관련 기사 동반",
+        "angle": "숫자로 보는 변화 정리. 항만이 AI로 똑똑해지는 모습을 쉽게 비교하는 30초 설명",
+        "target": "물류·IT 관심층, 20~40대",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 9,
+        "keyword": "류현진",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "한화 화끈 타선의 양면성···페라자가 OPS&출루율 1위였다",
+          "한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도",
+          "[SW포커스] 페라자냐 새 얼굴이냐… ‘중견수 고민’ 한화, 외인 타자 선택의 기로"
+        ],
+        "topic": "류현진의 기적 같은 회복 속도에 한화 팬들이 들썩이는 이유",
+        "why_now": "'한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도', 페라자 OPS·출루율 1위 관련 보도",
+        "angle": "한화 팬 반응 중심 30초 정리. 'FA급 보강 효과'라는 표현과 중견수·외인 타자 고민을 함께 짚는 형식",
+        "target": "한화 팬, KBO 팬 전반",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "회복 상태는 기사 표현 범위 안에서만 전달하고 복귀 시점 등을 단정하지 않을 것"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "영동고속도로",
+        "blocked_by": "사망"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 5000+로 가장 높고, 고지서 금액이 그대로 훅이 된다. 사실은 뉴스 제목에 있는 내용(잠실르엘 48평, 1주택자, 공개된 종부세 계산서, 1524만원, 금액에 깜짝)만 썼다. 금액이 어떤 기준(공시가격, 연도)인지는 제목만으로 확인되지 않아, 대본에 '공개된 계산서 기준'이라는 출처 문구를 넣고 '실제와 다를 수 있다'며 단정을 피했다. 계산: 1524만원 ÷ 12개월 = 127만원(127×12=1524, 단위 만원). 치킨 비교는 '한 마리 2만 원으로 치면'이라는 가정을 밝힌 환산이다. 1524만원 ÷ 2만원 = 762마리(762×2=1524)이고, 762 ÷ 365는 약 2.09라서 '하루 두 마리 넘게'가 맞다. QA 반영: 기존 씬 2는 삭제하고 정보를 훅 직후 한 줄로 압축했다. '월세' 비유는 한 번만 썼고, 치킨 환산과 '1주택자 얘기'라는 반전, 감정 포인트 뒤에 편 가르기 질문을 배치했다. 총 6씬으로 줄여 30초 안팎이다. 이미지 AI는 부정 지시를 오히려 그리므로 'no text, no numbers' 대신 '아무것도 적히지 않은 매끈한 종이, 빈 화면의 계산기'처럼 긍정형으로 풀었다. 화면 하단은 자막용 여백으로 비워 두는 구도를 prompt에 넣었다. 정치 논쟁을 피하려고 양쪽 입장을 모두 담았다.",
+    "title": "집 한 채인데 종부세 1524만원? 잠실 르엘 난리 난 이유",
+    "hook": "집 한 채인데 종부세가 천오백이십사만 원이라고요?",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, bright pastel colors, cute characters, subject placed in upper two thirds of frame with calm empty space at the bottom",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "집 한 채인데 종부세가 천오백이십사만 원이라고요?",
+        "on_screen_text": "실화냐",
+        "image_prompt": "A shocked cute cartoon cat with wide eyes and dropped jaw holding a long blank white paper bill with a plain smooth surface, standing in front of a small cozy house, dramatic lighting"
+      },
+      {
+        "id": 2,
+        "narration": "잠실르엘 48평 1주택자 계산서가 공개됐는데, 금액에 다들 깜짝 놀랐대요. 공개된 계산서 기준이라 실제와는 다를 수 있고요.",
+        "on_screen_text": "1주택자인데?",
+        "image_prompt": "A tiny cartoon bear homeowner proudly holding a single house key in front of one large shiny apartment tower, a calculator with a clean blank screen floating nearby"
+      },
+      {
+        "id": 3,
+        "narration": "열두 달로 나누면 한 달에 127만 원. 월세 하나 더 내는 셈이죠.",
+        "on_screen_text": "매달 127만원",
+        "image_prompt": "A worried cartoon rabbit watching twelve plain blank calendar pages flying away, each page turning into a small stack of golden coins, a sweat drop on its forehead"
+      },
+      {
+        "id": 4,
+        "narration": "치킨 한 마리 2만 원으로 치면 762마리. 하루 두 마리씩 먹고도 남는 돈이에요.",
+        "on_screen_text": "치킨 762마리",
+        "image_prompt": "A happy cartoon pig sitting on a huge mountain of golden fried chicken pieces in cardboard boxes with plain blank sides, sparkles in the air"
+      },
+      {
+        "id": 5,
+        "narration": "근데 반전은요, 이게 집이 딱 한 채인 사람 얘기라는 거예요. 내 집인데 월급이 줄줄 새는 기분, 이럴 만하죠?",
+        "on_screen_text": "여기서 반전",
+        "image_prompt": "A cartoon dog with a frozen stunned face and a tiny sweat drop sitting on a sofa in a cozy living room, holding a blank white paper bill, coins quietly floating out of its pocket, comedic mood"
+      },
+      {
+        "id": 6,
+        "narration": "집값 오른 만큼 내는 게 맞다 대 1주택자한테 너무하다. 여러분은 어느 쪽이세요?",
+        "on_screen_text": "너라면?",
+        "image_prompt": "Two cute cartoon animals, a fox on the left side and a raccoon on the right side, facing each other and debating with raised paws, a small house floating between them above a bag of coins, playful tense mood"
+      }
+    ],
+    "description": "잠실르엘 48평 1주택자 종부세 계산서에 1524만원이 찍혔다는 소식에 검색량이 터졌어요. 공개된 계산서 기준이라 실제와 다를 수 있어요. 여러분의 생각은?\n#종부세 #잠실르엘 #쇼츠이슈",
+    "tags": [
+      "종부세",
+      "잠실르엘",
+      "1주택자",
+      "종부세계산서",
+      "부동산",
+      "오늘의이슈",
+      "쇼츠",
+      "검색량급상승"
+    ],
+    "comment_question": "1주택자 종부세 1524만원, 집값 오른 만큼 내는 게 맞다 vs 1주택자한테 너무하다. 여러분은 어느 쪽인가요?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 43.02,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Sneaky Snitch",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "집 한 채인데 종부세가 천오백이십사만 원이라고요?",
+      "on_screen_text": "실화냐",
+      "image": "runs/2026-12-02/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "잠실르엘 48평 1주택자 계산서가 공개됐는데, 금액에 다들 깜짝 놀랐대요. 공개된 계산서 기준이라 실제와는 다를 수 있고요.",
+      "on_screen_text": "1주택자인데?",
+      "image": "runs/2026-12-02/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "열두 달로 나누면 한 달에 127만 원. 월세 하나 더 내는 셈이죠.",
+      "on_screen_text": "매달 127만원",
+      "image": "runs/2026-12-02/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "치킨 한 마리 2만 원으로 치면 762마리. 하루 두 마리씩 먹고도 남는 돈이에요.",
+      "on_screen_text": "치킨 762마리",
+      "image": "runs/2026-12-02/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "근데 반전은요, 이게 집이 딱 한 채인 사람 얘기라는 거예요. 내 집인데 월급이 줄줄 새는 기분, 이럴 만하죠?",
+      "on_screen_text": "여기서 반전",
+      "image": "runs/2026-12-02/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "집값 오른 만큼 내는 게 맞다 대 1주택자한테 너무하다. 여러분은 어느 쪽이세요?",
+      "on_screen_text": "너라면?",
+      "image": "runs/2026-12-02/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-02/thumbnail.jpg",
+  "video_file": "videos/2026-12-02.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-02T14:07:26+09:00"
+}
