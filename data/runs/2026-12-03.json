@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-03",
+  "status": "success",
+  "started_at": "2026-12-03T18:31:15+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-03T18:31:15+09:00",
+      "note": "",
+      "seconds": 47.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-03T18:32:02+09:00",
+      "note": "",
+      "seconds": 17.2
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-03T18:32:20+09:00",
+      "note": "",
+      "seconds": 27.1
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-03T18:32:47+09:00",
+      "note": "",
+      "seconds": 39.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-03T18:33:26+09:00",
+      "note": "1차",
+      "seconds": 21.5
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-03T18:33:48+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 15.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-03T18:34:04+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 23.8
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-03T18:34:28+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 33.9
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-03T18:35:01+09:00",
+      "note": "2차",
+      "seconds": 18.6
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-03T18:35:20+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 62,
+        "clarity": 72,
+        "visual": 70,
+        "subtitle": 68,
+        "safety": 75
+      },
+      "overall": 65,
+      "pass": false,
+      "issues": [
+        "훅 과장: 'TV 팔린다고?'와 '중국 TV 될 뻔했다고?'는 사실과 어긋납니다. 기획서 본문은 '중저가 모델 이관설'과 'LG의 사실무근 부인'인데, 훅은 이미 일이 벌어질 뻔했다는 인상을 줍니다. 오해를 부르는 표현입니다.",
+        "재미 부족: 전체 구성이 '보도 → 부인 → 패널값 전망' 순서의 뉴스 요약입니다. '사실무근, 딱 네 글자'와 '리모컨 싸움' 말고는 반전이나 드립이 없습니다. 장면 6의 LCD 패널값·수익성 시험대는 교과서 톤이라 흐름이 늘어집니다.",
+        "길이 불일치: 영상은 44초인데 description에는 '30초 요약'이라고 썼습니다. 쇼츠로는 길어서 중간 이탈이 우려됩니다.",
+        "출처 불명확: '단독 소식', '말이 돌았다'가 어느 매체의 보도인지 밝히지 않았습니다. 실존 기업에 대한 미확인 보도라서 매체 출처와 '보도에 따르면' 같은 표기가 필요합니다. 'BOE 매각 협상' 내용도 확인 필요입니다.",
+        "장면 불일치: 프레임 2는 prompt의 '로봇 마스코트'와 '판다'가 아니라 여우 두 마리입니다. 장면 2·4의 로봇 마스코트가 일관되게 나오는지도 확인 필요입니다. 장면 7은 고양이와 개가 손으로 엄지척을 하면서 카드에도 엄지 아이콘을 들고 있어 투표 구도(찬성/반대)가 헷갈립니다.",
+        "이미지 글자 깨짐: 리모컨의 'AVF'와 TV의 'COJET' 같은 의미 없는 글자가 보입니다. 로고처럼 보여 상표 오인 우려가 약간 있습니다.",
+        "자막 중복·가림: 상단 박스(on_screen_text)와 하단 대사 자막이 동시에 나와 시선이 분산됩니다. 하단 자막이 캐릭터의 몸통과 겹칩니다(프레임 0, 2, 3). 자막이 문장 중간에서 끊겨 보입니다('우리 집 TV', '소문이든 진실이든 내')."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 훅을 사실에 맞게 바꾸세요. 예: 'LG가 TV를 중국에 넘긴다? LG 답은 딱 네 글자'처럼 보도와 부인의 대비를 첫 3초에 넣습니다. '팔린다'와 '될 뻔했다'는 쓰지 마세요. 2) 대본을 25~30초로 줄이세요. 장면 6의 패널값·수익성 부분은 빼거나 한 줄로 줄이고, 그 자리에 '넘긴다 vs 그런 적 없다'의 대립을 키우는 드립이나 반전을 넣으세요. 3) 장면 2에 '업계 보도에 따르면'처럼 출처와 미확정 표현을 넣고, BOE 협상설은 '알려졌다'가 아니라 '거론됐다' 수준으로 낮추세요. 4) 장면 7의 image_prompt는 한쪽은 엄지 위, 다른 쪽은 엄지 아래로 명확히 나누세요. 'no text, no logo'를 추가해 글자 깨짐을 막으세요. 5) (effector 참고) 상단 박스와 하단 자막 중 하나만 남기고, 자막은 캐릭터 얼굴과 몸을 가리지 않는 위치로 옮기세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 58,
+        "hook": 72,
+        "clarity": 78,
+        "visual": 72,
+        "subtitle": 75,
+        "safety": 78
+      },
+      "overall": 70,
+      "pass": true,
+      "issues": [
+        "fun: '리모컨 쟁탈전' 한 줄 말고는 드립과 반전이 약하다. 전체가 '소문 → 부인' 뉴스 요약 톤이라 끝까지 볼 이유가 약하다.",
+        "hook: '답은 네 글자'로 궁금증은 만들지만, 첫 장면이 놀란 고양이와 꺼진 TV뿐이라 LG나 중국이 연상되지 않는다. 정답 '사실무근'이 4장면에서야 나와 초반 이탈 위험이 있다.",
+        "visual: 6번 장면 프롬프트는 고양이 엄지 위, 강아지 엄지 아래(찬반 대결)인데, 프레임 f3에서는 둘 다 엄지를 올리고 있다. 투표 유도 연출과 맞지 않는다.",
+        "visual: f2(4번 장면) 우측 하단에 작은 워터마크나 글자 흔적이 보인다(판독 불확실). 확인 필요.",
+        "visual: 2번 장면의 로봇과 판다는 'LG 대 중국'을 암시하지만 상징이 불명확하다. 3번 장면은 BOE 언급과 이미지가 연결되지 않는다(f2 프레임으로는 확인 불가).",
+        "subtitle: 하단 자막이 캐릭터의 몸통과 손 위에 겹친다(f2, f3). 상단 제목 박스와 내용이 중복되어 화면이 답답하다.",
+        "clarity/safety: 중저가 TV 이관설과 BOE 거론은 출처가 없다. 영상에서는 '업계 소문', '확정 아님'으로 한정해 위험은 낮지만, 사실관계는 확인 필요. BOE처럼 특정 기업명을 거론하므로 출처 표기를 권장한다.",
+        "메타: 영상 길이가 36초인데 설명란에는 '30초 요약'이라고 적혀 있다. 사소한 불일치다."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 개선 여지가 있다. (1) 훅 장면에 LG 로고 대신 TV 화면 위 '중국행?' 같은 직관적 소품을 넣어 주제가 바로 읽히게 하고, 가능하면 3초 안에 '사실무근'을 먼저 던지는 구성도 고려한다. (2) 4~5장면에 반전 드립을 하나 더 넣는다. 예: '넘긴다는 쪽도, 아니라는 쪽도 정작 내 TV 화면은 안 켜졌다' 같은 능청스러운 비틀기. (3) 6장면 이미지는 엄지 위/아래가 확실히 구분되도록 프롬프트를 재작성한다. 예: 'cat thumbs up, dog thumbs DOWN'. (4) 하단 자막은 캐릭터가 덜 가리는 위치(화면 하단 15% 이하)로 내리고 상단 박스와 중복되는 문구는 줄인다. (5) 설명란의 '30초'는 실제 길이에 맞게 수정하고, 소문 출처(언론사명)를 한 줄 덧붙여 안전성을 높인다."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘 트렌드는 '법정·사법 이슈(대장동 항소포기 검사 승소)', '연예인 가족 구설', 'LG TV 매각설·홈플러스 축소 등 유통·가전 재편', '비트코인 6만달러 붕괴', 그리고 '북한 태권도 유네스코 단독 등재' 논란까지, 사회·경제 이슈가 크게 뜬 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "항소",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "‘대장동 항소 포기’ 비판한 정유미 검사…‘부당 인사’ 소송 2심도 승소",
+          "‘대장동 항소포기’ 비판하다 강등된 정유미, 2심도 인사취소 판결",
+          "정유미 검사 ‘좌천성 인사’ 소송 항소심도 “인사 취소해야”"
+        ],
+        "topic": "'대장동 항소포기' 비판하다 강등된 정유미 검사, 2심도 인사취소 승소 — 30초 정리",
+        "why_now": "뉴스 제목: '대장동 항소포기 비판한 정유미 검사, 부당 인사 소송 2심도 승소', '항소심도 인사 취소해야'",
+        "angle": "\"이게 왜 난리냐면\" 형식: 1심 승소 → 2심 승소까지 타임라인을 3컷으로 정리하고 '두 번 다 이겼다'는 반전 포인트를 숫자·자막 중심으로 전달. 의견 대신 판결 사실만 담담하게.",
+        "target": "20~40대 시사 관심층",
+        "fun_score": 5,
+        "risk": "high",
+        "risk_note": "정치·검찰 사안으로 진영 논란 소지 큼. 판결 사실만 다루고 특정 인물·기관 비난이나 추측성 해석은 배제할 것."
+      },
+      {
+        "rank": 2,
+        "keyword": "홍서범",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "'아들 외도 구설' 홍서범, 딸 가게 폐업…\"일산 부동산 손실\"",
+          "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
+          "'아들 불륜 논란' 홍서범♥조갑경, 딸 젤라토 가게 폐업…\"김구라子 그리 영상 터진 곳\" [Oh!쎈 이슈]"
+        ],
+        "topic": "홍서범·조갑경 딸 젤라토 가게 폐업 보도, 사람들이 다시 검색하는 이유",
+        "why_now": "뉴스 제목: '아들 외도 구설 홍서범, 딸 가게 폐업…일산 부동산 손실', '투자 실패 재조명'",
+        "angle": "연예인 가족사 소비형보다는 '가게가 한때 화제 영상 촬영지였다'는 보도 내용을 중심으로 한 30초 이슈 요약. 가족 사생활 추측·평가는 피하고 보도된 사실만 정리.",
+        "target": "연예 뉴스 소비층 30~50대",
+        "fun_score": 4,
+        "risk": "high",
+        "risk_note": "실존 인물 가족의 불륜 논란·사생활 이슈. 조롱·단정 금지, 당사자 2차 가해 우려로 제작 비추천에 가까움."
+      },
+      {
+        "rank": 3,
+        "keyword": "lg tv 사업부 매각",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
+          "LG전자, 中 BOE와 TV사업 매각 협상설에 \"사실무근\"",
+          "4분기 LCD 패널값 인상 압력...TV업계 수익성 방어 시험대"
+        ],
+        "topic": "LG전자 TV 중저가 모델 中업체 이관설, '사실무근' 해명까지 한눈에",
+        "why_now": "뉴스 제목: '[단독] LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다', 'BOE 매각 협상설에 사실무근', 'LCD 패널값 인상 압력'",
+        "angle": "\"단독 보도 vs 사실무근\" 대결 구도로 정리하는 팩트 체크형 쇼츠. 우리 집 TV 브랜드 확인해보라는 생활밀착 드립과 패널값 상승 이야기를 곁들임.",
+        "target": "가전 관심층, 직장인, 투자자",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "미확정 단독 보도와 회사 부인 입장이 엇갈림. '매각 확정'처럼 단정하는 표현 금지."
+      },
+      {
+        "rank": 4,
+        "keyword": "신인감독 김연경 2",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Kim Yeon-koung’s Wonderdogs face V League powerhouse Hyundai Engineering & Construction",
+          "'신인감독 김연경2' 첫 해외 원정서 4연승…화제성·시청률 모두 정상",
+          "‘신인감독 김연경2’ 원더독스, 프로 우승팀과 격돌… 제8구단 창단 향한 승부처"
+        ],
+        "topic": "원더독스, 첫 해외 원정 4연승 후 프로 우승팀 현대건설과 맞대결",
+        "why_now": "뉴스 제목: '첫 해외 원정서 4연승…화제성·시청률 모두 정상', '프로 우승팀과 격돌…제8구단 창단 향한 승부처'",
+        "angle": "\"아마추어가 프로 우승팀을 만났다\" 스포츠 만화식 상황극 + 4연승 숫자 하이라이트. 시청자 응원/예측 댓글 유도(\"이길까 질까\").",
+        "target": "배구팬, 예능 시청층 20~40대",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "경기 결과 스포일러 여부만 주의."
+      },
+      {
+        "rank": 5,
+        "keyword": "박용택",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "‘존경 받는 선배’와 ‘아는 형님’의 차이 [김대호의 야구생각]",
+          "‘자선 행사’도 아닌 ‘예능 프로그램’에 골절 부상 선수까지 참가하다니…롯데팬 단단히 뿔났다",
+          "\"이대호·박용택 그럴 힘 없다\"…현역 동원 논란 `불꽃야구`, PD 해명 들어보니 [MD이슈]"
+        ],
+        "topic": "'불꽃야구' 현역 선수 동원 논란, 롯데팬이 뿔난 이유와 PD 해명",
+        "why_now": "뉴스 제목: '골절 부상 선수까지 참가…롯데팬 단단히 뿔났다', '이대호·박용택 그럴 힘 없다…PD 해명'",
+        "angle": "\"이게 왜 논란이냐면\" 3줄 요약: 논란 발단 → 팬 반응 → PD 해명. 양측 입장을 병렬로 보여주고 결론은 시청자 투표(\"문제 있다 vs 예능일 뿐\")로 마무리.",
+        "target": "야구팬 20~40대",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "특정 선수·방송 제작진 비난으로 번질 수 있음. 보도된 해명과 팬 반응만 중립적으로 전달."
+      },
+      {
+        "rank": 6,
+        "keyword": "비트코인 시세",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "비트코인, 6만달러 붕괴…한 달 새 23% 넘게 하락",
+          "美 고용 둔화에 가상자산 약세… 비트코인 0.67% 하락",
+          "비트코인, 8000만원선 깨져…이달에도 ETF 자금 유출 지속"
+        ],
+        "topic": "비트코인 6만달러 붕괴·8000만원선 이탈, 한 달 새 23% 하락 숫자로 보기",
+        "why_now": "뉴스 제목: '6만달러 붕괴…한 달 새 23% 넘게 하락', '8000만원선 깨져…ETF 자금 유출 지속'",
+        "angle": "\"한 달 전 100만원 넣었다면 지금은?\" 식의 숫자 환산 비교와 하락 원인(美 고용 둔화, ETF 유출) 30초 정리. 투자 권유 없이 상황 전달.",
+        "target": "2030 투자자, 코인 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 조언으로 오해될 수 있음. '매수/매도' 표현 금지, 투자 판단은 본인 책임이라는 고지 포함."
+      },
+      {
+        "rank": 7,
+        "keyword": "rsa",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+          "Tech companies issue urgent call for advanced security over AI threat"
+        ],
+        "topic": "NSA·OpenAI·Anthropic·MS가 '양자내성암호로 당장 갈아타라' 외친 이유",
+        "why_now": "뉴스 제목: 'NSA, 양자내성암호 즉시 전환 권고', 'OpenAI·Anthropic·Microsoft 긴급 촉구'",
+        "angle": "\"지금 쓰는 암호가 뚫릴 수 있다고?\" 자물쇠 비유 상황극. 빅테크가 한목소리를 낸 보기 드문 장면을 강조하고, 내 계정 보안은 지금 뭘 해야 하는지 한 줄 팁으로 연결.",
+        "target": "IT 종사자, 보안·테크 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "'지금 다 털린다'는 식 공포 과장 금지. 기사에 없는 기술적 세부 사실 추가 금지."
+      },
+      {
+        "rank": 8,
+        "keyword": "태권도",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란",
+          "태권도, 北 인류무형유산 됐다... 공동 등재 결국 무산",
+          "북한 유네스코 단독등재…태권도 종주국 역사·영향력 증명 과제"
+        ],
+        "topic": "북한 단독 유네스코 인류무형유산 등재…공동 등재 무산과 정부 '늑장 대응' 논란",
+        "why_now": "뉴스 제목: '북한, 태권도 유네스코 단독 등재…정부 늑장 대응 논란', '공동 등재 결국 무산'",
+        "angle": "\"종주국인데 왜 우리는 빠졌나\" 질문형 이슈 정리. 무산 경과와 논란 포인트를 3컷으로 요약하고 시청자 의견을 묻는 형식.",
+        "target": "20~50대 일반 시청자, 태권도 관련층",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "남북관계·정부 대응 비판 등 정치적 사안. 보도 사실 위주로 다루고 정치적 결론은 유도하지 말 것."
+      },
+      {
+        "rank": 9,
+        "keyword": "정용진",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "문 닫은 홈플러스, 내일부터 점포당 5명만 남긴다…최소 운영체제 돌입",
+          "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
+          "신세계몰 홀로서기…그룹 내 패션·뷰티 플랫폼과 차별화 과제"
+        ],
+        "topic": "홈플러스 점포당 5명 최소운영 돌입 vs 신세계몰 독립법인 출범 할인전",
+        "why_now": "뉴스 제목: '홈플러스, 내일부터 점포당 5명만 남긴다…최소 운영체제', '신세계몰 독립법인 출범 12월 할인 최대 50%'",
+        "angle": "같은 날 나온 유통업계 두 소식을 비교하는 '오늘의 유통 온도차' 정리. 점포당 5명·최대 50%라는 숫자를 대비시켜 보여줌. 정용진 개인 평가는 배제하고 이슈 중심으로.",
+        "target": "주부·직장인, 유통·쇼핑 관심층",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "홈플러스 사안은 노동자·고용과 직결된 민감 이슈. 홈플러스를 정용진·신세계와 직접 연결하는 표현 주의(뉴스 제목에 직접 연관 명시 없음)."
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "김상욱",
+        "blocked_by": "탄핵"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 3,
+    "reason": "뚜렷하게 재미가 압도적인 후보가 없어 검색량이 가장 높은 lg tv 사업부 매각(2000+)을 유지했다. QA 피드백에 맞춰 훅을 '넘긴다는 보도 vs LG의 사실무근' 대비로 바꿨다. '팔린다', '될 뻔했다' 표현은 쓰지 않았다. 중저가 모델 이관은 확정이 아닌 업계 얘기로, BOE는 '거론됐다' 수준으로 낮췄다. 패널값과 수익성 내용은 빼고 대립 드립을 키웠으며, 숫자 계산은 없다.",
+    "title": "LG가 TV를 중국에 넘긴다? LG 답은 네 글자",
+    "hook": "LG가 TV를 중국에 넘긴다? LG 답은 딱 네 글자.",
+    "bgm_mood": "suspense",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, bright colors, clean background, character centered in the lower two thirds of the frame with open space above",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "LG가 TV를 중국에 넘긴다? LG 답은 딱 네 글자.",
+        "on_screen_text": "넘긴다? 네 글자",
+        "image_prompt": "A shocked cute cat sitting on a sofa staring at a big flat screen TV with wide eyes, cozy living room, dramatic lighting"
+      },
+      {
+        "id": 2,
+        "narration": "업계에선 LG가 중저가 TV 모델을 중국 업체에 넘긴다는 얘기가 나왔어요. 아직 확정된 건 아니고요.",
+        "on_screen_text": "업계 소문",
+        "image_prompt": "A cute robot mascot holding a small TV box and looking toward a cute panda mascot across a table, office setting, question mark shaped clouds"
+      },
+      {
+        "id": 3,
+        "narration": "중국 BOE 이름까지 거론됐대요.",
+        "on_screen_text": "거론됐대",
+        "image_prompt": "Two cartoon animals whispering to each other over a table with a stack of papers, mysterious mood, purple tint"
+      },
+      {
+        "id": 4,
+        "narration": "그랬더니 LG가 딱 한마디 했죠. 사실무근.",
+        "on_screen_text": "사실무근",
+        "image_prompt": "A cute robot mascot crossing its arms in an X shape with a firm confident face, spotlight, simple background"
+      },
+      {
+        "id": 5,
+        "narration": "한쪽은 넘긴다, 한쪽은 그런 적 없다. 이쯤 되면 리모컨 쟁탈전이에요.",
+        "on_screen_text": "리모컨 전쟁",
+        "image_prompt": "Two cute animals tugging on one TV remote control from opposite sides, comical struggle, living room"
+      },
+      {
+        "id": 6,
+        "narration": "소문이든 진실이든 내 TV만 안 꺼지면 돼요. 너는 넘긴다 파야, 사실무근 파야?",
+        "on_screen_text": "너의 선택은?",
+        "image_prompt": "On the left side a cute cat raising a big thumbs up, on the right side a cute dog showing a big thumbs down, a large TV with a plain blank screen between them, plain unmarked surfaces, playful mood"
+      }
+    ],
+    "description": "LG전자 중저가 TV 중국 이관설, 그리고 LG의 사실무근 한마디. 오늘 왜 난리인지 30초 요약!\n#LG전자 #TV #오늘이슈",
+    "tags": [
+      "LG전자",
+      "LG TV",
+      "TV사업",
+      "BOE",
+      "사실무근",
+      "오늘이슈",
+      "쇼츠"
+    ],
+    "comment_question": "LG TV 이관설, 넘긴다 파 vs 사실무근 파, 여러분은 어느 쪽?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 35.99,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Spy Glass",
+    "bgm_mood": "suspense",
+    "bgm_credit": "Music: \"Spy Glass\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "LG가 TV를 중국에 넘긴다? LG 답은 딱 네 글자.",
+      "on_screen_text": "넘긴다? 네 글자",
+      "image": "runs/2026-12-03/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "업계에선 LG가 중저가 TV 모델을 중국 업체에 넘긴다는 얘기가 나왔어요. 아직 확정된 건 아니고요.",
+      "on_screen_text": "업계 소문",
+      "image": "runs/2026-12-03/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "중국 BOE 이름까지 거론됐대요.",
+      "on_screen_text": "거론됐대",
+      "image": "runs/2026-12-03/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "그랬더니 LG가 딱 한마디 했죠. 사실무근.",
+      "on_screen_text": "사실무근",
+      "image": "runs/2026-12-03/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "한쪽은 넘긴다, 한쪽은 그런 적 없다. 이쯤 되면 리모컨 쟁탈전이에요.",
+      "on_screen_text": "리모컨 전쟁",
+      "image": "runs/2026-12-03/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "소문이든 진실이든 내 TV만 안 꺼지면 돼요. 너는 넘긴다 파야, 사실무근 파야?",
+      "on_screen_text": "너의 선택은?",
+      "image": "runs/2026-12-03/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-03/thumbnail.jpg",
+  "video_file": "videos/2026-12-03.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-03T18:35:20+09:00"
+}
