@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-05",
+  "status": "success",
+  "started_at": "2026-12-05T01:28:55+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-05T01:28:55+09:00",
+      "note": "",
+      "seconds": 20.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-05T01:29:16+09:00",
+      "note": "",
+      "seconds": 13.4
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-05T01:29:29+09:00",
+      "note": "",
+      "seconds": 41.2
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-05T01:30:10+09:00",
+      "note": "",
+      "seconds": 60.0
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-05T01:31:10+09:00",
+      "note": "1차",
+      "seconds": 18.4
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-05T01:31:29+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 65,
+        "hook": 72,
+        "clarity": 66,
+        "visual": 78,
+        "subtitle": 75,
+        "safety": 72
+      },
+      "overall": 70,
+      "pass": true,
+      "issues": [
+        "scene 4 대본의 '스타 패널 4명 + 아빠 5명 전부'는 산수가 헷갈림. 4명(패널)+1명(박철규)=5명이라면 말이 맞지만 대본에 그 설명이 없어 시청자가 오류로 읽을 수 있음. 실제 출연자 구성은 확인 필요.",
+        "실존 인물(박철규 아나운서)의 실명과 방송 사건(지각 사유, 9개월 딸, 미스코리아 발언)을 다룸. 보도·방송 내용과 일치하는지 확인 필요. 특히 '미스코리아 보낼 거래요'는 농담성 발언이 과장됐을 수 있어 확인 필요.",
+        "첫 프레임의 훅은 호기심을 끌지만 '이게 무슨 소리냐고요?'로 한 번 더 끌어서 정보 공개가 늦음. 전체 51초는 쇼츠로 약간 긴 편.",
+        "재미 면에서 반전은 아빠 5명 장면 하나뿐이고 나머지는 상황 설명 위주. 마지막 질문형 CTA 외에 드립이 약함.",
+        "scene 4 프레임은 아빠 캐릭터 5명이 모두 다른 종이고 아기와 크기·종이 제각각이라 장면 구분이 약간 산만함. 시선이 분산됨.",
+        "scene 2 프레임에서 중간 자막이 인물의 다리 쪽을 가림. 큰 문제는 아니지만 인물 위에 겹침.",
+        "마지막 프레임(scene 7)의 사무실 배경은 '생방송 스튜디오' 맥락과 약간 어긋남. 문제는 아니지만 질문 장면으로 허용 가능."
+      ],
+      "retry_target": null,
+      "feedback": "합격입니다. 개선 팁: (1) scene 4를 '패널 4명 + 박철규 본인까지 아빠 5명'처럼 숫자 구성을 한 문장으로 풀어 써서 헷갈림을 없애세요. (2) 실명과 발언(특히 미스코리아 언급)은 원 기사와 대조해 과장이 없는지 확인하고, 필요하면 '~라고 해요'로 톤을 낮추세요. (3) 첫 문장 뒤의 '이게 무슨 소리냐고요?'는 빼거나 줄여 훅을 3초 안에 끝내고 전체 길이를 40초대로 줄이세요. (4) 아빠 5명 장면에 짧은 드립(예: 기저귀 가방 든 아빠들)을 하나 더 넣어 웃음 포인트를 늘리세요. (5) 중간 자막은 인물의 얼굴·몸을 가리지 않게 약간 아래로 내리세요."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘 트렌드는 '생활밀착 예능·육아 이슈'(박철규 아빠 생방송, 조관우 싱글대디, 이선민 금연 후폭풍)와 '연말 시상식 MC 라인업', 그리고 비트코인 14% 폭락 공포가 섞인 날",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "박철규",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "\"분유 먹이느라\" 생방송 지각?...9개월 딸 안고 등장한 박철규 아나",
+          "‘아침마당’ 박철규 아나운서에 스타 패널 4명…아빠 5명 모두 아이 안고 생방송 [Oh!쎈 이슈]",
+          "KBS 박철규 아나 \"9개월 딸 미스코리아 보낼 것\""
+        ],
+        "topic": "9개월 딸 안고 생방송 지각한 박철규 아나, '아침마당'이 아빠 5명 육아 방송이 된 사연",
+        "why_now": "'분유 먹이느라 생방송 지각', '아빠 5명 모두 아이 안고 생방송' 기사로 화제",
+        "angle": "\"생방송 5분 전, 분유 타다가 벌어진 일\" 30초 상황극 + 아빠 5명 모두 아이 안은 장면 정리, 미스코리아 보낼 거라는 딸바보 발언 드립",
+        "target": "20~40대 부모, 아침 방송 시청층",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "아기 얼굴·개인정보 노출은 피하고 방송 장면 위주로 구성"
+      },
+      {
+        "rank": 2,
+        "keyword": "조관우",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "조관우, 이혼 후 홀로 두 아들 양육…\"45일간 패스트푸드 먹여\"",
+          "황정민 옆 배우, 유명 가수였다..조관우, 성대결절로 방황→홀로 두 아들 키운 사연 ('특종세상')",
+          "가수 조관우, 부친 조통달 앞에서 진땀 뻘뻘...아들 조휘 공개도"
+        ],
+        "topic": "조관우가 이혼 후 홀로 두 아들 키우며 '45일간 패스트푸드' 먹인 사연",
+        "why_now": "'특종세상' 방영 후 성대결절 방황, 두 아들 양육 사연과 부친 조통달 앞 진땀 장면이 기사화",
+        "angle": "\"45일 패스트푸드 아빠\" 숫자 훅으로 시작해 서툰 싱글대디 에피소드 정리, 아버지 앞에서 진땀 뻘뻘 포인트 강조",
+        "target": "30~60대, 가족·힐링 예능 시청층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "이혼·가정사 소재라 조롱 없이 응원 톤 유지, 전 배우자 언급 지양"
+      },
+      {
+        "rank": 3,
+        "keyword": "문희경",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "61세 문희경, 라인댄스 세계대회 1위…‘나잇살’ 관리에도 도움 될까 [바디플랜]",
+          "992회",
+          "문희경, 4년 전 모친상 이어 올해 부친상 \"트로트 방송 출연…가장 큰 효도\" (라스)"
+        ],
+        "topic": "61세 문희경, 라인댄스 세계대회 1위의 반전 근황",
+        "why_now": "'라인댄스 세계대회 1위', '라스' 출연에서 트로트 방송이 가장 큰 효도였다는 발언 보도",
+        "angle": "\"61세가 세계 1위?\" 반전 훅 + 나잇살 관리 운동 소재, 라스 출연 에피소드 하이라이트",
+        "target": "40~60대 여성, 건강·운동 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "부모님 상(喪) 언급은 가볍게 소비하지 말고 진정성 있게 다룰 것"
+      },
+      {
+        "rank": 4,
+        "keyword": "부자 아빠 가난한 아빠",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "은행도 정부도 필요 없다더니…“재산 0원 될 수도” 비트코인 종말론 다시 고개 [이윤정 기자의 소소월드]",
+          "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
+          "블록체인 무용지물 공포에 …가상자산시장 ‘와르르’"
+        ],
+        "topic": "비트코인 하루 14% 폭락, '부자 아빠 가난한 아빠'가 다시 소환된 이유",
+        "why_now": "'비트코인 하루 새 14% 폭락', '재산 0원 될 수도 종말론' 기사로 저자의 비트코인 관련 발언이 재조명된 것으로 추정",
+        "angle": "\"하루 14%면 내 월급 얼마?\" 숫자 충격 비교 + 인터넷 반응 정리, 이슈 30초 요약",
+        "target": "20~40대 투자 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 권유·특정 전망 단정 금지, 뉴스 제목에 없는 저자 발언은 지어내지 말고 검색 급상승 맥락만 다룰 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "경상북도",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "[산청소식]군, 산청향교 기로연 등",
+          "경북도 새마을지도자대회 열려…종합평가 대상에 청도군",
+          "울산울주군새마을회, 지역사회 발전 위한 화합과 결속 다져"
+        ],
+        "topic": "경북 새마을지도자대회 종합평가 대상은 청도군, 지역 소식 한눈에",
+        "why_now": "'경북도 새마을지도자대회 열려…종합평가 대상에 청도군' 등 지역 행사 기사",
+        "angle": "지역 소식 30초 브리핑, '우리 동네가 대상?' 식 지역민 공유형 포맷",
+        "target": "경북 지역민, 새마을 관계자",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": "지역 행정 홍보성 소재라 바이럴성은 낮음"
+      },
+      {
+        "rank": 6,
+        "keyword": "sbs",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Jun Hyun-moo to Host MBC and SBS Entertainment Awards on Consecutive Days",
+          "Jun Hyun-moo, Cha Tae-hyun and Joo Woo-jae Confirmed as the 3 MCs for the 2026 SBS Entertainment Awards",
+          "Jeon Hyun-moo, Jang Do-yeon, and Rescene's Minami Confirmed as MCs for the '2026 MBC Broadcasting Entertainment Awards' [Official]"
+        ],
+        "topic": "전현무가 MBC·SBS 연예대상을 이틀 연속 진행, 3사 MC 라인업 정리",
+        "why_now": "'Jun Hyun-moo to Host MBC and SBS Entertainment Awards on Consecutive Days', SBS MC는 전현무·차태현·주우재 확정",
+        "angle": "\"전현무, 연말 이틀 연속 출근\" 드립 + MC 조합 케미 예측, 방송사별 MC 한 장 정리",
+        "target": "예능 시청자 20~40대",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 7,
+        "keyword": "정연",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "트와이스 정연, 슬림해지니 청순미 폭발..시선강탈",
+          "트와이스 아닌 배우 유정연, 허광한과 설렘 케미",
+          "트와이스 정연, 허광한 만났다…뮤비 속 격투하다 포옹하는 '엽기 커플'"
+        ],
+        "topic": "트와이스 정연, 허광한과 뮤비 속 '엽기 커플' 케미",
+        "why_now": "'허광한 만났다…뮤비 속 격투하다 포옹하는 엽기 커플', '슬림해진 근황' 기사",
+        "angle": "격투하다 포옹하는 뮤비 반전 장면 요약 + 팬 반응 드립, 동명이인(배우 유정연) 혼동 포인트",
+        "target": "트와이스·K팝 팬, 10~30대",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "외모·체중 평가는 피하고 뮤비 콘텐츠 중심으로"
+      },
+      {
+        "rank": 8,
+        "keyword": "이선민",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "‘나 혼자 산다’ 이선민, 금연의 뜻밖의 후폭풍…101kg 찍고 구성환 추월",
+          "\"담배 피우다 걸리면 1억 기부\"…구성환, 스튜디오 발칵 뒤집은 '역대급 금연' 선언 ('나혼산')",
+          "이선민 “금연 시작 후 몸무게 101kg 찍어”…‘닭다리 발골’ 먹방까지"
+        ],
+        "topic": "'나 혼자 산다' 이선민, 금연했더니 101kg 찍고 구성환 추월",
+        "why_now": "'금연 후 몸무게 101kg', 구성환 '담배 걸리면 1억 기부' 선언 기사",
+        "angle": "\"금연의 뜻밖의 후폭풍\" 반전 훅 + 닭다리 발골 먹방 하이라이트, 1억 기부 내기 드립",
+        "target": "20~40대 나혼산 시청층",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": "체중 비하 없이 금연 성공 응원 톤 유지"
+      },
+      {
+        "rank": 9,
+        "keyword": "온통대전",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "[기획]온통대전 2.0, 성적표는 '합격점'… 진짜 승부는 지금부터",
+          "대전시, 온통대전 연말 동행 소비 이벤트…\"소상공인에 활력\"",
+          "가입자 120만명 쑥쑥…골목상권 깨운 지역화폐 '온통대전 2.0'"
+        ],
+        "topic": "가입자 120만 돌파 온통대전 2.0, 연말 이벤트 혜택 정리",
+        "why_now": "'가입자 120만명', '연말 동행 소비 이벤트' 기사",
+        "angle": "\"대전 사는 사람만 아는 혜택\" 30초 정리, 쓰는 법과 이벤트 체크리스트",
+        "target": "대전 시민, 지역화폐 사용자",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "이벤트 조건은 공식 공지 확인 필요, 기사에 없는 혜택 금액 추정 금지"
+      },
+      {
+        "rank": 10,
+        "keyword": "한지민",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "박정수, 한지민에 이서진 잡도리 꿀팁 전수…비결 뭘까 (그사친)",
+          "농담? 선 넘었다...\"갱년기\" \"나도 미혼\" 이서진·성시경 비판받은 이유",
+          "\"교통카드 연속 분실에 박정수 폭발 직전\" 김용건, 암스테르담 대소동"
+        ],
+        "topic": "박정수가 한지민에게 전수한 '이서진 잡도리 꿀팁', 그사친 케미",
+        "why_now": "'박정수, 한지민에 이서진 잡도리 꿀팁 전수', 암스테르담 교통카드 분실 대소동 기사",
+        "angle": "\"이서진 다루는 법\" 꿀팁 상황극 + 박정수 폭발 직전 교통카드 에피소드 정리",
+        "target": "예능 시청자 30~50대",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "이서진·성시경 '갱년기' 농담 비판 이슈가 함께 언급되므로 해당 논란은 조롱 없이 사실만 다루거나 제외"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량이 2000+로 가장 높고 재미 점수도 8점으로 가장 높음. 생방송 지각 이유가 분유라는 점, 아빠 5명이 전부 아이를 안고 생방송을 했다는 점, 딸을 미스코리아 보내겠다는 딸바보 발언까지 웃음 포인트가 많고 리스크도 낮음. 사실은 news 제목에 있는 내용(분유 먹이느라 지각, 9개월 딸 안고 등장, 스타 패널 4명, 아빠 5명 모두 아이 안고 생방송, 미스코리아 보낼 것)만 사용하고 숫자는 그대로 인용함. 계산 없음.",
+    "title": "생방송 지각 이유가 분유? 아침마당 대참사",
+    "hook": "생방송에 지각했는데 이유가 분유래요",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft pastel lighting, cute characters, high detail, clean background",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "생방송에 지각했는데 이유가 분유래요. 이게 무슨 소리냐고요?",
+        "on_screen_text": "지각 사유 실화냐",
+        "image_prompt": "A shocked cartoon bear in a suit running toward a TV studio door holding a baby milk bottle, comic sweat drops, bright studio hallway"
+      },
+      {
+        "id": 2,
+        "narration": "오늘 검색어 터진 박철규 아나운서 얘기예요. 아침마당 생방송 직전에 딸 분유를 먹이다가 늦었대요.",
+        "on_screen_text": "분유 먹이느라",
+        "image_prompt": "A cute cartoon bear in a necktie feeding a bottle to a tiny baby bunny in a cozy room, clock on the wall showing time running out"
+      },
+      {
+        "id": 3,
+        "narration": "그리고 결국 9개월 딸을 안고 방송에 등장했어요. 생방송에 아기 동반 출근, 이거 실화입니다.",
+        "on_screen_text": "아기 안고 등장",
+        "image_prompt": "A cartoon bear host in a suit carrying a tiny baby bunny in arms, walking onto a bright TV stage with spotlights, surprised audience of small animals"
+      },
+      {
+        "id": 4,
+        "narration": "여기서 반전. 스타 패널 4명이 나왔는데, 아빠 5명이 전부 아이를 안고 생방송을 했어요.",
+        "on_screen_text": "아빠 5명 전원 육아",
+        "image_prompt": "Five cartoon animal dads in a row on a TV studio couch, each cradling a baby animal, chaotic cute scene, warm lighting"
+      },
+      {
+        "id": 5,
+        "narration": "아침마당이 순식간에 아빠 육아 방송이 된 거죠. 시청자도 이건 예상 못 했을 걸요.",
+        "on_screen_text": "육아 방송 됐다",
+        "image_prompt": "A TV studio turned into a nursery with floating baby bottles, plush toys and a tiny crib on stage, cartoon cat camera operator laughing"
+      },
+      {
+        "id": 6,
+        "narration": "심지어 딸은 미스코리아 보낼 거래요. 아직 9개월인데요. 딸바보 인정.",
+        "on_screen_text": "미스코리아 예약",
+        "image_prompt": "A proud cartoon bear dad holding a baby bunny wearing a tiny sparkly crown and sash, confetti falling, pink glowing background"
+      },
+      {
+        "id": 7,
+        "narration": "분유 한 통에 생방송이 뒤집혔습니다. 여러분은 아기 안고 출근 가능? 아니면 절대 안 돼?",
+        "on_screen_text": "너라면 가능?",
+        "image_prompt": "A cartoon split scene: a happy cat holding a baby on the left, a grumpy dog crossing arms on the right, office background, bright colors"
+      }
+    ],
+    "description": "분유 먹이느라 생방송에 지각한 박철규 아나운서, 9개월 딸을 안고 등장하자 아침마당이 아빠 5명 육아 방송이 됐어요. 아기 안고 출근, 여러분 생각은?\n#박철규 #아침마당 #쇼츠",
+    "tags": [
+      "박철규",
+      "박철규아나운서",
+      "아침마당",
+      "KBS",
+      "생방송",
+      "육아",
+      "딸바보",
+      "아빠육아",
+      "쇼츠",
+      "이슈"
+    ],
+    "comment_question": "아기 안고 출근, 가능 vs 절대 안 됨? 편 갈라서 댓글 ㄱㄱ"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 51.55,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Daily Beetle",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Daily Beetle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "생방송에 지각했는데 이유가 분유래요. 이게 무슨 소리냐고요?",
+      "on_screen_text": "지각 사유 실화냐",
+      "image": "runs/2026-12-05/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "오늘 검색어 터진 박철규 아나운서 얘기예요. 아침마당 생방송 직전에 딸 분유를 먹이다가 늦었대요.",
+      "on_screen_text": "분유 먹이느라",
+      "image": "runs/2026-12-05/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "그리고 결국 9개월 딸을 안고 방송에 등장했어요. 생방송에 아기 동반 출근, 이거 실화입니다.",
+      "on_screen_text": "아기 안고 등장",
+      "image": "runs/2026-12-05/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "여기서 반전. 스타 패널 4명이 나왔는데, 아빠 5명이 전부 아이를 안고 생방송을 했어요.",
+      "on_screen_text": "아빠 5명 전원 육아",
+      "image": "runs/2026-12-05/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "아침마당이 순식간에 아빠 육아 방송이 된 거죠. 시청자도 이건 예상 못 했을 걸요.",
+      "on_screen_text": "육아 방송 됐다",
+      "image": "runs/2026-12-05/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "심지어 딸은 미스코리아 보낼 거래요. 아직 9개월인데요. 딸바보 인정.",
+      "on_screen_text": "미스코리아 예약",
+      "image": "runs/2026-12-05/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "분유 한 통에 생방송이 뒤집혔습니다. 여러분은 아기 안고 출근 가능? 아니면 절대 안 돼?",
+      "on_screen_text": "너라면 가능?",
+      "image": "runs/2026-12-05/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-05/thumbnail.jpg",
+  "video_file": "videos/2026-12-05.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-05T01:31:29+09:00"
+}
