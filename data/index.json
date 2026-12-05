@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-06",
+    "status": "success",
+    "title": "맨유 버스는 막혔는데 부상자만 먼저 온 날",
+    "overall": 70,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-06/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 42.52
+  },
+  {
     "date": "2026-12-05",
     "status": "success",
     "title": "생방송 지각 이유가 분유? 아침마당 대참사",

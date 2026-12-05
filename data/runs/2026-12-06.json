@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-06",
+  "status": "success",
+  "started_at": "2026-12-06T01:38:44+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-06T01:38:44+09:00",
+      "note": "",
+      "seconds": 21.6
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-06T01:39:05+09:00",
+      "note": "",
+      "seconds": 20.8
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-06T01:39:26+09:00",
+      "note": "",
+      "seconds": 37.2
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-06T01:40:03+09:00",
+      "note": "",
+      "seconds": 45.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-06T01:40:49+09:00",
+      "note": "1차",
+      "seconds": 21.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-06T01:41:10+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 22.5
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-06T01:41:33+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 25.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-06T01:41:58+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 40.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-06T01:42:39+09:00",
+      "note": "2차",
+      "seconds": 24.5
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-06T01:43:03+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 39.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-06T01:43:42+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 34.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-06T01:44:17+09:00",
+      "note": "3차",
+      "seconds": 22.4
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-06T01:44:39+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 50,
+        "hook": 60,
+        "clarity": 60,
+        "visual": 65,
+        "subtitle": 55,
+        "safety": 70
+      },
+      "overall": 58,
+      "pass": false,
+      "issues": [
+        "재미 부족: 뉴스를 읽어 주는 톤이다. 반전은 '부상자 1명만 도착'이라는 한 줄뿐이고 드립과 리듬이 약하다. 6번 장면의 출근길 비유도 웃음 포인트가 약하다.",
+        "훅이 모호하다: '딱 한 명'이 누구인지, 왜 중요한지 첫 3초에 전달되지 않는다. 첫 프레임은 여우 두 마리가 걷는 평범한 장면이라 스크롤을 멈출 만한 요소가 없다.",
+        "사실관계 확인 필요: 포체티노가 맨유 감독으로서 페르난데스 주장에게 발언했다는 내용, '발레바'의 소속과 부상 여부, 복면 팬 시위로 버스가 막혔다는 내용은 모두 확인이 필요하다. 근거가 약하면 실존 인물과 단체를 단정하는 표현은 완화해야 한다.",
+        "길이와 설명이 안 맞는다: 설명란에는 '30초 요약'이라고 썼는데 실제 영상은 약 51.5초다. 쇼츠로는 길고 완주율에 불리하다.",
+        "자막 위치 문제: 하단 자막이 화면 중앙의 캐릭터와 소품 위에 겹친다. 2번째 프레임에서는 시계를, 3번째 프레임에서는 여우 몸통을 가린다. 상단 검은 박스 자막과 하단 강조 자막이 이중으로 나와 산만하다.",
+        "자막 싱크 이상: 2번째 프레임의 '나왔습니다 킥오프는'은 나레이션의 한 구간을 중간에서 끊은 것으로 보인다. 문장 단위로 끊기지 않아 읽기 어렵다.",
+        "비주얼: 이미지 위아래에 블러 배경의 빈 여백이 크다. 장면 4에서는 '부상 붕대'가 확인되지 않고, 6번 프레임에서는 여우가 책상 위에 서 있어 구도가 어색하다. 동물 캐릭터가 실제 맨유나 축구 맥락과 연결되지 않는다.",
+        "장면 5 이미지와 대본의 연결이 약하다. '포체티노'와 '페르난데스'가 올빼미와 사자로 표현되어 누가 누구인지 시청자가 알 수 없다."
+      ],
+      "retry_target": "planner",
+      "feedback": "대본을 다시 써 주세요. (1) 훅은 첫 문장에서 상황과 반전 소재를 한 번에 보여 주세요. 예: '선수단 버스는 시위에 막혔는데, 부상으로 빠진 선수만 경기장에 제일 먼저 왔습니다.' (2) 정보 나열 대신 비유나 드립을 2~3개 넣고, 마지막 반전에 웃음 포인트를 두세요. (3) 포체티노, 페르난데스, 발레바 관련 내용은 출처로 확인하세요. 확인되지 않으면 실명 단정 표현을 빼고 '~라는 보도', '~로 알려졌다'로 쓰세요. 시위 팬을 조롱하는 뉘앙스도 피하세요. (4) 길이를 30~35초로 줄이고(장면 5와 6 통합 또는 삭제), 설명란의 '30초'와 맞추세요. (5) 이미지 프롬프트에는 맨유를 연상시키는 붉은 유니폼과 버스를 분명히 넣고, 주요 인물 캐릭터를 장면마다 일관되게 유지하세요. 재작업 때 effector는 자막을 화면 하단 안전 영역으로 내리고 문장 단위로 끊으세요. 상단 박스와 하단 자막이 중복되지 않게 정리하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 60,
+        "hook": 70,
+        "clarity": 70,
+        "visual": 62,
+        "subtitle": 68,
+        "safety": 75
+      },
+      "overall": 66,
+      "pass": false,
+      "issues": [
+        "캐릭터 일관성 붕괴: 씬1(등번호 11 저지, 3D 스타일), 씬4(V넥 저지, 다른 얼굴·장갑)에서 여우 디자인이 서로 다르다. 기획서에는 '같은 여우'라고 되어 있다. 씬2는 아예 플랫한 일러스트 화풍이다. 프레임에서 확인되는 붕대 감은 발도 없어서 '부상자'라는 핵심 설정이 시각적으로 전달되지 않는다.",
+        "씬6 프레임에서 여우가 부상 설정 없이 트로피를 들고 있다. 버스는 왼쪽 가장자리에 아주 작게 보여서 '버스는 못 오고 혼자 왔다'는 대비가 약하다.",
+        "씬2의 TEAM BUS 이미지는 군중 속 복면 팬과 여우 캐릭터가 뒤섞여 있고 화풍이 달라서 어수선하다. 위쪽과 아래쪽 블러 배경 여백이 커서 화면 활용도가 떨어진다.",
+        "자막 끊김 문제: 씬4 자막이 '줄 1명 도착했다'로 잘려서 '속보 한 줄'의 '한'이 빠져 어색하다. 씬1 '선수단 버스는 시위에'처럼 문장 중간에서 끊기는 청크도 있다. 하단 자막이 캐릭터의 다리·몸통을 일부 가린다. 상단 온스크린 텍스트의 검은 박스는 투박하다.",
+        "길이 불일치: 설명란은 '30초 요약'인데 실제 영상은 42.6초다. 쇼츠로서 템포도 약간 늘어진다.",
+        "재미: 훅의 반전은 괜찮다. 하지만 씬3 '한강 다리 정체'와 씬5 '심호흡' 구간이 밋밋해서 중반에 이탈할 수 있다. 마지막 질문 '그대로 할까요 미룰까요?'도 댓글 유도로는 약하다.",
+        "사실 확인 필요: '발레바'와 '포체티노 감독'이 맨유 소속·지휘 관계인지 확인 필요. 복면 팬 시위로 버스가 막혔다는 보도와 '경기도 못 뛸 위기'라는 표현도 출처 확인 필요. 단정적 표현은 피하고 '~라는 보도'로 유지할 것.",
+        "실존 선수·감독 이름을 쓰면서 '부상자만 출근, MVP는 지각 안 한 사람' 식으로 조롱하는 톤이다. 개인 비하로 읽히지 않게 수위 점검이 필요하다."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 모든 씬 image_prompt에 동일한 캐릭터 고정 문구를 넣으세요. 예: 'same orange fox, red jersey number 11, white bandage clearly wrapped on left front paw'. 같은 seed나 스타일 토큰('vibrant 3D cartoon')을 전 씬에 통일하고, 씬2의 플랫 일러스트 화풍은 3D 카툰으로 다시 생성하세요. 2) 씬1·4·6에서는 붕대 감은 발을 클로즈업 또는 중앙 구도로 보이게 하고, 멀리 막힌 빨간 버스를 더 크고 명확하게 배치해 '혼자 먼저 도착' 대비를 살리세요. 3) 씬2는 군중을 단순화하고 복면 쓴 팬 실루엣만 남기세요. 4) 이미지가 위아래 블러 여백 없이 1080x1920을 꽉 채우도록 세로 구도로 다시 뽑으세요. 5) (effector 참고) 자막은 의미 단위로 끊어 '속보 한 줄' 앞부분이 잘리지 않게 하고, 위치를 약간 아래로 내려 캐릭터를 가리지 않게 하세요. 6) (planner 참고) 설명란의 '30초'는 실제 길이에 맞게 고치고, 선수·감독 이름과 시위 내용은 '~라는 보도' 형태로 완화하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 62,
+        "hook": 72,
+        "clarity": 72,
+        "visual": 68,
+        "subtitle": 78,
+        "safety": 78
+      },
+      "overall": 70,
+      "pass": true,
+      "issues": [
+        "visual: 프레임 f1(버스 멈춤)과 f3(MVP)에서 기획서가 지정한 왼쪽 앞발 흰 붕대가 보이지 않습니다. 붕대는 '부상자'라는 핵심 설정이라 장면 2와 6에서 설정이 빠진 것으로 보입니다. f0과 f2에서는 붕대가 보입니다.",
+        "visual: 버스 차체의 글자가 깨져 있습니다. f2는 'CEATTALL', f3은 'Fnwft Bubs'로 읽힙니다. 이미지 모델이 만든 가짜 글자가 그대로 노출됩니다.",
+        "visual: f1에서 시위대가 복면을 쓴 검은 실루엣에 눈이 빛나는 모습입니다. 다소 위협적으로 보여 가벼운 톤과 어긋납니다. f3에는 생각 구름과 전구가 2개 떠 있는데, 대본에는 아이디어를 떠올리는 대목이 없어 의미 없는 장식입니다.",
+        "visual: 주인공이 여우 캐릭터라 실제 선수 발레바와 연결이 약합니다. 부상자가 여우라는 점은 자막과 나레이션으로만 전달됩니다.",
+        "clarity: 장면 3의 '한강 다리 정체' 비유는 장면 2의 시위로 막힌 상황과 이미지가 달라 흐름이 한 번 끊깁니다. 장면 5의 포체티노 부엉이는 4장 프레임 샘플에 나오지 않아 확인하지 못했습니다.",
+        "fun: 반전은 '부상자만 먼저 도착'과 'MVP는 지각 안 한 사람' 정도로, 드립이 한두 줄에 그칩니다. 중간 장면(2~5)은 상황 설명 위주라 뉴스 요약 톤에 가깝고, 리듬 변화가 부족합니다.",
+        "safety: 실제 인물(발레바, 포체티노)과 시위 보도를 다룹니다. 대본이 '보도예요', '알려졌어요'로 출처를 흐려 둔 점은 좋습니다. 다만 시위, 선수 부상, 감독 발언의 사실 여부는 업로드 전 확인 필요합니다. 복면 팬을 검은 실루엣으로 처리한 것은 안전한 편입니다.",
+        "기타: 영상 길이가 42.6초인데 description에는 '30초 요약'이라고 적혀 있어 불일치합니다. 오디오와 해상도 등 자동 측정 이상은 없고, 이미지는 cloudflare 6장, TTS는 edge로 placeholder나 mock은 아닙니다.",
+        "subtitle: 하단 자막은 노란 강조와 검은 외곽선으로 가독성이 좋고 얼굴을 가리지 않습니다. 상단 검은 박스 자막과 하단 자막이 함께 떠서 다소 번잡합니다. f2의 '줄 1명 도착했다'처럼 문장이 중간에 잘려 보이는 구간이 있습니다."
+      ],
+      "retry_target": null,
+      "feedback": "합격입니다. 개선 팁: (1) 훅은 '부상자만 먼저 도착'이라는 아이러니가 좋으니, 1초 안에 버스 정체와 부상자 도착이 대비되도록 첫 컷에서 버스를 더 크게, 붕대를 더 선명하게 보여주세요. (2) 장면 2와 6의 이미지 프롬프트에 붕대 위치를 더 강하게 지정하고, 'no text on bus, no letters, no logo'를 추가해 깨진 글자를 막으세요. (3) 장면 3의 한강 비유를 장면 2의 도로 배경과 이어지게 바꾸거나, 더 센 드립으로 교체해 중반 리듬을 살리세요. (4) 장면 6의 불필요한 전구 구름은 빼고, 'MVP는 지각 안 한 사람' 대사에 맞춰 트로피를 든 표정 컷으로 마무리하세요. (5) description의 '30초 요약'을 실제 길이에 맞게 수정하세요. (6) 업로드 전에 시위 보도와 발레바 부상 여부를 한 번 더 확인하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘 트렌드는 '맨유 버스 시위·강등 위기 + 첼시 3-0 리버풀' 프리미어리그 난리 데이와 103조 철도망 계획, 페이커·레클레스 T1 재회까지 한국인이 공유하고 싶은 이슈가 몰렸다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "사업",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
+          "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
+          "[기획·분석] 수도권 서남부 철도 지도를 다시 그리다…‘신분당선 연장선’ 국가철도망 추가검토 반영의 의미와 과제"
+        ],
+        "topic": "103조 6000억 제5차 국가철도망 계획안, 내 동네엔 뭐가 생기나 30초 정리",
+        "why_now": "제5차 국가철도망 계획안 공개, GTX-D·E·F 구축 등 103조 6000억 규모, 인천공항서 KTX 바로 탄다는 소식",
+        "angle": "'인천공항에서 KTX 타고 부산까지 2시간 30분' 숫자 충격 비교 + 'GTX 이름 알파벳 다 쓰겠네' 드립. 철도 노선도를 빠르게 넘기는 30초 정리 형식",
+        "target": "수도권 거주 직장인, 부동산 관심층, 20~40대",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "특정 지역 집값·호재 단정 시 부동산 논란 소지. 계획안 단계임을 명시하고 확정된 것처럼 말하지 않기"
+      },
+      {
+        "rank": 2,
+        "keyword": "맨유",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이탈했던 발레바, 경기장 입성",
+          "'맨유 감독' 포체티노, '주장' B.페르난데스 향해 따끔한 한 마디...\"예의 갖추고 침착해야\"",
+          "[속보] 맨유, 경기도 못 뛸 위기! 복면 쓴 팬들 '충격 버막'...\"어디에도 가지 못하게 해라\" 시위→포체티노 직접 내렸다"
+        ],
+        "topic": "맨유 선수단 버스가 시위대에 막힌 사이 발레바 혼자 먼저 경기장 도착, 복면 팬 시위 현장",
+        "why_now": "[속보] 맨유 버스 시위에 발 묶인 사이 부상 이탈했던 발레바 경기장 입성, 복면 팬들 시위, 포체티노 '예의 갖추고 침착해야' 발언",
+        "angle": "'1명 도착했다' 상황극: 버스는 막히고 한 명만 도착한 그 순간을 과장된 출근길 지각 밈으로 재현. 이후 포체티노의 한마디 정리",
+        "target": "프리미어리그 팬, 맨유 팬, 20~30대 남성",
+        "fun_score": 8,
+        "risk": "medium",
+        "risk_note": "팬 시위·위협적 표현이 있어 폭력을 옹호하거나 특정 팬을 조롱하지 않고 상황 중심으로만 다루기"
+      },
+      {
+        "rank": 3,
+        "keyword": "chelsea f.c. vs liverpool f.c. standings",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
+          "Chelsea vs Liverpool LIVE! Premier League match updates, news and score",
+          "Chelsea 3-0 Liverpool: Premier League – as it happened"
+        ],
+        "topic": "첼시 3-0 리버풀, 카이세도 도움에 바르콜라 퇴장까지 경기 30초 요약",
+        "why_now": "Chelsea 3-0 Liverpool: Caicedo sets up victory as Barcola sent off 기사 다수",
+        "angle": "스코어와 퇴장 장면 중심 '이게 왜 난리냐면' 요약 + 리버풀 팬 반응 밈 모음. 경기 후 순위표 변화 한 컷 비교",
+        "target": "프리미어리그 팬, 리버풀·첼시 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 4,
+        "keyword": "울브스 대 사우샘프턴",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "Championship: Wolves 4-0 up against Southampton and heading top; Stoke and West Brom also winning",
+          "Match Pack: Wolves vs Saints",
+          "Peixoto | 'We’re going to be ready to play a good game' | Men's First-Team | Latest News"
+        ],
+        "topic": "챔피언십 울브스, 사우샘프턴 상대 4-0 앞서며 선두 질주",
+        "why_now": "Championship: Wolves 4-0 up against Southampton and heading top 기사",
+        "angle": "'울브스가 챔피언십 1위에 올랐다' 스코어 중심 숏 정리와 한국 팬 입장에서 본 울브스 근황 드립. 4-0 스코어보드 임팩트 강조",
+        "target": "프리미어리그·챔피언십 팬, 울버햄튼 팬",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "뉴스 제목이 경기 중간 상황(4-0 앞서는 중)이므로 최종 결과로 단정하지 않기"
+      },
+      {
+        "rank": 5,
+        "keyword": "ngoại hạng anh",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Kết quả bóng đá Chelsea - Liverpool: Phục hận bằng chiến thắng \"3 sao\" (Ngoại hạng Anh)",
+          "HLV Iraola dùng trợ lý giải thích lỗi cản người với trọng tài",
+          "Xabi Alonso chật vật dập tắt sự chỉ trích trước thềm đại chiến Liverpool"
+        ],
+        "topic": "베트남 매체가 주목한 첼시-리버풀 3-0 '복수의 3골', 알론소 감독 비판 압박",
+        "why_now": "베트남어 기사: 첼시-리버풀 3-0 승리, 알론소 비판 속 리버풀전, 이라올라 감독 '블로킹 반칙' 심판 해명 논란",
+        "angle": "'베트남 매체는 이 경기를 이렇게 봤다' 해외 반응 시리즈. 제목 번역 중심으로 해외 시선 비교",
+        "target": "해외축구 팬, 해외 반응 콘텐츠 선호층",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "베트남어 기사 제목만 근거라 세부 내용은 추측하지 않기. 검색 키워드가 베트남어라 한국 시청자 수요는 제한적"
+      },
+      {
+        "rank": 6,
+        "keyword": "man utd vs coventry city",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Manchester United vs Coventry City: Premier League preview, team news, stats & head-to-head",
+          "Bournemouth vs Hull City LIVE! Premier League match updates, news and score",
+          "Audition time at Hull City as Sergej Jakirovic looks for Oli McBurnie's stand-in"
+        ],
+        "topic": "맨유 vs 코번트리 시티 프리뷰, 시위 속에 치르는 경기 체크포인트",
+        "why_now": "Manchester United vs Coventry City 프리뷰 기사와 맨유 버스 시위 이슈가 겹침",
+        "angle": "경기 전 3가지 관전 포인트 + 팀 뉴스 숏 정리. 맨유 시위 이슈와 연결한 '오늘 맨유 경기 볼 이유'",
+        "target": "맨유 팬, 프리미어리그 팬",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "프리뷰 제목만 근거이므로 라인업·전적 수치를 지어내지 않기"
+      },
+      {
+        "rank": 7,
+        "keyword": "코모",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "\"대충격\" '19위' 강등 위기 맨유 진짜 안 풀린다…레알 마드리드, 2004년생 니코 파스 '8000만 유로' 바이백 옵션 보유",
+          "아스널, MU와 Nico Paz 영입 경쟁 합류…Arteta 요청으로 뛰어들었다",
+          "초대박! '강등 위기' 맨체스터 유나이티드 구할 구세주 등장? 포체티노 체제 '1호 영입' 후보로 파스 급부상→\"1372억 지불할 여력 충분해\""
+        ],
+        "topic": "강등 위기 맨유의 구세주? 코모 니코 파스 영입설, 레알 바이백 8000만 유로",
+        "why_now": "맨유 19위 강등 위기, 레알이 니코 파스 8000만 유로 바이백 보유, 아스널도 영입 경쟁 합류, 포체티노 1호 영입 후보 급부상",
+        "angle": "'8000만 유로(약 1372억)'를 일상 물건으로 환산하는 숫자 충격 비교 + 맨유·아스널·레알 삼파전 구도 정리",
+        "target": "이적시장 관심 축구 팬, 맨유·아스널 팬",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "이적설은 추측성 보도이므로 확정 표현 금지. '~라는 보도' 형식 유지"
+      },
+      {
+        "rank": 8,
+        "keyword": "레드불 t1",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "SOOP, '레드불 리그 오브 잇츠 오운 2026' 한국어 생중계",
+          "레클레스와 T1 재회, SOOP LoL 레드불 이벤트전 생중계",
+          "[LCK] 페이커 옆에 다시 선 레클레스…T1, 유럽 3대 강호와 격돌"
+        ],
+        "topic": "페이커 옆에 다시 선 레클레스, T1 재회 레드불 이벤트전",
+        "why_now": "[LCK] 페이커 옆에 다시 선 레클레스…T1, 유럽 3대 강호와 격돌, SOOP 한국어 생중계",
+        "angle": "'레클레스가 돌아왔다' T1 팬 감성 숏 + 유럽 3대 강호와의 이벤트전 관전 포인트 30초 정리",
+        "target": "LoL·T1 팬, 10~30대 e스포츠 시청층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "이벤트전이므로 공식전 결과처럼 과장하지 않기"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "스포츠중계",
+        "blocked_by": "별세"
+      },
+      {
+        "keyword": "이호재",
+        "blocked_by": "별세"
+      }
+    ]
+  },
+  "selected_attempt": 3,
+  "plan": {
+    "chosen_rank": 2,
+    "reason": "맨유는 검색량 5000+로 1위 후보와 동률이고 재미 점수는 8로 가장 높다. 버스는 막혔는데 부상자만 먼저 도착한 상황이 한 컷 개그로 바로 살아서 선택했다. QA 피드백에 따라 훅에서 상황과 반전을 한 번에 던지고, 드립은 출근길 정체 비유와 마지막 MVP 펀치라인으로 압축했다. 포체티노 발언은 확인된 사실로 단정하지 않고 '알려졌다'로 썼고, 이름은 발레바와 포체티노만 남겼다. 시위 팬은 조롱하지 않고 상황만 다뤘다. 장면 5와 6을 합쳐 6장면으로 줄였고 내레이션은 약 245자로 30~35초 분량이다. 계산은 없다.",
+    "title": "맨유 버스는 막혔는데 부상자만 먼저 온 날",
+    "hook": "선수단 버스는 시위에 막혔는데, 부상으로 빠진 선수만 경기장에 제일 먼저 왔습니다.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "선수단 버스는 시위에 막혔는데, 부상으로 빠진 선수만 경기장에 제일 먼저 왔습니다.",
+        "on_screen_text": "1명 도착",
+        "image_prompt": "vertical 9:16 full-frame composition, close-up of same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, the bandaged paw stepping forward in the center foreground, proud smiling face, walking through a bright stadium entrance arch, a large red team bus stopped on a road far behind in the distance, clearly visible and big, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      },
+      {
+        "id": 2,
+        "narration": "복면 쓴 팬들 시위로 맨유 버스가 발이 묶였다는 보도예요. 경기도 못 뛸 위기라는 말까지 나왔죠.",
+        "on_screen_text": "버스 멈춤",
+        "image_prompt": "vertical 9:16 full-frame composition, a large red team bus stopped in the center of a road, three simple dark silhouettes of masked fans standing in front of the bus with raised fists, plain bright sky behind, same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, peeking worriedly from a bus window, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      },
+      {
+        "id": 3,
+        "narration": "킥오프는 다가오는데 버스는 요지부동. 출근길 한강 다리 정체랑 똑같죠.",
+        "on_screen_text": "출근길 그 느낌",
+        "image_prompt": "vertical 9:16 full-frame composition, a large red team bus in a long line of cars on a bridge at sunrise, same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, sitting at the bus window looking at a giant round alarm clock icon floating beside it, a few sweat drops on the forehead, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      },
+      {
+        "id": 4,
+        "narration": "그때 속보 한 줄. 1명 도착했다. 발레바가 먼저 입성했다고 합니다.",
+        "on_screen_text": "속보 떴다",
+        "image_prompt": "vertical 9:16 full-frame composition, same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, waving happily with the bandaged paw raised in the center of the frame, standing at a quiet stadium gate, a big red team bus stuck on a road far in the background, clearly visible, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      },
+      {
+        "id": 5,
+        "narration": "포체티노 감독은 일단 침착하자고 했다고 알려졌어요. 심호흡부터 하자는 거죠.",
+        "on_screen_text": "일단 심호흡",
+        "image_prompt": "vertical 9:16 full-frame composition, a calm wise owl coach in a navy tracksuit gently patting the shoulder of same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, both taking a deep breath with eyes closed, a red team bus parked beside them, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      },
+      {
+        "id": 6,
+        "narration": "팀은 못 오고 부상자만 출근한 날. 오늘 MVP는 지각 안 한 사람이네요. 경기, 그대로 할까요 미룰까요?",
+        "on_screen_text": "오늘의 MVP",
+        "image_prompt": "vertical 9:16 full-frame composition, same orange fox, red jersey with a white star on the chest, white bandage clearly wrapped on left front paw, holding a golden trophy up in the center of a huge green pitch, bandaged paw clearly visible in the foreground, a big red team bus visible beyond the stadium wall, round thought clouds with a glowing light bulb icon floating above, vibrant 3D cartoon, soft lighting, high detail, bright colors, playful mood"
+      }
+    ],
+    "description": "버스는 시위에 막혔는데 부상으로 빠진 발레바만 먼저 도착했다는 맨유, 오늘 이게 왜 난리인지 30초 요약.\n#맨유 #프리미어리그 #축구쇼츠",
+    "tags": [
+      "맨유",
+      "맨체스터유나이티드",
+      "포체티노",
+      "발레바",
+      "프리미어리그",
+      "축구",
+      "쇼츠",
+      "버스시위"
+    ],
+    "comment_question": "버스가 막힌 이 상황, 경기를 그대로 해야 할까요 미뤄야 할까요? 너라면 어느 쪽?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 42.52,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Sneaky Snitch",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "선수단 버스는 시위에 막혔는데, 부상으로 빠진 선수만 경기장에 제일 먼저 왔습니다.",
+      "on_screen_text": "1명 도착",
+      "image": "runs/2026-12-06/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "복면 쓴 팬들 시위로 맨유 버스가 발이 묶였다는 보도예요. 경기도 못 뛸 위기라는 말까지 나왔죠.",
+      "on_screen_text": "버스 멈춤",
+      "image": "runs/2026-12-06/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "킥오프는 다가오는데 버스는 요지부동. 출근길 한강 다리 정체랑 똑같죠.",
+      "on_screen_text": "출근길 그 느낌",
+      "image": "runs/2026-12-06/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "그때 속보 한 줄. 1명 도착했다. 발레바가 먼저 입성했다고 합니다.",
+      "on_screen_text": "속보 떴다",
+      "image": "runs/2026-12-06/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "포체티노 감독은 일단 침착하자고 했다고 알려졌어요. 심호흡부터 하자는 거죠.",
+      "on_screen_text": "일단 심호흡",
+      "image": "runs/2026-12-06/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "팀은 못 오고 부상자만 출근한 날. 오늘 MVP는 지각 안 한 사람이네요. 경기, 그대로 할까요 미룰까요?",
+      "on_screen_text": "오늘의 MVP",
+      "image": "runs/2026-12-06/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-06/thumbnail.jpg",
+  "video_file": "videos/2026-12-06.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-06T01:44:39+09:00"
+}
