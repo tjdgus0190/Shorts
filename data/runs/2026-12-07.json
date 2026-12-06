@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-07",
+  "status": "success",
+  "started_at": "2026-12-07T01:39:04+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-07T01:39:04+09:00",
+      "note": "",
+      "seconds": 20.6
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-07T01:39:24+09:00",
+      "note": "",
+      "seconds": 14.2
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-07T01:39:39+09:00",
+      "note": "",
+      "seconds": 30.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-07T01:40:09+09:00",
+      "note": "",
+      "seconds": 47.8
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-07T01:40:57+09:00",
+      "note": "1차",
+      "seconds": 24.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-07T01:41:21+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 22.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-07T01:41:44+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 22.1
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-07T01:42:06+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 29.7
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-07T01:42:36+09:00",
+      "note": "2차",
+      "seconds": 21.5
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-07T01:42:57+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 50,
+        "hook": 66,
+        "clarity": 74,
+        "visual": 58,
+        "subtitle": 72,
+        "safety": 78
+      },
+      "overall": 63,
+      "pass": false,
+      "issues": [
+        "재미 부족: 첫 장면부터 끝까지 '4년 무승'을 반복하는 뉴스 요약 톤이다. 5번 장면의 '반전'은 메디슨 출전 가능이라는 정보 전달일 뿐 드립이나 의외성이 없다. 마지막 질문형 CTA도 평범하다.",
+        "훅이 약하다. '믿겠어요?'는 흔한 질문형이고, 첫 3초에 팀명이나 상대, 충격 포인트가 나오지 않는다. 팀이 토트넘이라는 점은 나레이션 후반에야 밝혀진다.",
+        "설명란의 '30초 요약'과 실제 길이 52.6초가 맞지 않는다. 대본에도 같은 정보가 반복된다. 3번 장면과 1번 장면 모두 '4년 넘게 못 이겼다'이고, 6번 장면의 '4년 징크스'까지 합쳐 같은 말이 4~5회 나온다.",
+        "f0 이미지의 전광판 글씨가 깨져 있다(SOLATS 등 의미 없는 글자). 닭 마스코트의 유니폼에는 나이키 로고가 보여 상표 위험이 있다. 또 기획서의 '빈 달력' 연출이 전달되지 않는다.",
+        "f1 장면은 곰 감독이 2D 셀 애니풍이고 다른 장면은 3D 풍이라 화풍이 통일되지 않았다. 생각풍선 속 트로피는 미식축구공처럼 보여 축구 장면과 어긋난다.",
+        "f3 장면은 기획서에 없는 흰 병아리가 저울에 올라가 있다. 닭은 저울 위에 서 있고, 대포(아스널)와 병아리(토트넘)의 비교 구도도 불명확하다. 자막 '4년 한을 푸는'이 저울 중앙에 겹쳐 있다.",
+        "자막이 화면 중앙의 인물과 오브젝트 위에 놓인다. f0에서는 닭 몸통, f3에서는 저울을 가린다. 상단 검은 박스 텍스트는 가독성이 좋지만, 상단 박스와 하단 자막이 동시에 보여 시선이 분산된다.",
+        "확인 필요: 데 제르비 감독의 '마지막으로 이긴 날을 재현하고 싶다'는 발언, 메디슨의 '아스널전 출전 가능' 보도, 4년 넘게 무승이라는 기간은 사실 확인이 필요하다. 단정형 서술이라 출처 확인 전에는 위험하다.",
+        "손흥민 빈자리를 두고 팬들이 한숨짓는다는 표현은 일반화된 주장이다. 출처가 없으면 '일부 팬 반응'처럼 완화하는 편이 안전하다."
+      ],
+      "retry_target": "planner",
+      "feedback": "대본을 재기획하세요. (1) 훅: 첫 문장에 토트넘과 아스널, 그리고 숫자 충격을 함께 넣으세요. 예: '토트넘은 아스널만 만나면 4년째 집에 울면서 갑니다.'처럼 구체적이고 도발적으로 쓰세요. (2) 재미: '4년'이 반복되지 않게 하세요. 정보는 3개 장면으로 압축하고, 반전 장면에는 진짜 드립이나 의외의 비유를 넣으세요. 예: 메디슨이 십자인대 부상에서 돌아오는 것을 '고장난 에이스 수리 완료'처럼 풀어 보세요. (3) 길이: 30~40초로 줄이고, 설명란의 '30초 요약'과 실제 길이를 맞추세요. (4) 사실 확인: 데 제르비 발언, 메디슨 출전 가능, 4년 넘게 무승이라는 기간은 출처를 확인하고, 불확실하면 '~라는 보도' 형태로 쓰세요. 팬 반응은 '일부 팬들'로 완화하세요. (5) 이미지 프롬프트: 모든 장면에 같은 3D 스타일과 같은 마스코트 설정을 명시하세요. 'no text, no logos, no brand marks'를 넣고, 트로피는 'golden football trophy'로 구체화하세요. 마지막 장면은 병아리 없이 닭과 대포 둘만 저울에 올리세요. 자막은 하단 안전 영역으로 내려 주요 피사체를 가리지 않게 하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 68,
+        "hook": 78,
+        "clarity": 75,
+        "visual": 66,
+        "subtitle": 62,
+        "safety": 85
+      },
+      "overall": 72,
+      "pass": true,
+      "issues": [
+        "자막 위치: 마지막 장면(f3)에서 하단 자막이 저울 위 닭과 대포 캐릭터를 가립니다. 자막이 2줄이라 그림을 더 많이 덮습니다. f0과 f2에서도 자막이 캐릭터 발이나 몸에 걸칩니다.",
+        "visual: 이미지가 화면 중앙에만 있고 위아래가 블러 여백입니다. 상단 on_screen_text 박스와 하단 자막이 이 여백과 이미지 경계에 걸쳐 있어 구성이 어수선합니다.",
+        "visual: 아스널 마스코트가 장면마다 다르게 나옵니다. f0은 분홍색 공 모양 캐릭터이고, f1은 주황색 괴물 모양이며, f2는 빨간 병 모양입니다. 대포로 보이는 장면은 f3뿐이라 캐릭터 일관성이 부족하고 상대가 아스널인지 알아보기 어렵습니다.",
+        "visual: f1의 트로피는 황금빛 컵이라기보다 거품이 넘치는 맥주잔처럼 보입니다. '먼지 쌓인 우승 트로피'라는 의도가 전달되지 않습니다.",
+        "visual: f3의 아스널 캐릭터는 대포보다 미식축구공처럼 보입니다. 배경도 축구장이 아니라 미식축구장 느낌입니다.",
+        "fun: 반전과 드립은 '울면서 퇴근'과 '고장난 에이스, 수리 완료' 정도입니다. 나머지는 '~보도예요', '~래요' 같은 뉴스 전달 톤이라 리듬이 평이합니다. 반전이 이야기 후반에 몰려 있습니다.",
+        "safety/사실 확인 필요: '4년 넘게'와 '감독 데 제르비', '메디슨 출전 가능' 보도는 업로드 전 최신 기사로 확인이 필요합니다. 대본이 '~보도예요'로 출처를 흐리게 쓰고 있어 큰 위험은 아니지만 단정하지는 않았습니다.",
+        "f2 장면(손흥민 빈자리)은 프레임에서 확인하지 못했습니다. 이 장면에 대한 평가는 기획서의 프롬프트만 근거로 했습니다.",
+        "설명란의 '35초 요약'은 실제 길이 33.8초와 약간 다릅니다. 큰 문제는 아닙니다."
+      ],
+      "retry_target": null,
+      "feedback": "합격입니다. 업로드 전에 다음을 개선하면 좋습니다. (1) 자막을 캐릭터 위치와 겹치지 않게 하단 안전 영역으로 내리거나 한 줄로 줄이세요. 특히 마지막 장면은 두 줄 자막이 저울 위 캐릭터를 가립니다. (2) 이미지를 9:16 전체로 채워 블러 여백을 없애세요. (3) 아스널 마스코트는 '빨간 대포'를 모든 장면에서 같은 형태로 유지하도록 프롬프트에 고정 디자인 묘사를 넣으세요(예: red cannon with face, white stripe). 트로피 프롬프트에는 'no foam, no beer'를 추가하세요. (4) 대본 초반에 반전이나 드립을 하나 더 넣어 뉴스 전달 톤을 줄이세요. 예를 들어 장면 2에 '4년째 같은 결말, 이쯤 되면 정기 구독'처럼 한 줄을 넣을 수 있습니다. (5) 데 제르비 감독 언급과 메디슨 출전 보도는 업로드 직전 최신 기사로 다시 확인하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "북런던 더비 4년 무승 토트넘, 음바페 벤치行 레알, 득녀·임신 겹경사 연예계, 청주동물원 아무르표범까지 — 오늘은 축구 빅매치와 경사 뉴스가 검색창을 점령",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "토트넘 대 아스널",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "news": [
+          "토트넘 초대형 호재! 한국에서 십자인대 파열 부상으로 시즌 날렸던 메디슨, 아스널전 출전 가능",
+          "손흥민 빈자리가 이렇게 크다…북런던 더비 4년 넘게 무승인 토트넘, 데 제르비도 마지막 승리 회상 “그날을 재현하고 싶다”",
+          "토트넘 vs 아스널 예측: 아스널의 앞길에 놓인 장애물"
+        ],
+        "topic": "북런던 더비 4년 넘게 무승 토트넘, 메디슨 복귀로 이번엔 다를까?",
+        "why_now": "'메디슨 아스널전 출전 가능', '북런던 더비 4년 넘게 무승, 데 제르비도 마지막 승리 회상' 보도",
+        "angle": "30초 요약: '4년 동안 못 이긴 이유' 숫자 강조 + 메디슨 복귀 반전 기대감, 팬 반응 드립 형식",
+        "target": "20~40대 남성 축구팬, 손흥민·토트넘 팬",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 2,
+        "keyword": "아틀레틱 대 레알 마드리드",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
+          "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드",
+          "아틀레틱 빌바오 vs 레알 마드리드: 하얀 독수리들은 바르셀로나를 추격하겠다는 각오를 다지고 있다."
+        ],
+        "topic": "음바페 벤치, 벨링엄 선발 복귀 — 산 마메스 원정 레알의 선택",
+        "why_now": "'음바페 첫 후보 제외(불편감)', '벨링엄 선발 복귀', '바르셀로나 추격 각오' 보도",
+        "angle": "'음바페가 벤치에 앉은 이유' 이슈 30초 정리 + 라인업 반전 포인트, 팬 반응 중심",
+        "target": "라리가·레알 팬, 해외축구 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 3,
+        "keyword": "이다해",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"",
+          "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
+          "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀"
+        ],
+        "topic": "이다해♥세븐, 결혼 3년 만에 득녀… 세븐의 편지에 눈물",
+        "why_now": "'결혼 3년만에 득녀', '세븐 편지에 눈물, 딸바보 확정' 보도",
+        "angle": "훈훈한 소식 30초 정리 + '딸바보 확정' 드립, 중국 조리원 극찬 에피소드 연결",
+        "target": "20~50대 여성, 연예 뉴스 소비층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "실존 인물의 출산·가족 사생활 소재이므로 축하 톤 유지, 추측성 내용 금지"
+      },
+      {
+        "rank": 4,
+        "keyword": "athletic vs real madrid",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+          "Bellingham vuelve al once y Mbappé es suplente en San Mamés",
+          "Mourinho y el dilema frente al Athletic: ¿rotará con la mente puesta en el Arsenal?"
+        ],
+        "topic": "무리뉴 레알의 딜레마: 아스널전 앞두고 로테이션 하나, 마나?",
+        "why_now": "'Mourinho y el dilema frente al Athletic: ¿rotará con la mente puesta en el Arsenal?', '음바페 첫 후보' 보도",
+        "angle": "'다음 경기가 신경 쓰여서 이 라인업?' 상황극형 해설 + 음바페 벤치 반전 포인트",
+        "target": "해외축구 팬, 챔스 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 5,
+        "keyword": "샬케 대 도르트문트",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
+          "샬케 vs 도르트문트 중계 – 분데스리가 실시간 무료 생중계 | All Football",
+          "샬케 대 도르트문트 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (분데스리가) | All Football"
+        ],
+        "topic": "샬케 vs 도르트문트, 루어 더비 오늘 어디서 보나",
+        "why_now": "분데스리가 중계 일정·채널·라인업 안내 기사가 다수 올라옴",
+        "angle": "'오늘 밤 해외축구 뭐 보지?' 일정 한눈에 정리 + 루어 더비 관전 포인트(뉴스 제목 범위 내)",
+        "target": "해외축구 팬, 중계 정보 탐색층",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "뉴스가 중계 안내 위주라 경기 결과·내용 단정 금지"
+      },
+      {
+        "rank": 6,
+        "keyword": "아무르 표범",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "청주동물원에 멸종위기 ‘아무르표범’ 온다…번식도 추진",
+          "청주동물원, 멸종위기종 ‘아무르표범’ 품는다…‘종 보전’ 차원 번식 추진",
+          "청주동물원, 아무르표범 도입…멸종위기종 보전 나선다"
+        ],
+        "topic": "청주동물원에 멸종위기 아무르표범이 온다, 번식까지 추진",
+        "why_now": "'청주동물원 아무르표범 도입, 종 보전 차원 번식 추진' 보도",
+        "angle": "'세계에 100마리대 표범이 청주로?' 식의 귀여운 놀람 포인트보다 '청주동물원이 표범을 데려오는 이유' 이슈 정리(수치는 기사 확인 후 사용)",
+        "target": "동물 좋아하는 전 연령, 가족 단위",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "기사에 없는 개체 수·도입 시기 등은 임의로 쓰지 말 것"
+      },
+      {
+        "rank": 7,
+        "keyword": "하츠투하츠 유하",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "하츠투하츠 카르멘 ‘반가운 양손 인사’[포토엔HD]",
+          "하츠투하츠, 주은 공주🥰미리 미리 생일🎂축하해용🎉(입국)[뉴스엔TV]",
+          "하츠투하츠 카르멘 ‘한파에도 과감한 민소매 패션’[포토엔HD]"
+        ],
+        "topic": "하츠투하츠 입국 현장, 한파에도 민소매 패션 화제",
+        "why_now": "'카르멘 한파에도 과감한 민소매 패션', '주은 생일 미리 축하(입국)' 포토 기사",
+        "angle": "'영하 날씨에 민소매?' 공항 패션 30초 모음 + 팬 반응 드립",
+        "target": "10~20대 K-pop 팬",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "검색 키워드(유하)와 기사 속 멤버(카르멘, 주은)가 다름. 멤버 외모 평가·비하 표현 금지, 미성년 가능성 있어 신중히"
+      },
+      {
+        "rank": 8,
+        "keyword": "박은영",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표",
+          "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
+          "\"쌍둥이 언니도 결혼\"…'의사 아내' 박은영 축하 속 본인 본식 때 사진도 공개"
+        ],
+        "topic": "'중식여신' 박은영 셰프, 태명 '수사자'와 함께 내년 4월 엄마 된다",
+        "why_now": "'아들맘 된다, 태명은 수사자 깜짝 임신 발표', '내년 4월 출산 예정' 보도",
+        "angle": "'태명이 수사자인 이유' 궁금증 유발 + 중식 셰프다운 드립, 축하 반응 정리",
+        "target": "20~40대 여성, 요리·예능 팬",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "임신·가족 사생활 소재이므로 축하 톤 유지, 동명이인 혼동 주의(셰프 박은영 기준)"
+      },
+      {
+        "rank": 9,
+        "keyword": "newcastle vs sunderland",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton",
+          "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – live",
+          "Newcastle vs Sunderland Confirmed Lineups"
+        ],
+        "topic": "10명 뉴캐슬, 위어 더비서 선덜랜드에 0-1 패… 데디치 퇴장 변수",
+        "why_now": "'Sunderland beat 10-man Newcastle', 'Amar Dedic sees red' 보도",
+        "angle": "'퇴장 한 번에 뒤집힌 더비' 30초 요약 + 선덜랜드 팬 환호 반응, 반전 포인트 강조",
+        "target": "프리미어리그 팬, 해외축구 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "퇴장 선수 개인 비난 금지, 경기 상황 위주로"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "정성호",
+        "blocked_by": "탄핵"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 10000+로 1위이고, 아스널전 무승이라는 숫자 훅과 메디슨 복귀라는 반전 드립 포인트가 모두 있음. 계산 없음. 사실은 news 제목(북런던 더비 4년 넘게 무승, 데 제르비의 마지막 승리 회상 발언, 메디슨 십자인대 부상 후 아스널전 출전 가능, 손흥민 빈자리)만 사용하고, 불확실한 부분은 '~라는 보도'로 완화함. 팬 반응은 '일부 팬들'로 표현함. 4년 표현은 훅에서 한 번만 사용함. 내레이션은 약 210자로 35초 안팎이며 설명란도 35초 요약으로 맞춤.",
+    "title": "토트넘, 아스널만 만나면 울면서 집에 간다?",
+    "hook": "토트넘은 아스널만 만나면 4년 넘게 울면서 집에 갑니다.",
+    "bgm_mood": "hype",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, cute white rooster mascot with a small red comb and round body, cute red cannon mascot with big eyes, main subjects in the upper two thirds of the frame with empty space at the bottom, no text, no logos, no brand marks",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "토트넘은 아스널만 만나면 4년 넘게 울면서 집에 갑니다.",
+        "on_screen_text": "울면서 퇴근",
+        "image_prompt": "a cute white rooster mascot with a small red comb and round body walking away from a stadium with big teardrops streaming, a cute red cannon mascot with big eyes smirking in the background, subjects in the upper two thirds of the frame with empty space at the bottom, vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, no text, no logos, no brand marks"
+      },
+      {
+        "id": 2,
+        "narration": "오늘 그 한 맺힌 북런던 더비가 열려요. 감독 데 제르비도 마지막 승리의 그날을 재현하고 싶다고 했다는 보도예요.",
+        "on_screen_text": "그날을 재현하자",
+        "image_prompt": "a cute white rooster mascot with a small red comb and round body gazing dreamily at a dusty golden football trophy inside a glowing thought bubble, nostalgic warm glow, subjects in the upper two thirds of the frame with empty space at the bottom, vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, no text, no logos, no brand marks"
+      },
+      {
+        "id": 3,
+        "narration": "일부 팬들은 손흥민 빈자리가 이렇게 크냐고 한숨이래요.",
+        "on_screen_text": "빈자리 실화",
+        "image_prompt": "a lonely empty stadium seat with a small cute white rooster mascot plush toy sitting on it looking sad, single soft spotlight from above, subjects in the upper two thirds of the frame with empty space at the bottom, vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, no text, no logos, no brand marks"
+      },
+      {
+        "id": 4,
+        "narration": "근데 반전. 십자인대로 시즌을 날렸던 메디슨이 출전 가능하다는 보도예요. 고장난 에이스, 수리 완료!",
+        "on_screen_text": "수리 완료",
+        "image_prompt": "a cute white rooster mascot with a small red comb and round body wearing a tiny mechanic helmet, holding a wrench, with a glowing repaired golden boot beside it, sparkles and a bright lightning bolt behind, heroic pose, subjects in the upper two thirds of the frame with empty space at the bottom, vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, no text, no logos, no brand marks"
+      },
+      {
+        "id": 5,
+        "narration": "수리된 에이스 하나로 징크스가 깨질까요? 토트넘에 걸래요, 아스널에 걸래요?",
+        "on_screen_text": "당신의 선택은",
+        "image_prompt": "a big balance scale with only a cute white rooster mascot on one side and a cute red cannon mascot on the other side, perfectly balanced, glowing golden football trophy floating high above in the center, subjects in the upper two thirds of the frame with empty space at the bottom, vibrant 3D cartoon, soft lighting, high detail, bright colors, stadium atmosphere, no text, no logos, no brand marks"
+      }
+    ],
+    "description": "아스널만 만나면 4년 넘게 울었다는 토트넘, 메디슨 복귀 보도로 이번엔 다를까? 북런던 더비 오늘 터진 이슈 35초 요약!\n여러분의 승부 예측을 댓글로 남겨주세요.\n#토트넘 #북런던더비 #메디슨",
+    "tags": [
+      "토트넘",
+      "아스널",
+      "북런던더비",
+      "메디슨",
+      "손흥민",
+      "데제르비",
+      "프리미어리그",
+      "축구",
+      "쇼츠"
+    ],
+    "comment_question": "고장난 에이스 수리 완료, 오늘 북런던 더비는 토트넘 한 푼다 vs 아스널 또 웃는다? 스코어까지 예측해 보세요!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 5
+    }
+  },
+  "effects": {
+    "duration": 33.82,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Run Amok",
+    "bgm_mood": "hype",
+    "bgm_credit": "Music: \"Run Amok\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "토트넘은 아스널만 만나면 4년 넘게 울면서 집에 갑니다.",
+      "on_screen_text": "울면서 퇴근",
+      "image": "runs/2026-12-07/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "오늘 그 한 맺힌 북런던 더비가 열려요. 감독 데 제르비도 마지막 승리의 그날을 재현하고 싶다고 했다는 보도예요.",
+      "on_screen_text": "그날을 재현하자",
+      "image": "runs/2026-12-07/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "일부 팬들은 손흥민 빈자리가 이렇게 크냐고 한숨이래요.",
+      "on_screen_text": "빈자리 실화",
+      "image": "runs/2026-12-07/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "근데 반전. 십자인대로 시즌을 날렸던 메디슨이 출전 가능하다는 보도예요. 고장난 에이스, 수리 완료!",
+      "on_screen_text": "수리 완료",
+      "image": "runs/2026-12-07/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "수리된 에이스 하나로 징크스가 깨질까요? 토트넘에 걸래요, 아스널에 걸래요?",
+      "on_screen_text": "당신의 선택은",
+      "image": "runs/2026-12-07/scene_05.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-07/thumbnail.jpg",
+  "video_file": "videos/2026-12-07.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-07T01:42:58+09:00"
+}
