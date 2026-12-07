@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-08",
+  "status": "qa_failed",
+  "started_at": "2026-12-08T06:04:37+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-08T06:04:37+09:00",
+      "note": "",
+      "seconds": 25.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-08T06:05:03+09:00",
+      "note": "",
+      "seconds": 16.3
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-08T06:05:19+09:00",
+      "note": "",
+      "seconds": 125.0
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-08T06:07:24+09:00",
+      "note": "",
+      "seconds": 29.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-08T06:07:54+09:00",
+      "note": "1차",
+      "seconds": 21.6
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-08T06:08:15+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 31.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-08T06:08:47+09:00",
+      "note": "2차",
+      "seconds": 20.6
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-08T06:09:07+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 18.1
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-08T06:09:25+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 41.8
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-08T06:10:07+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 24.9
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-08T06:10:32+09:00",
+      "note": "3차",
+      "seconds": 18.4
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 65,
+        "clarity": 75,
+        "visual": 78,
+        "subtitle": 55,
+        "safety": 80
+      },
+      "overall": 66,
+      "pass": false,
+      "issues": [
+        "자막 순서 오류(30% 프레임): 나레이션은 '규모가 무려 6조 원대. 숫자부터 벌써…'인데 화면 자막은 '원대 숫자부터 벌써 / 규모가 무려 6조'로 단어 순서가 뒤섞여 있음. 자막 청크 분할 또는 싱크 버그로 보임.",
+        "하단 자막이 장면 주인공을 가림: 2번 프레임에서 고양이 얼굴과 몸이 자막에 가려지고, 4번 프레임에서는 개와 토끼의 몸 일부가 가려짐.",
+        "영상 길이는 39.2초인데 description에는 '30초로 정리'라고 적혀 있어 불일치. 쇼츠 템포 면에서도 다소 긺.",
+        "훅이 '이게 지금 검색량 터진 이유야'라는 메타 표현에 의존함. 구체적인 숫자나 갈등 포인트가 없어 스크롤을 멈추게 하는 힘이 약함.",
+        "전체 구성이 '사실 전달 → 면책 → 댓글 유도'로 이어져 반전이나 드립이 약하고 뉴스 요약 톤에 가까움. 재미 요소는 '통장이 떨린다' 한 줄뿐임.",
+        "4번 프레임의 코인에 비트코인(₿) 로고가 있어 '배당·은행주' 주제와 맞지 않음. 주제와 무관한 암호화폐 연상을 줌.",
+        "1번 프레임에서 오프닝 자막이 '세금이 안'에서 끊겨 보임. 화면 상단 고정 문구와 하단 나레이션 자막이 비슷한 내용으로 중복됨.",
+        "사실 확인 필요: '내년부터 4대 금융지주 전부 비과세 배당', '6조 원대' 규모가 실제 보도와 일치하는지 확인해야 함. 감액배당 등 구체적인 제도 설명이 없어 '세금 안 떼는'이 과장으로 읽힐 수 있음. 계산 오류는 발견하지 못함.",
+        "이미지는 전반적으로 깨짐 없이 깔끔함. 이미지 생성은 cloudflare 7장, TTS는 edge로 placeholder나 mock은 아님."
+      ],
+      "retry_target": "effector",
+      "feedback": "[effector] 1) 3번 장면 자막 청크가 나레이션 순서대로 나오게 고치세요. '규모가 무려 6조 원대.' → '숫자부터 벌써 통장이 떨린다.' 순서로 분할하고, 단어 순서가 뒤섞이는 원인(정렬이나 타임스탬프 매핑 버그)을 점검하세요. 2) 하단 자막을 화면 하단 약 12~15% 영역으로 내리거나 반투명 배경 박스를 넣어 캐릭터 얼굴을 가리지 않게 하세요. 3) 나레이션 속도를 조금 올리거나 무음 구간을 줄여 길이를 약 30~33초로 맞추세요. 4) 상단 고정 문구와 하단 자막이 중복되지 않게 정리하세요. [기획 개선 팁, planner 참고] 훅을 '은행 배당 6조인데 세금이 0원?'처럼 숫자와 의문을 앞세운 문장으로 바꾸고, 중간에 짧은 반전이나 드립을 한 번 더 넣으면 fun 점수가 오릅니다. 비트코인 코인 이미지는 일반 금화로 교체하는 것이 좋습니다. 팩트(4대 금융지주, 6조 원대, 비과세 방식)는 출처를 확인하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 52,
+        "hook": 62,
+        "clarity": 76,
+        "visual": 74,
+        "subtitle": 68,
+        "safety": 74
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "fun: 대본이 '4대 금융지주 → 6조 원대 → 개미 유치 → 추천 아님'으로 이어지는 뉴스 정리 톤입니다. 반전이나 드립이 약하고 리듬이 단조로워서 끝까지 볼 이유가 부족합니다.",
+        "hook: '검색량 터진 이유야'는 메타 발언이라 구체성이 떨어집니다. 첫 3초에 6조 원이나 '세금 0원' 같은 강한 숫자·결과가 나오지 않습니다. 첫 프레임은 햄스터와 동전으로 귀엽지만 주제와 연결되는 힘이 약합니다.",
+        "safety: '내년부터 4대 금융지주 전부 비과세 배당, 규모 6조 원대'는 확인 필요합니다. 실제 배당 재원(자본준비금 감액 배당 등), 대상 주주, 비과세 조건, 시점은 확인되지 않았습니다. 단정형 서술은 허위·과장 위험이 있고, 은행주 매수를 부추기는 인상도 줄 수 있습니다. 6조 원이라는 숫자는 총 배당 규모인지 비과세 대상 금액인지 구분이 필요합니다.",
+        "safety: 마지막 장면의 '은행주 간다 안 간다? 댓글로 싸우자'는 투자 권유 느낌을 줄 수 있습니다. 6번 장면의 면책 문구와 톤이 충돌합니다.",
+        "subtitle: 하단 나레이션 자막이 캐릭터 몸통과 얼굴 위에 겹칩니다. 고양이 얼굴과 햄스터 몸통이 그렇습니다. 상단 검은 박스 텍스트와 하단 자막이 같은 내용을 반복해 화면이 복잡합니다.",
+        "visual: 마지막 프레임의 동전에 비트코인(₿) 로고가 있어 배당·은행 주제와 어긋나고 암호화폐 광고처럼 읽힐 수 있습니다. 이미지가 16:9에 가까운 정사각형 느낌으로 중앙에 놓이고 위아래는 블러 배경이라 쇼츠 화면을 충분히 쓰지 못합니다.",
+        "clarity: 영상 길이는 43.7초인데 description은 '30초로 정리'라고 적어 불일치합니다. 장면 4와 5는 '개인 투자자 유치'라는 같은 말을 반복합니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 훅을 구체적인 숫자와 결과로 바꾸세요. 예: '배당 받았는데 세금 0원? 6조 원이 풀린다는데' 처럼 첫 문장에 숫자와 놀라움을 넣습니다. '검색량 터진 이유' 같은 메타 표현은 빼세요. 2) 4대 금융지주 비과세 배당의 구조(재원, 대상, 시점)와 6조 원의 정의를 기사 등 근거로 확인한 뒤, 확인된 사실만 쓰고 단정은 피하세요. 확인이 안 되면 '~라고 알려졌다'로 쓰세요. 3) 장면 4·5의 중복을 합치고, '개미를 모시러 은행이 직접 나선다'는 식의 비유 개그나 반전(예: 세금은 안 뗐는데 주가는?)을 한 번 넣어 재미를 올리세요. 4) 마지막 질문은 '은행주 간다 안 간다'보다 '세금 0원이면 배당 받고 싶다 vs 주가가 더 중요하다'처럼 투자 권유 느낌이 덜한 양자택일로 바꾸세요. 5) description의 '30초'를 실제 길이에 맞추거나 대본을 30초대로 줄이세요. 6) 이미지 프롬프트에서 비트코인으로 읽히는 동전(₿)은 피하고, 하단 자막과 겹치지 않도록 캐릭터를 화면 상단이나 중앙에 배치하는 구도로 요청하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 60,
+        "hook": 70,
+        "clarity": 76,
+        "visual": 58,
+        "subtitle": 68,
+        "safety": 80
+      },
+      "overall": 67,
+      "pass": false,
+      "issues": [
+        "장면 4 이미지의 간판 글자가 'BANK BULDING'으로 깨져 있고(철자 오류), 카펫에도 'BDD' 같은 의미 없는 글자가 있음",
+        "장면 1 이미지의 지폐 글자가 'LIBARTY LA PALITIES', 'PORLLARY' 같은 깨진 글자임. 외국 지폐와 비슷해 보이는 점도 어색함",
+        "장면 3 이미지에서 고양이가 왼쪽 아래 구석에 작게 있고 별 더미가 오른쪽으로 잘려 있어, 프롬프트의 '중앙 상단 구성'과 다름",
+        "하단 자막이 캐릭터 몸통과 소품 위(햄스터 배, 강아지 선물 상자 근처)에 겹침. 이미지가 화면 중앙 영역에 있어서 자막 위치를 조정할 필요가 있음",
+        "상단 on_screen_text 박스와 하단 자막이 함께 나와 화면이 다소 산만함. 상단 박스는 검은 배경이라 눈에 띄지만 투박해 보임",
+        "재미 요소가 약함. 햄스터 놀람, 개미 마중 정도의 은유뿐이고 반전도 '주가는 아무도 몰라' 수준이라 정보 전달 톤에 가까움",
+        "장면 5 반전 대사는 훅의 기대감과 비교해 임팩트가 약함",
+        "'6조 원대', '4대 금융지주 전부 비과세 배당'은 확인 필요. 대본에 '알려졌어'라고 단서를 달았고 설명에도 이슈 정리라고 밝혀 단정 위험은 낮음",
+        "숫자 검산: 대본에는 '6조 원대' 한 가지 수치만 있고 계산은 없음. 단위(조)가 대본, 자막, 제목에서 일치함"
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 이미지 프롬프트에 'no text, no letters, no writing on signs or banknotes'를 명시하고 글자 깨짐이 없는 이미지로 재생성하세요. 특히 장면 1(지폐), 장면 4(은행 간판과 카펫)를 다시 만드세요. 간판이 필요하면 글자 없이 은행 모양 아이콘으로 표현하세요. 2) 장면 3은 고양이와 별 더미가 프레임 중앙에 오도록 구도를 다시 지정하세요. 3) 캐릭터의 얼굴과 핵심 소품이 하단 자막 영역(화면 높이 약 60~75%)과 겹치지 않도록 피사체를 위쪽으로 두거나 자막을 더 아래로 내리세요. 4) 다음 기획 때는 훅 이후의 드립과 반전 강도를 높이면 좋겠습니다. 예를 들어 '세금은 안 뗐는데 내 통장은 왜 그대로지?' 같은 공감 개그를 넣을 수 있습니다. 투자 권유가 아니라는 안내는 지금처럼 유지하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "4대 금융지주 비과세 배당과 케이뱅크 선이자 예금 등 '내 돈 굴리기' 이슈, 연예인 근황(조윤희·손예진), 토마호크 1만 기, 코로나 새 변이가 한꺼번에 뜬 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "배당",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "내년부터 4대 금융지주 모두 비과세 배당",
+          "4대 금융지주, 내년 비과세 배당 6조 원대…개인 투자자 유치 총력",
+          "현대해상 승계 나선 정경선…개인 투자회사, 가족 차입에 발목"
+        ],
+        "topic": "내년부터 4대 금융지주 모두 비과세 배당, 6조 원대라는데 개미는 뭐가 달라지나",
+        "why_now": "'내년부터 4대 금융지주 모두 비과세 배당', '비과세 배당 6조 원대…개인 투자자 유치 총력' 기사가 나오면서 검색량이 늘었음",
+        "angle": "'세금 안 떼는 배당이 6조 원이라고?' 30초 정리. 배당금 100만 원을 받는다고 가정하고 세금을 떼던 때와 안 떼는 때의 통장 입금액을 나란히 보여주는 숫자 비교 형식",
+        "target": "20~40대 직장인, 주식 입문자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 권유로 읽히지 않게 해야 함. 기사에 없는 수익률이나 종목 추천은 넣지 말고 '이슈 정리'로만 다룰 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "조윤희",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "마라롱샤 먹방 후 찾아온 고요함…외로움을 성취로 바꾼 진짜 클라라의 눈물 | #솔로라서2 EP.01 SBS Plus 매주 (월) 밤 8시 40분",
+          "'이혼' 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"",
+          "클라라 “오리 혀 맛있어” 10년 만에 한국서 먹방 공개"
+        ],
+        "topic": "조윤희가 '솔로라서2' 첫 방송에서 한 '감정적인 남자' 발언, 왜 화제인가",
+        "why_now": "'이혼 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"' 기사와 '솔로라서2 EP.01' 방영 소식이 겹침",
+        "angle": "'솔로라서2 첫 방송에서 이 말이 나온 이유' 형식으로 발언 장면을 짚고, 시청자 반응을 댓글 스타일로 정리. 클라라의 마라롱샤·오리 혀 먹방 10년 만의 한국 복귀 장면을 곁들임",
+        "target": "예능 시청자, 30~50대 여성",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "이혼 등 실존 인물의 사생활이 얽혀 있음. 사생활 추측이나 조롱은 피하고 방송에서 나온 발언과 반응 위주로만 다룰 것"
+      },
+      {
+        "rank": 3,
+        "keyword": "예금",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "[게시판] 케이뱅크 \"내맘대로 이자받는 정기예금, 신규취급액 3조원 넘어\"",
+          "“1000만원 맡기면 39만원 먼저 받는다”…두 달 만에 3조 몰린 예금",
+          "케이뱅크, 60대는 선이자·20대는 장기 예금 선호..출시 두 달 만에 3조원 돌파"
+        ],
+        "topic": "1000만 원 맡기면 39만 원을 먼저 받는 케이뱅크 '선이자 예금', 두 달 만에 3조 원이 몰린 이유",
+        "why_now": "'1000만원 맡기면 39만원 먼저 받는다…두 달 만에 3조 몰린 예금', '출시 두 달 만에 3조원 돌파' 기사",
+        "angle": "'이자를 먼저 준다고?' 반전 포인트로 시작. 60대는 선이자, 20대는 장기 예금을 선호한다는 세대별 차이를 대결 구도로 보여줌",
+        "target": "재테크에 관심 있는 2040, 부모님 예금을 챙기는 자녀 세대",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "금융상품 홍보처럼 보일 수 있음. 기사에 나온 숫자만 쓰고 가입 유도 표현은 넣지 말 것"
+      },
+      {
+        "rank": 4,
+        "keyword": "황희찬",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
+          "황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배",
+          "상대 선수와 신경전 벌이는 황희찬"
+        ],
+        "topic": "황희찬 후반 교체 출전, 슛 4번에도 샬케가 3년 만의 레비어 더비에서 0-1로 진 날",
+        "why_now": "'황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배', '상대 선수와 신경전 벌이는 황희찬' 기사",
+        "angle": "'교체로 들어와 슛 4개' 장면을 30초로 정리하고 신경전 장면을 보탬. 3년 만에 열린 더비였다는 점을 강조한 아쉬움 중심의 상황 요약",
+        "target": "축구 팬, 해외축구 시청자",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "신경전 장면은 상대 선수를 깎아내리지 않고 사실만 전달할 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "손예진",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "현빈♥손예진, 日여행 목격담 또 떴다..민낯에 얼굴도 안가리고 밤거리 활보[Oh!쎈 이슈]",
+          "부동산 가치 '수백억대'인데.. 현빈♥︎손예진 '100엔숍' 포착 반전 일상 [핫피플]",
+          "현빈♥손예진, 일본서 둘만의 데이트…잡화점서 포착"
+        ],
+        "topic": "현빈♥손예진, 수백억대 자산가인데 일본 100엔숍에서 포착된 반전 일상",
+        "why_now": "'日여행 목격담 또 떴다', '부동산 가치 수백억대인데 100엔숍 포착 반전 일상' 기사",
+        "angle": "'수백억대 부부가 100엔숍에서 뭘 샀을까' 반전 포인트로 시작해 네티즌의 '소탈하다' 반응을 정리하는 형식",
+        "target": "연예 소식을 즐겨 보는 20~50대",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "사생활 목격담 기반이라 부부의 얼굴이나 동선을 추측하지 말 것. 기사에 없는 내용은 만들지 않고 호의적인 톤을 유지할 것"
+      },
+      {
+        "rank": 6,
+        "keyword": "토마호크",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "이란 공습 때 포착된 ‘검은 미사일’…美 해군, 1만 번째 토마호크 전격 공개 [밀리터리+]",
+          "미 해군이 1만 번째 토마호크 순항 미사일을 인도받으며 역사적인 이정표를 세웠습니다.",
+          "40년 만에 1만 기, 토마호크 이제 연 1000기 찍는다"
+        ],
+        "topic": "40년 만에 1만 번째 토마호크, 이란 공습 때 포착된 '검은 미사일'을 미 해군이 공개",
+        "why_now": "'미 해군, 1만 번째 토마호크 전격 공개', '40년 만에 1만 기, 연 1000기 찍는다' 기사",
+        "angle": "'40년 동안 1만 기, 이제는 1년에 1000기'라는 숫자 비교 중심의 30초 요약. 1만 번째 인도 기념 공개라는 이슈에 집중",
+        "target": "밀리터리 팬, 20~40대 남성",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "실제 공습과 무력 충돌 이슈가 얽혀 있음. 무기를 미화하거나 특정 국가를 조롱하지 말고 생산·인도 이슈 중심으로 다룰 것"
+      },
+      {
+        "rank": 7,
+        "keyword": "31기 상철",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "'31기 상철'이 갑자기 검색된 이유 정리",
+        "why_now": "뉴스 제목이 없어 정확한 이유는 확인되지 않음. 연애 리얼리티 기수 출연자 이름일 가능성이 있으나 근거가 없음",
+        "angle": "근거 기사가 없으므로 제작을 보류하는 것을 권장. 만든다면 관련 보도가 나온 뒤 '왜 난리인지'를 정리하는 형식으로 진행",
+        "target": "연애 리얼리티 시청자",
+        "fun_score": 3,
+        "risk": "high",
+        "risk_note": "출연자 일반인의 사생활일 수 있고 사실 확인이 불가능함. 추측성 영상은 명예훼손 위험이 있으므로 기사 확인 전에는 제작하지 말 것"
+      },
+      {
+        "rank": 8,
+        "keyword": "tga",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "Asia Pacific Roundup: TGA seeks feedback on regulating patient-matched medical devices",
+          "TGA Exempt Medical Devices: 7 Bold Proposals That Could Shake Up Sponsors",
+          "Resident Evil Veronica Teased For The Game Awards"
+        ],
+        "topic": "'더 게임 어워드' 앞두고 공개된 레지던트 이블 베로니카 티저",
+        "why_now": "'Resident Evil Veronica Teased For The Game Awards' 기사. 다른 TGA 기사는 호주 의료기기 규제 건이라 게임 쪽 이슈로 한정함",
+        "angle": "'이번 TGA에서 뭐가 나올까' 기대 포인트 30초 정리. 베로니카 티저가 팬들에게 왜 큰 소식인지 설명하는 형식",
+        "target": "게이머, 콘솔·PC 게임 팬",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "뉴스 제목에 있는 티저 사실 외의 발매일이나 사양은 지어내지 말 것"
+      },
+      {
+        "rank": 9,
+        "keyword": "항공 승무원",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "승무원 비행시간 단축 반대… ‘공공의 적’ 자처하는 대한항공 노사",
+          "기체 넘어 사람으로…항공업계, '휴먼 리스크' 관리 총력",
+          "“승무원들 ‘꿀잠’ 자는지까지 챙긴다”…수면 리듬 분석한다는 항공사 왜"
+        ],
+        "topic": "승무원 비행시간 단축을 두고 대한항공 노사가 모두 반대하는 이유와 항공사의 수면 리듬 분석",
+        "why_now": "'승무원 비행시간 단축 반대… 공공의 적 자처하는 대한항공 노사', '승무원들 꿀잠 자는지까지 챙긴다' 기사",
+        "angle": "'비행시간을 줄여준다는데 왜 노사가 다 반대할까?' 반전 포인트로 시작. 항공사가 수면까지 살피는 '휴먼 리스크 관리'를 흥미로운 소재로 소개",
+        "target": "항공·승무원 직군 관심자, 직장인",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "노사 갈등과 안전 문제가 얽혀 있음. 특정 회사나 노조를 비난하지 말고 기사에 나온 사실만 전달할 것"
+      },
+      {
+        "rank": 10,
+        "keyword": "코로나 바이러스",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "“다시 마스크 써야 하나”…‘강한 전염성’ 코로나 새 변이, 두 달 새 검출 비중 10배 육박",
+          "‘백신 불신’이 부른 재앙(?)… 美 덮친 페리조브·홍역 ‘트윈데믹’[클릭, 글로벌 제약·바이오]",
+          "코로나 '페리조브' 변이 국내 1건 확인…\"확실한 대응법은 접종\""
+        ],
+        "topic": "두 달 새 검출 비중이 10배 가까이 늘었다는 코로나 새 변이, 국내 1건 확인된 '페리조브'",
+        "why_now": "'강한 전염성 코로나 새 변이, 두 달 새 검출 비중 10배 육박', '페리조브 변이 국내 1건 확인', '美 덮친 페리조브·홍역 트윈데믹' 기사",
+        "angle": "'다시 마스크 써야 하나?' 질문으로 시작해 지금 확인된 사실(국내 1건, 접종이 대응법)만 30초로 정리하는 형식",
+        "target": "전 연령, 부모·직장인",
+        "fun_score": 5,
+        "risk": "high",
+        "risk_note": "보건 이슈라 공포를 조장하거나 과장하면 안 됨. 기사에 있는 수치와 방역당국 안내 위주로 다루고 의학적 단정은 피할 것"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 3,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량이 5000+로 가장 높고 재미 포인트가 압도적인 다른 후보도 없어서 1순위를 골랐다. QA 피드백에 따라 훅에 숫자(6조 원대)와 놀라움을 넣고 메타 표현을 뺐다. 사실은 뉴스 제목에 있는 내용만 썼다: 내년부터 4대 금융지주 모두 비과세 배당, 비과세 배당 6조 원대, 개인 투자자 유치 총력. 재원, 대상 범위, 6조 원의 정확한 정의는 제목만으로 확인되지 않아 단정하지 않고 '알려졌다'로 처리했으며 세율이나 수익률 같은 숫자는 넣지 않았다. 계산은 없다. 기존 장면 4와 5는 하나로 합치고 '세금은 안 뗐는데 주가는?' 반전을 넣었으며, 마지막 질문은 투자 권유 느낌이 덜한 양자택일로 바꿨다. 대본은 약 30초 분량이다. 이미지는 비트코인으로 읽힐 수 있는 동전을 피하고 캐릭터를 화면 상단과 중앙에 배치하게 했다.",
+    "title": "배당 받는데 세금이 없다? 6조 원대 풀린대",
+    "hook": "배당 받는데 세금이 없다? 그것도 6조 원대래.",
+    "bgm_mood": "upbeat",
+    "style": "vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, clean background, main subject centered in the upper two thirds of the frame",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "배당 받는데 세금이 없다? 그것도 6조 원대래.",
+        "on_screen_text": "세금이 없다고?",
+        "image_prompt": "A shocked cartoon hamster with huge sparkling eyes holding a glowing green banknote, centered in the frame, sparkles and confetti around, bright cheerful background"
+      },
+      {
+        "id": 2,
+        "narration": "내년부터 4대 금융지주가 전부 비과세 배당을 한다고 알려졌어.",
+        "on_screen_text": "4대 금융지주 전부",
+        "image_prompt": "Four cute cartoon piggy banks in a row, each wearing a tiny bow tie, placed in the upper middle of the frame in front of a shiny bank building"
+      },
+      {
+        "id": 3,
+        "narration": "6조 원대라는 말에 내 통장도 벌써 두근두근해.",
+        "on_screen_text": "6조 원대 실화",
+        "image_prompt": "A tiny cartoon cat staring up in amazement at a huge mountain of golden star-shaped tokens, dramatic sparkling light, composition centered in the upper half"
+      },
+      {
+        "id": 4,
+        "narration": "은행들은 개인 투자자 모시려고 총력전이야. 거의 문 앞까지 마중 나온 수준이지.",
+        "on_screen_text": "개미 마중 나옴",
+        "image_prompt": "A cartoon bank building character with arms wide open and a warm smile, holding a red carpet toward a small cute ant with a tiny backpack, warm sunny colors, characters in the center of the frame"
+      },
+      {
+        "id": 5,
+        "narration": "근데 반전이 있어. 세금은 안 뗐는데 주가는 아무도 몰라.",
+        "on_screen_text": "여기서 반전",
+        "image_prompt": "A surprised cartoon rabbit standing on a wobbly see-saw with a smiling gift box on one side and a rolling dice on the other, centered in the upper middle of the frame, playful pastel background"
+      },
+      {
+        "id": 6,
+        "narration": "이건 추천 아니고 이슈 정리야. 세금 없는 배당이 좋아, 주가가 더 중요해? 골라봐.",
+        "on_screen_text": "배당 vs 주가",
+        "image_prompt": "Two cartoon animals facing each other in a versus composition, a cheerful bulldog on the left holding a gift box and a calm owl on the right holding a small upward arrow sign, centered in the upper two thirds of the frame"
+      }
+    ],
+    "description": "내년부터 4대 금융지주가 모두 비과세 배당을 한다고 알려진 소식, 6조 원대라는 규모와 개인 투자자 유치 경쟁을 짧게 정리했어요. 투자 권유가 아닌 이슈 정리입니다.\n#배당 #비과세배당 #금융지주",
+    "tags": [
+      "배당",
+      "비과세 배당",
+      "4대 금융지주",
+      "금융지주",
+      "개인 투자자",
+      "배당금",
+      "이슈 정리",
+      "쇼츠"
+    ],
+    "comment_question": "세금 없는 배당이 좋다 vs 주가가 더 중요하다, 너는 어느 쪽? 이유까지 댓글로 붙어보자!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 35.08,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Life of Riley",
+    "bgm_mood": "upbeat",
+    "bgm_credit": "Music: \"Life of Riley\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "배당 받는데 세금이 없다? 그것도 6조 원대래.",
+      "on_screen_text": "세금이 없다고?",
+      "image": "runs/2026-12-08/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "내년부터 4대 금융지주가 전부 비과세 배당을 한다고 알려졌어.",
+      "on_screen_text": "4대 금융지주 전부",
+      "image": "runs/2026-12-08/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "6조 원대라는 말에 내 통장도 벌써 두근두근해.",
+      "on_screen_text": "6조 원대 실화",
+      "image": "runs/2026-12-08/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "은행들은 개인 투자자 모시려고 총력전이야. 거의 문 앞까지 마중 나온 수준이지.",
+      "on_screen_text": "개미 마중 나옴",
+      "image": "runs/2026-12-08/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "근데 반전이 있어. 세금은 안 뗐는데 주가는 아무도 몰라.",
+      "on_screen_text": "여기서 반전",
+      "image": "runs/2026-12-08/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "이건 추천 아니고 이슈 정리야. 세금 없는 배당이 좋아, 주가가 더 중요해? 골라봐.",
+      "on_screen_text": "배당 vs 주가",
+      "image": "runs/2026-12-08/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-08/thumbnail.jpg",
+  "video_file": "videos/2026-12-08.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-08T06:10:50+09:00"
+}
