@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-09",
+    "status": "qa_failed",
+    "title": "호날두 침묵한 날, 주인공은 따로 있었다",
+    "overall": 67,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-09/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 40.67
+  },
+  {
     "date": "2026-12-08",
     "status": "qa_failed",
     "title": "배당 받는데 세금이 없다? 6조 원대 풀린대",
