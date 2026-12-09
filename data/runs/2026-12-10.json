@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-10",
+  "status": "qa_failed",
+  "started_at": "2026-12-10T07:49:09+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-10T07:49:09+09:00",
+      "note": "",
+      "seconds": 26.4
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-10T07:49:35+09:00",
+      "note": "",
+      "seconds": 19.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-10T07:49:55+09:00",
+      "note": "",
+      "seconds": 29.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-10T07:50:25+09:00",
+      "note": "",
+      "seconds": 42.8
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-10T07:51:08+09:00",
+      "note": "1차",
+      "seconds": 20.9
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-10T07:51:28+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 21.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-10T07:51:50+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 19.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-10T07:52:10+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 27.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-10T07:52:37+09:00",
+      "note": "2차",
+      "seconds": 20.5
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-10T07:52:58+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 28.8
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-10T07:53:26+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 25.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-10T07:53:52+09:00",
+      "note": "3차",
+      "seconds": 21.4
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 60,
+        "clarity": 52,
+        "visual": 72,
+        "subtitle": 70,
+        "safety": 68
+      },
+      "overall": 61,
+      "pass": false,
+      "issues": [
+        "훅이 '직접 물어봤대'로 끝나 궁금증은 생기지만 충격이나 반전이 없다. 첫 3초에 '누구에게 뭐라고 물었는지'가 드러나지 않아 스크롤을 멈출 힘이 약하다.",
+        "장면 2는 천위페이 검색량, 월드투어 파이널 신두 제압, 왕즈이 첫 패 같은 결과 나열이다. 주제인 '질문과 답변'과 이어지지 않고 흐름을 끊는다. 교과서식 정보 전달 톤이다.",
+        "장면 4의 '세계 5위 선수'가 누구인지 밝히지 않았다. 장면 2의 천위페이와 같은 사람인지 알 수 없어 청자가 혼란스럽다. 천위페이의 현재 세계 랭킹이 5위인지는 확인 필요.",
+        "'더 발전할 필요 없어'라는 발언은 출처가 없다. 실존 선수의 말로 단정해 전하고 있어 출처 확인이 필요하다. 월드투어 파이널 결과(신두 제압, 왕즈이 첫 패)도 확인 필요.",
+        "장면 5의 '칭찬이야, 항복 선언이야'는 드립 의도는 보이지만 펀치가 약하다. 장면 6은 '훈훈하다, 대단하다'로 끝나는 평범한 마무리다.",
+        "영상 길이는 48.2초인데 description에는 '30초 정리'라고 적혀 있어 서로 맞지 않는다. 장면 2의 정보 나열을 빼면 길이도 줄어든다.",
+        "장면 2 이미지에서 판다의 라켓이 화면 밖으로 잘려 있고, 여우가 든 라켓의 형태와 그립이 어색하다. 장면 2는 '판이 뒤집힘'이라는 내용과도 잘 맞지 않는다.",
+        "자막 위치: 하단 내레이션 자막이 캐릭터의 몸통과 라켓 위를 덮는다. 4번째 프레임의 '대단해'가 화면 중앙의 라켓 위에 놓였다. 상단 자막은 검은 박스라 가독성은 좋지만 답답해 보인다.",
+        "안세영 등 실존 인물을 토끼, 고양이 등 동물 캐릭터로 표현했다. 캐릭터가 누구인지 일관되지 않아 관객이 매칭하기 어렵다. 안세영은 토끼, 상대는 고양이로 정했지만 장면 2의 판다와 여우는 누구인지 알 수 없다."
+      ],
+      "retry_target": "planner",
+      "feedback": "대본부터 다시 써 주세요. 1) 훅은 질문과 답을 압축해 반전을 앞세우세요. 예: '안세영이 세계 5위 선수한테 \"어떻게 하면 더 늘어요?\" 하고 물었더니, 돌아온 대답이 충격이었다.' 2) 장면 2의 검색량, 신두, 왕즈이 나열은 빼거나 한 줄로 줄이고, 질문, 웃음, 답변, 반전 순서의 한 줄기 이야기로 만드세요. 3) 상대 선수가 누구인지 한 번만 분명히 밝히세요. 이름과 랭킹은 사실 확인 후 쓰고, 불확실하면 단정하지 말고 '~라고 알려졌다'처럼 쓰세요. 인터뷰 발언은 출처를 확인하세요. 4) 마지막은 '칭찬이야, 항복이야'를 더 날카로운 드립이나 반전으로 바꾸고 댓글 유도를 짧게 붙이세요. 5) 길이는 30초 안팎으로 줄이고 description의 '30초'와 맞추세요. 6) 이미지는 장면 2를 대본에 맞게 다시 만들고, 캐릭터를 토끼(안세영)와 고양이(상대)로 통일하세요. 자막은 캐릭터 얼굴과 라켓을 가리지 않는 하단 위치로 옮기세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 58,
+        "hook": 62,
+        "clarity": 72,
+        "visual": 52,
+        "subtitle": 75,
+        "safety": 74
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "장면 1 (0.6초 프레임): 프롬프트는 토끼(안세영)와 회색 고양이(5위 선수)인데, 이미지에는 흰 토끼 두 마리가 있고 한쪽만 고양이 꼬리를 달고 있음. 고양이가 토끼로 그려져 두 인물이 구분되지 않음. 가장 중요한 첫 장면이라 감점이 큼.",
+        "장면 1: 왼쪽에 라켓이 2개 떠 있고 하나는 허공에 떠 있음(손에 안 쥐고 있음). 팔과 손 묘사가 어색함.",
+        "장면 2: 토끼 두 마리가 등장함(프롬프트는 한 마리). 구도가 산만하고 노트와 연필 소품이 흐릿함.",
+        "장면 3: 코트 배경이 테니스장처럼 보임(배드민턴 느낌이 약함). 토끼 라켓은 괜찮음.",
+        "캐릭터 디자인이 장면마다 다름: 장면 1의 분홍 조끼 토끼, 장면 2의 작은 토끼, 장면 3의 토끼가 서로 다른 캐릭터처럼 보임. 고양이도 장면마다 체형과 색이 다름.",
+        "훅 약점: 첫 3초 나레이션이 긴 문장 하나이고, 화면 텍스트 '돌아온 대답이'는 문장이 끊겨 있어 호기심을 끌지 못함. 결론이 핵심 단어 없이 뒤로 밀림.",
+        "재미 약점: 반전 '더 발전할 필요 없어'는 괜찮지만, 이후 전개가 설명 위주이고 '백기' 드립 하나로 끝남. 리듬이 평이함.",
+        "자막: 하단 자막이 캐릭터 발과 몸 위에 겹침(장면 1·2). 화면 상단 박스 텍스트와 하단 자막이 둘 다 있어 중복되고 시선이 분산됨.",
+        "사실 확인 필요: 안세영이 실제로 세계 5위 선수에게 '어떻게 더 늘어요'라고 물었고 '더 발전할 필요 없어'라는 답을 들었는지는 확인 필요. 출처 없이 실존 인물의 발언로 단정하는 구성임. 선수 이름을 밝히지 않아 위험은 낮지만 출처 표기가 필요함.",
+        "숫자 검증: 영상 길이 31.17초로 '30초 안에 정리' 설명과 대체로 일치. 계산 오류 없음."
+      ],
+      "retry_target": "producer",
+      "feedback": "우선 이미지부터 다시 만드세요. (1) 안세영 역은 '흰 토끼 + 분홍 운동복', 상대 선수 역은 '회색 고양이 + 파란 운동복'으로 고정하고, 모든 장면 프롬프트에 같은 외형 설명을 반복하세요. 장면 1·2에서 고양이가 토끼로 나오지 않게 'only one white rabbit and one grey cat, exactly two characters'를 넣고, 'no extra rackets, racket held firmly in paw'도 추가하세요. (2) 장면 3은 'badminton court with shuttlecock, badminton net'을 명시해 테니스장처럼 보이지 않게 하세요. (3) 자막이 캐릭터 발과 몸을 가리지 않도록 인물을 위쪽 55~60%에 두고 하단 25%는 비워 두세요. 이후 기획 단계에서는 첫 문장을 '세계 5위가 안세영에게 한 말: 더 발전할 필요 없어'처럼 결과부터 보여 주는 형태로 짧게 줄이고, 마지막 장면의 댓글 유도 외에 중간에 드립 한 번을 더 넣어 재미를 올리면 좋겠습니다. 발언 출처도 설명란에 한 줄 적으세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 55,
+        "hook": 62,
+        "clarity": 60,
+        "visual": 50,
+        "subtitle": 72,
+        "safety": 72
+      },
+      "overall": 61,
+      "pass": false,
+      "issues": [
+        "장면 2 프레임(f1)에 회색 고양이가 없고 회색 토끼가 나옴. 기획서는 '흰 토끼 + 회색 고양이, 정확히 두 캐릭터'인데 토끼 둘이 나와서 프롬프트와 어긋남.",
+        "장면 2 프레임에서 웃는 쪽은 흰 토끼이고 노트를 든 쪽은 회색 토끼임. 기획은 고양이(상대)가 웃고 토끼가 진지하게 노트를 드는 것이라 역할이 뒤바뀜.",
+        "장면 3 프레임(f2)에서 손을 드는 쪽은 흰 토끼이고 고양이는 라켓만 듦. 기획은 '고양이가 차분히 손을 들고 답하는 장면'이라 말하는 쪽이 어긋남.",
+        "장면 간 캐릭터 일관성이 약함. 토끼와 고양이의 체형, 옷(후드/민소매/치마), 배경 색(회색 벽/청록/주황/초록)이 컷마다 달라 다른 캐릭터처럼 보임.",
+        "장면 5 프레임(f3)의 고양이 옷에 의미 없는 글자('TITA')가 있음. 글자 깨짐 계열 결함이며 라켓 쥐는 모양도 어색함.",
+        "장면 1 프레임(f0)에서 두 캐릭터가 라켓을 들고 서 있어 '질문하는 순간'이 잘 안 읽힘. 훅 컷이 평범함.",
+        "서사가 불명확함. '세계 5위 선수'가 누군지 밝히지 않고, 웃음이 터진 이유와 '발전할 필요 없어'의 의미(칭찬/항복)가 연결되지 않아 반전이 약함.",
+        "실존 인물(안세영)과 '세계 5위 선수'의 대화를 사실처럼 서술함. 출처 확인 필요. 확인되지 않은 일화이면 허위 사실 위험이 있음. 대화 상대 실명도 없어 신뢰도가 낮음.",
+        "설명란의 '30초 안에 정리했어요'는 정보 요약 톤이라 쇼츠 설명으로 밋밋함.",
+        "자막이 캐릭터 다리와 코트 위에 놓여 일부 가림. 상단 검은 박스 텍스트와 하단 자막이 따로 놀아 중복됨. 심각하진 않음."
+      ],
+      "retry_target": "producer",
+      "feedback": "이미지 재생성이 우선입니다. (1) 장면 2는 '회색 고양이'가 폭소하고 흰 토끼가 진지하게 노트를 든 구도로 다시 뽑으세요. 프롬프트에 'no second rabbit, grey animal is a cat with pointed ears and a tail'을 넣고, 쓸모없는 'rabbit' 계열 단어는 장면 2에서 줄이세요. (2) 장면 3은 고양이가 손을 들고 토끼가 놀라는 구도로 맞추세요. (3) 전 장면에서 캐릭터 외형(옷 종류와 색, 체형)과 배경 색조를 통일하도록 고정 묘사를 반복하세요. (4) 옷에 글자가 생기지 않도록 'no text, no logo, no letters on clothes'를 추가하세요. (5) 자막은 캐릭터 얼굴과 다리를 피해 하단 빈 코트 영역에 두세요. 참고로 기획 쪽에도 개선 여지가 있습니다. 상대 선수를 구체적으로 밝히고 대화 출처를 확인해야 하며, 마지막 반전이 칭찬인지 항복인지 더 선명하게 쓰면 재미가 올라갑니다."
+    }
+  ],
+  "marketer": {
+    "summary": "배드민턴 천위페이의 안세영 라이벌 구도, 이민정 300억 집 크리스마스 트리, 챔스 아스널 vs 레알 4골 쇼, 이강인 어시스트 불발, 실업급여 하한액 논란까지 스포츠·연예·생활 이슈가 섞인 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "천위페이",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
+          "안세영이 직접 상대에게 물었다 \"어떻게 더 발전할 수 있을까\"... 웃음 터진 세계 5위 \"더 발전할 필요 없어\"",
+          "12번째 우승 향해…"
+        ],
+        "topic": "월드투어 파이널 천위페이, 신두 제압하고 왕즈이는 첫 패... 그리고 안세영이 상대에게 직접 물어본 '어떻게 더 발전할 수 있을까'",
+        "why_now": "뉴스 제목에 '천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패'와 '안세영이 직접 상대에게 물었다 어떻게 더 발전할 수 있을까... 세계 5위 더 발전할 필요 없어'가 올라옴",
+        "angle": "'세계 1위가 상대에게 발전 비결을 묻자 돌아온 답변이 이거였다' 30초 정리. 안세영의 질문과 상대의 '더 발전할 필요 없어' 반응을 대비시키는 훈훈한 반전 구도",
+        "target": "배드민턴 팬, 안세영 팬, 스포츠 하이라이트 소비층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "선수 평가는 뉴스 제목 내용 안에서만 다루고 국적 대결 프레임(자존심 등)은 과장하지 않기"
+      },
+      {
+        "rank": 2,
+        "keyword": "weather",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "Weather: Few showers expected Thursday in Baltimore metro area",
+          "December 8 Colder Today With Less Wind And Two More Rain Storms In Sight",
+          "Not a cloud in the sky Wednesday"
+        ],
+        "topic": "해외 날씨 뉴스 중심의 검색어로 한국 쇼츠 이슈와 연결고리가 약함",
+        "why_now": "뉴스 제목이 볼티모어 등 미국 지역 날씨 예보 위주여서 한국 시청자 대상 이슈가 불명확함",
+        "angle": "한국 이슈로 연결하기 어려우므로 제작 비추천. 굳이 한다면 '이번 주 겨울 날씨 옷차림 30초 체크' 정도의 일반 정보형",
+        "target": "일반 시청자",
+        "fun_score": 2,
+        "risk": "low",
+        "risk_note": "한국 날씨 근거 뉴스가 없어 사실 지어내기 위험. 제작 보류 권장"
+      },
+      {
+        "rank": 3,
+        "keyword": "이민정",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
+          "‘300억 부동산’ 이민정 트리도 몸집만 하게, 크리스마스 설렘 “안 하려 했는데”",
+          "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했는데\" [★해시태그]"
+        ],
+        "topic": "이병헌♥이민정 집에 들어온 백화점급 대형 크리스마스 트리, '안 하려고 했는데' 한마디의 정체",
+        "why_now": "'이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성', '안 하려 했는데' 기사들이 연달아 나옴",
+        "angle": "'안 하려고 했다던 사람의 결과물이 이거?' 반전 드립형. 트리 크기 vs 일반 집 천장 높이 비교, 크리스마스 준비 상황극",
+        "target": "연예 가십 소비층, 20~40대 여성, 인테리어 관심층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "'300억 부동산' 등 재산 언급은 사생활 영역이므로 금액 강조는 피하고 트리 이야기에 집중"
+      },
+      {
+        "rank": 4,
+        "keyword": "혈당",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 [헬시타임]",
+          "밥 먹기 30분 전 '이것' 넣은 주스 마셨더니… 식후 혈당 '충격'",
+          "식전 채소 착즙주스 한 잔, 식후 최고혈당 낮춘다"
+        ],
+        "topic": "먹는 순서만 바꿨더니 혈당이 달라졌다? 아침 사과, 식전 채소 착즙주스 실험 결과 30초 정리",
+        "why_now": "'먹는 순서 바꿨더니 혈당에 놀라운 변화', '식전 채소 착즙주스 한 잔, 식후 최고혈당 낮춘다' 기사 다수",
+        "angle": "'밥 먹기 30분 전 이것 마셨더니 충격' 호기심형 후킹. 기사에 나온 내용만 정리하는 체크리스트 형식",
+        "target": "30~60대 건강 관심층, 당뇨 전단계 걱정하는 시청자",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "의학 정보이므로 치료 효과를 단정하지 않고 '개인차 있음, 전문가 상담' 문구 필수"
+      },
+      {
+        "rank": 5,
+        "keyword": "liverpool vs porto",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
+          "Liverpool v Porto: Champions League – live",
+          "Licensable picture: Liverpool FC v FC Porto - UEFA Champions League 2026/27 League Phase MD6"
+        ],
+        "topic": "챔피언스리그 리그 페이즈 6라운드 리버풀 vs 포르투 경기",
+        "why_now": "'Liverpool v Porto: Champions League – live', 'MD6 stats & head-to-head' 기사 게재",
+        "angle": "경기 결과 확인 후 '핵심 장면 30초 요약 + 팬 반응' 형식. 현재 뉴스 제목에 결과가 없어 스코어는 확정 후 제작",
+        "target": "해외축구 팬, 리버풀 팬",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "뉴스 제목에 결과가 없으므로 스코어·득점자 추측 금지"
+      },
+      {
+        "rank": 6,
+        "keyword": "강진광주고속도로",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "강진군 92개 기관·단체, 고속도 개통·기본소득 논의",
+          "강진군, 고속도로 '빨대효과' 선제 대응",
+          "강진군, 기관·사회단체 업무공유회…'강진 재도약' 공동 대응 - 보도자료 | 기사"
+        ],
+        "topic": "강진-광주 고속도로 개통 앞두고 강진군이 걱정하는 '빨대효과', 그게 뭔데?",
+        "why_now": "'강진군, 고속도로 빨대효과 선제 대응', '92개 기관·단체, 고속도 개통·기본소득 논의' 보도",
+        "angle": "'길이 뚫리면 사람이 오는 게 아니라 빠져나간다?' 빨대효과를 쉬운 비유로 설명하는 이슈 정리형",
+        "target": "전남·광주 지역민, 지역경제 관심층",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "보도자료 기반이므로 개통일·효과 수치는 제목에 없는 내용을 지어내지 말 것"
+      },
+      {
+        "rank": 7,
+        "keyword": "uefa champions league",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Licensable picture: UEFA Champions League - Arsenal v Real Madrid",
+          "Pope Leo to honour Immaculate Conception in Rome",
+          "Licensable picture: Deadly storm rocks Paraguay"
+        ],
+        "topic": "아스널 vs 레알 마드리드, 챔스 한 경기에서 터진 이슈 모음",
+        "why_now": "'Arsenal v Real Madrid' 사진 기사와 함께 챔피언스리그 검색 급증",
+        "angle": "'어젯밤 챔스에서 벌어진 일' 하이라이트형. 아스널 vs 레알 경기 단독 주제와 겹치므로 통합 제작 권장",
+        "target": "해외축구 팬",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "교황, 파라과이 폭풍 등 무관한 뉴스는 섞지 말 것. 아스널-레알 키워드와 중복"
+      },
+      {
+        "rank": 8,
+        "keyword": "арсенал – реал мадрид",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "«Реал» победил «Арсенал» в матче Лиги чемпионов, забив четыре гола в первом тайме",
+          "Арсенал — Реал Мадрид: прогноз и ставка Александра Неценко 09.12.2026",
+          "«Реал» продолжает доминировать в ЛЧ! Забили четыре за тайм и продлили ужасную серию «Арсенала»"
+        ],
+        "topic": "레알, 전반에만 4골로 아스널 격파... 아스널의 '끔찍한 연패 기록' 연장",
+        "why_now": "'Реал победил Арсенал, забив четыре гола в первом тайме', 'продлили ужасную серию Арсенала' 보도",
+        "angle": "'전반 45분에 4골? 무슨 일이 있었나' 시간순 30초 정리 + 팬 반응 드립. 레알 챔스 강세 vs 아스널 부진 대비",
+        "target": "해외축구 팬, 레알·아스널 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "득점자·세부 장면은 제목에 없으므로 확인된 정보만 사용. 연패 기록 내용도 단정 금지"
+      },
+      {
+        "rank": 9,
+        "keyword": "psv vs atlético",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "Atletico draw 1-1 at PSV, weakening direct route to Champions League last 16",
+          "Lee Kang-in's Assist and Late Shot Go in Vain as Atlético Draws 1-1 with PSV",
+          "PSV Eindhoven vs Atletico Madrid Confirmed Lineups"
+        ],
+        "topic": "이강인 도움·막판 슈팅에도 아틀레티코 PSV와 1-1 무승부, 16강 직행 멀어졌다",
+        "why_now": "'Lee Kang-in's Assist and Late Shot Go in Vain as Atlético Draws 1-1 with PSV', '16강 직행 경로 약화' 보도",
+        "angle": "'이강인 어시스트에 막판 슈팅까지, 그런데 왜 못 이겼나' 아쉬움 포인트 정리 + 한국 팬 반응. 16강 직행 경쟁 구도 설명",
+        "target": "이강인 팬, 한국 축구팬, 해외축구 소비층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "선수 평가는 기사 내용 안에서만. 승점·순위 숫자는 제목에 없으므로 추측 금지"
+      },
+      {
+        "rank": 10,
+        "keyword": "실업급여",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
+          "실업급여 2027 하한액 하루 6만8480원, 상한액 6만8100원 또 넘었다…월 최소 205만원"
+        ],
+        "topic": "2027 실업급여 하한액 하루 6만8480원, 상한액 6만8100원보다 높다? 월 최소 205만원의 역설",
+        "why_now": "'2027 하한액 하루 6만8480원, 상한액 6만8100원 또 넘었다…월 최소 205만원', '총액은 그대로인데 매달 받는 돈은 줄어든다' 보도",
+        "angle": "'상한액이 하한액보다 낮다고?' 숫자 충격 비교형. 제목의 숫자만으로 구조를 쉽게 설명하는 '이게 왜 난리냐면' 포맷",
+        "target": "직장인, 구직자, 20~40대 시청자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "정책·제도 논란이라 정치적 편향 표현 지양. 수급 조건·세부 제도는 제목에 없으므로 단정하지 말고 숫자 중심으로 구성"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 5000+로 가장 높고, 안세영의 질문과 세계 5위 선수의 '더 발전할 필요 없어'라는 답이 반전 포인트라 선택. QA 반영: 훅에 질문과 답의 반전을 압축했고, 검색량·신두·왕즈이 나열은 뺐다. 질문, 웃음, 답변, 반전 순서의 한 줄기 이야기로 다시 썼다. 상대는 뉴스 제목에 '세계 5위'로만 나와 이름을 확정할 수 없어 이름을 쓰지 않고 '세계 5위 선수'로 한 번만 밝혔다. 천위페이와 같은 사람이라고 단정하지 않았다. 인터뷰 발언의 원문 출처는 제목만으로 확인할 수 없어 제목에 있는 문구만 썼다. 숫자 계산은 없다. 길이는 약 200자로 30초 안팎이다. 이미지는 토끼(안세영)와 고양이(상대)로 통일하고, 하단 자막 영역이 비도록 피사체를 화면 위쪽에 배치했다.",
+    "title": "안세영이 \"어떻게 더 늘어요?\" 물었더니 생긴 일",
+    "hook": "안세영이 세계 5위 선수한테 어떻게 하면 더 늘어요, 하고 물었더니 돌아온 대답이 충격이었어.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "안세영이 세계 5위 선수한테 어떻게 하면 더 늘어요, 하고 물었더니 돌아온 대답이 충격이었어.",
+        "on_screen_text": "돌아온 대답이",
+        "image_prompt": "a determined cute white cartoon rabbit in a sports outfit holding a badminton racket, leaning toward a cute grey cartoon cat in a sports outfit across a badminton net, rabbit raising one paw as if asking a question, indoor badminton court, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom"
+      },
+      {
+        "id": 2,
+        "narration": "코트에서 제일 무서운 사람이 진지한 얼굴로 물어본 거야. 그걸 들은 상대는 웃음이 빵 터졌대.",
+        "on_screen_text": "빵 터짐",
+        "image_prompt": "a grey cartoon cat laughing so hard it holds its belly with happy tears, while a serious white cartoon rabbit with a small notebook and pencil waits patiently beside it, badminton court background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom"
+      },
+      {
+        "id": 3,
+        "narration": "그러고 나온 답이 딱 한마디. 더 발전할 필요 없어.",
+        "on_screen_text": "더 필요 없어",
+        "image_prompt": "a grey cartoon cat holding up one paw in a calm stop gesture with a relaxed grin, a white cartoon rabbit with wide surprised eyes facing it, badminton court, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom"
+      },
+      {
+        "id": 4,
+        "narration": "비법을 물으러 갔는데 비법은 없고 백기만 받아온 셈이지.",
+        "on_screen_text": "백기 도착",
+        "image_prompt": "a white cartoon rabbit holding a small white flag in one paw and an empty notebook in the other, looking puzzled, standing on a badminton court with a grey cartoon cat smiling behind it, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom"
+      },
+      {
+        "id": 5,
+        "narration": "이거 칭찬이야, 아니면 미리 낸 항복이야? 편 갈라서 댓글로 싸워봐.",
+        "on_screen_text": "칭찬 vs 항복",
+        "image_prompt": "a white cartoon rabbit on the left and a grey cartoon cat on the right, both with a large floating question mark above their heads, facing the viewer with playful expressions, colorful badminton arena background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute character design, characters placed in the upper two thirds of the frame, clear empty floor space at the bottom"
+      }
+    ],
+    "description": "안세영이 세계 5위 선수에게 \"어떻게 더 발전할 수 있을까\" 물었더니 돌아온 대답! 30초 안에 정리했어요.\n칭찬일까 항복일까, 댓글로 편 가르기!\n#안세영 #배드민턴 #스포츠이슈",
+    "tags": [
+      "안세영",
+      "배드민턴",
+      "세계5위",
+      "더발전할필요없어",
+      "천위페이",
+      "월드투어파이널",
+      "쇼츠",
+      "스포츠이슈"
+    ],
+    "comment_question": "\"더 발전할 필요 없어\" 이거 칭찬이야, 항복이야? 칭찬파 vs 항복파, 댓글로 투표!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 5
+    }
+  },
+  "effects": {
+    "duration": 31.11,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Monkeys Spinning Monkeys",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "안세영이 세계 5위 선수한테 어떻게 하면 더 늘어요, 하고 물었더니 돌아온 대답이 충격이었어.",
+      "on_screen_text": "돌아온 대답이",
+      "image": "runs/2026-12-10/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "코트에서 제일 무서운 사람이 진지한 얼굴로 물어본 거야. 그걸 들은 상대는 웃음이 빵 터졌대.",
+      "on_screen_text": "빵 터짐",
+      "image": "runs/2026-12-10/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "그러고 나온 답이 딱 한마디. 더 발전할 필요 없어.",
+      "on_screen_text": "더 필요 없어",
+      "image": "runs/2026-12-10/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "비법을 물으러 갔는데 비법은 없고 백기만 받아온 셈이지.",
+      "on_screen_text": "백기 도착",
+      "image": "runs/2026-12-10/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "이거 칭찬이야, 아니면 미리 낸 항복이야? 편 갈라서 댓글로 싸워봐.",
+      "on_screen_text": "칭찬 vs 항복",
+      "image": "runs/2026-12-10/scene_05.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-10/thumbnail.jpg",
+  "video_file": "videos/2026-12-10.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-10T07:54:13+09:00"
+}

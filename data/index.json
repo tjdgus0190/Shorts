@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "status": "qa_failed",
+    "title": "안세영이 \"어떻게 더 늘어요?\" 물었더니 생긴 일",
+    "overall": 61,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-10/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 31.11
+  },
+  {
     "date": "2026-12-09",
     "status": "qa_failed",
     "title": "호날두 침묵한 날, 주인공은 따로 있었다",
