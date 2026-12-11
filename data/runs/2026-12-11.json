@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-11",
+  "status": "qa_failed",
+  "started_at": "2026-12-11T09:46:45+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-11T09:46:45+09:00",
+      "note": "",
+      "seconds": 24.9
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-11T09:47:09+09:00",
+      "note": "",
+      "seconds": 22.1
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-11T09:47:32+09:00",
+      "note": "",
+      "seconds": 113.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-11T09:49:25+09:00",
+      "note": "",
+      "seconds": 22.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-11T09:49:47+09:00",
+      "note": "1차",
+      "seconds": 24.1
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-11T09:50:11+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 224.2
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-11T09:53:56+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 17.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-11T09:54:13+09:00",
+      "note": "2차",
+      "seconds": 19.0
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-11T09:54:32+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 169.8
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-11T09:57:22+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 20.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-11T09:57:42+09:00",
+      "note": "3차",
+      "seconds": 21.7
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 70,
+        "clarity": 75,
+        "visual": 38,
+        "subtitle": 68,
+        "safety": 85
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "7개 장면 중 3개가 placeholder 이미지입니다. 85% 지점 프레임(장면 6 '지각 핑계 삭제')은 캐릭터 없이 초록 그라데이션 배경만 나옵니다. 기획한 햄스터와 깨지는 말풍선 개그가 전혀 전달되지 않습니다.",
+        "55% 지점 프레임(장면 4)은 장면과 맞지 않습니다. 프롬프트는 '기저귀 입은 아기 곰 + 교복 입은 큰 곰 + 달력'인데, 실제로는 뒷모습의 곰 인형 하나와 흐릿한 흰 인형만 있습니다. 화질이 낮고 비교 구도가 없어서 '아기→중학생' 대비가 사라졌습니다. pollinations 이미지로 보이며 다른 장면과 화풍도 다릅니다.",
+        "장면 1과 3은 cloudflare 이미지로 화풍과 품질이 좋습니다. 그래서 placeholder나 저품질 장면과의 화풍 차이가 더 크게 느껴집니다.",
+        "자막이 중복됩니다. 상단 검은 박스의 on_screen_text와 중앙 하단 나레이션 자막이 같은 말을 반복합니다(예: '아기가 중학생' 두 번, '지각 핑계 삭제' 두 번). 하단 자막이 캐릭터와 인물 영역 위에 놓여 장면 3에서 고양이 몸통을 가립니다.",
+        "장면 3의 '쇼츠 서른 개 보면 도착' 계산 확인 필요: 이 영상은 약 30초이고 30개면 약 15분이라서, 25분이 되려면 쇼츠 1개가 약 50초여야 합니다. 개그용 과장이지만 숫자가 맞지 않습니다. 쇼츠 평균 길이를 약 50초로 잡은 것이라면 '쇼츠 서른 개' 표현은 유지해도 됩니다.",
+        "'15년 기다림', '31일 개통', '25분' 등 핵심 사실은 확인 필요(공식 개통일·소요시간·착공 시점). 개통일이 바뀌면 영상 전체가 무효가 됩니다.",
+        "오프닝 훅 '15년 기다린 지하철이 드디어 옵니다'는 뉴스 헤드라인 톤입니다. 질문이나 반전 없이 정보만 전달합니다. 중반(장면 4~5)은 설명 위주라 리듬이 처집니다.",
+        "장면 5 '편해집니다'는 홍보 멘트 같은 교과서 톤입니다. 엔딩 질문(첫날 vs 후기)은 댓글 유도로는 괜찮습니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "이미지 문제가 가장 큽니다. (1) 장면 6의 placeholder를 다시 생성하세요. 'shocked hamster + 알람시계 + 부서지는 핑계 말풍선'을 프롬프트로 쓰고, 말풍선 안에는 글자를 넣지 마세요. 나머지 placeholder 2장(장면 번호 확인)도 모두 교체하세요. (2) 장면 4는 곰 두 마리의 좌우 대비가 보이도록 다시 생성하세요. 'two bears side by side, left: baby bear in diaper, right: taller bear with school uniform and backpack, flat cartoon style, full body, front view'처럼 구도를 단순하게 쓰고, 화질이 낮은 pollinations 대신 cloudflare를 우선 쓰세요. (3) 전 장면 화풍을 장면 1·3처럼 3D 카툰으로 통일하는 스타일 접미사를 모든 프롬프트에 붙이세요. 참고: 자막이 상·하단에 중복되니 effector 단계에서 on_screen_text와 나레이션 자막 중 하나로 줄이는 것도 고려하세요. 기획 쪽 개선 팁으로는 훅에 반전 한 줄을 넣고(예: '15년 기다렸더니… 쇼츠 30개면 도착?'), 장면 4~5를 한 장면으로 압축해 리듬을 올리세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 40,
+        "hook": 35,
+        "clarity": 70,
+        "visual": 10,
+        "subtitle": 40,
+        "safety": 85
+      },
+      "overall": 45,
+      "pass": false,
+      "issues": [
+        "이미지 7장 중 6장이 placeholder입니다. 확인한 4개 프레임(0.6초, 30%, 55%, 85%)은 모두 단색 그라데이션과 원형 보케 배경뿐이고 기획서의 캐릭터와 장면(토끼, 고양이, 곰, 햄스터 등)이 전혀 보이지 않습니다. 장면 불일치가 심각합니다.",
+        "첫 3초 프레임에 시각적 훅이 없습니다. 초록 배경에 글자만 있어서 스크롤을 멈추게 하기 어렵습니다.",
+        "같은 문구가 한 화면에 최대 3번 겹칩니다. 상단 검은 박스의 on_screen_text, 중앙의 큰 글씨, 하단의 노란 강조 자막이 중복됩니다. 예: 0.6초 프레임에서 '15년 만에 실화?'가 두 번 나오고 아래에 내레이션 자막이 또 나옵니다. 프레임 3('아기가 중학생')도 같은 식입니다.",
+        "하단 자막이 내레이션 문장을 끝까지 보여주지 못합니다. '아기가 중학생 되는'처럼 일부만 보입니다. 단어 단위로 끊어 보여주는 방식일 수 있으니 싱크 확인이 필요합니다.",
+        "숫자 정합성 문제: 대본은 '25분 = 쇼츠 30개'라고 합니다. 이 영상 길이가 약 30초이므로 계산은 25분 × 60 = 1,500초, 1,500 ÷ 30초 = 50개입니다. 30개가 되려면 쇼츠가 1편당 50초(1,500 ÷ 30)여야 합니다. 길이를 30초로 보면 드립이 맞지 않으니 수정이 필요합니다.",
+        "'15년이면 그때 태어난 아기가 중학생'은 15세 기준으로 중3~고1에 가까워서 약간 어색합니다. 12~13년이면 정확합니다.",
+        "개통일 '31일'과 '15년 기다림'은 사실 여부 확인 필요. 개통 월을 명시하지 않아 시청 시점에 따라 혼동될 수 있습니다.",
+        "재미 요소가 약합니다. 정보 전달에 가깝고 반전이 마지막의 '지각 핑계 삭제' 한 줄뿐입니다. 마지막 질문형 CTA도 평이합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "placeholder 이미지 6장을 모두 실제로 생성한 이미지로 교체하세요. 이미지 생성이 실패하면 재시도하거나 다른 생성기로 바꾸고, 그라데이션 폴백은 쓰지 마세요. 장면 1은 터널에서 튀어나오는 웃는 기차와 놀란 토끼가 첫 프레임부터 보여야 합니다. 이후 장면도 기획서의 image_prompt대로 고양이, 곰 2마리, 햄스터 등이 확실히 나와야 합니다. 이미지를 교체한 뒤 effector와 협의해 자막 중복(상단 박스, 중앙 큰 글씨, 하단 자막 3중)을 하나로 줄이세요. 이미지가 정상화되면 중앙 큰 글씨는 빼고 하단 한 줄 자막만 남기거나 상단 키워드만 남기는 것을 추천합니다. 자막이 캐릭터 얼굴을 가리지 않게 하세요. 별도로 planner에게 전달할 사항: '쇼츠 30개 = 25분' 계산이 영상 길이(약 30초)와 맞지 않으니 '쇼츠 50개'로 고치거나 표현을 바꾸세요. 아기가 중학생이 되는 시간도 '13년'과 '15년' 중 맞는 쪽으로 정리하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 45,
+        "hook": 55,
+        "clarity": 65,
+        "visual": 30,
+        "subtitle": 55,
+        "safety": 80
+      },
+      "overall": 53,
+      "pass": false,
+      "issues": [
+        "7개 장면 중 3개가 placeholder 이미지입니다. 30%·55%·85% 프레임 중 2개(f2, f3)가 그라데이션 배경에 글자만 있는 화면이라 영상 절반 가까이가 사실상 빈 화면입니다.",
+        "첫 프레임(f0)에 'pollinations.ai' 워터마크가 보입니다. 업로드용으로는 부적합하고, 크롭이나 다른 생성 방식이 필요합니다.",
+        "f0의 토끼와 기차 이미지가 흐리고 뭉개져 있습니다. 프롬프트의 '터널에서 튀어나오는 웃는 기차'와 '플랫폼 위의 토끼'가 구분되지 않고, 토끼 얼굴이 화면을 가득 채웁니다. 첫 3초 훅 이미지로는 약합니다.",
+        "f1의 고양이는 스마트폰을 들고 있지 않고 정면을 쳐다보고 있습니다. 장면 3의 '쇼츠 서른 개' 개그와 이미지가 연결되지 않습니다.",
+        "자막이 중복됩니다. 상단 검정 박스(on_screen_text)와 하단 노란 강조 자막(나레이션)이 함께 나옵니다. f2는 placeholder 화면 중앙에도 같은 문구가 한 번 더 나와서 '아기가 중학생'이 3번 반복됩니다. 중앙 큰 글자가 이미지를 가리기도 합니다.",
+        "계산 확인 필요: 쇼츠 30개가 25분이 되려면 쇼츠 1개가 약 50초여야 합니다(25분 × 60초 ÷ 30개 = 50초). 이 영상은 30.2초이고 30개면 약 15분(30 × 30초 = 900초)이라 수치가 맞지 않습니다. 과장 개그로 볼 수 있지만 시청자가 계산해 보면 어색합니다.",
+        "사실 확인 필요: 양산선 '31일 개통' 날짜와 '노포~양산 북정 25분' 소요시간이 공식 발표와 일치하는지, 그리고 '15년 기다림'의 근거를 확인해야 합니다. 개통일 표기도 '12월 31일'처럼 월을 넣는 편이 안전합니다.",
+        "재미 요소가 약합니다. 장면 4의 '아기가 중학생'은 상식 정리 톤이고, 마지막 '첫날 vs 후기' 질문형 엔딩은 평범합니다. 반전이나 드립의 밀도가 낮습니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 모든 장면(특히 4, 6)에 실제 생성 이미지를 넣어 placeholder를 없애세요. 생성에 실패하면 재시도하거나 다른 백엔드를 쓰세요. 2) pollinations 워터마크는 제거하세요. 하단 크롭이나 워터마크 없는 생성 경로가 필요합니다. 3) 장면 1은 프롬프트대로 '터널에서 튀어나오는 웃는 기차'가 또렷하게 보이게 다시 생성하세요. 토끼는 작게 두고 기차를 크게 보여주면 훅이 살아납니다. 4) 장면 3의 고양이는 스마트폰을 들고 화면을 보는 구도로 다시 뽑으세요. 5) 이미지 재작업 후 planner에게도 전달할 사항: '쇼츠 30개 = 25분'은 30개 × 30초 = 15분이라 맞지 않으니 '쇼츠 50개면 도착' 등으로 수치를 맞추고, 개통일 '12월 31일'과 소요시간 25분을 공식 자료로 확인하세요. 6) 자막은 상단 박스와 하단 자막 중 하나만 남기고, placeholder 중앙 문구도 없애서 이미지를 가리지 않게 하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘은 건강·교통·AI 버블·신제품 대결·할인 유통까지 '내 생활과 지갑'에 닿는 이슈가 강세이고, 해외에선 양현준 활약 소식이 뜨는 날",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "코요태",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "코요태 신지, 지간신경종 치료 근황…“어릴 때 건강 관리 잘해야”",
+          "지간신경종 앓는 신지, 팔목에 시퍼런 멍…링거까지",
+          "'지간신경종 투병' 신지, 링거로 손목 멍들었다더니…사진 속 화사한 여신 미모 '눈길'"
+        ],
+        "topic": "코요태 신지, 지간신경종 투병 근황: 링거 맞은 손목 멍과 '어릴 때 건강관리' 당부",
+        "why_now": "'코요태 신지, 지간신경종 치료 근황…어릴 때 건강 관리 잘해야', '팔목에 시퍼런 멍…링거까지' 기사가 나옴",
+        "angle": "'지간신경종이 뭐길래?' 30초 정리 + 신지가 전한 건강관리 메시지 중심의 공감형 숏폼. 증상 자체를 소재로 한 드립은 피하고 '발가락 통증 자가체크 포인트'로 마무리",
+        "target": "30~50대 팬, 건강 관심층, 코요태 세대",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "실존 인물의 투병·건강 이야기라 조롱성 드립이나 외모 평가는 금지. 기사에 나온 내용만 사용하고 의학적 단정은 피해야 함"
+      },
+      {
+        "rank": 2,
+        "keyword": "철도",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "양산~부산 이동 편해진다…도시철도 양산선 31일 개통",
+          "부산 노포∼양산 북정 25분 주파…도시철도 양산선 31일 개통",
+          "부산시 도시철도 양산선 31일 개통…15년의 노력 결실"
+        ],
+        "topic": "15년 만에 열리는 부산 도시철도 양산선, 노포~양산 북정 25분 주파",
+        "why_now": "'도시철도 양산선 31일 개통', '노포∼양산 북정 25분 주파', '15년의 노력 결실' 기사가 나옴",
+        "angle": "'15년 기다린 지하철, 25분 컷' 개통 카운트다운 + 출퇴근 전/후 비교 상황극. 양산·부산 주민 공감 드립",
+        "target": "부산·양산 주민, 통근·통학러, 철도 덕후",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 3,
+        "keyword": "휴머노이드",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "현대모비스, 이제는 전동화 회복·로보틱스 확장 부각될 때-한화",
+          "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+          "다올證 “현대모비스, 피지컬AI 수혜주로 재부각될 것…목표가 66만원으로 하향\""
+        ],
+        "topic": "삼성 휴머노이드 예고에 로봇주가 들썩…'급등주 추격은 자제하라'는 경고까지",
+        "why_now": "'삼성 휴머노이드 예고에 로봇주 들썩', '현대모비스 피지컬AI 수혜주 재부각' 기사가 나옴",
+        "angle": "'삼성이 로봇 예고 한 줄 던졌더니 주식판이 난리' 상황극 + 전문가 경고 포인트 반전. 특정 종목 추천처럼 보이지 않게 이슈 중심으로 구성",
+        "target": "주식 입문·투자 관심층, 20~40대 테크 팬",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "종목·목표가가 언급되는 주제라 투자 권유로 보일 수 있음. '투자 권유 아님' 고지와 기사 내 전문가 경고 인용 필요"
+      },
+      {
+        "rank": 4,
+        "keyword": "위례신도시",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "강남·송파·판교 잇는 위례… \"자연을 품은 도심 속 정상\"",
+          "청약통장 없이 위례 중대형 주거시설..호반써밋 에디션 위례 오늘 청약",
+          "호반건설, ‘호반써밋 에디션 위례’ 하우징 갤러리 개관… 8일 청약 접수 돌입"
+        ],
+        "topic": "청약통장 없이 지원 가능한 위례 중대형 주거시설 '호반써밋 에디션 위례' 청약 시작",
+        "why_now": "'청약통장 없이 위례 중대형 주거시설 호반써밋 에디션 위례 오늘 청약', '8일 청약 접수 돌입' 기사가 나옴",
+        "angle": "'청약통장 없이도 되는 위례?' 핵심 포인트 30초 정리 + 강남·송파·판교 사이 입지 설명",
+        "target": "내 집 마련 관심층, 30~40대 실수요자",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "분양 광고성 기사 기반이라 홍보로 비칠 수 있음. 가격·수익 전망은 기사에 없으면 언급 금지, 청약 조건은 공고 확인 안내"
+      },
+      {
+        "rank": 5,
+        "keyword": "엔스케일",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓",
+          "美 AI 데이터센터 또 건설 중단…\"대거 망할 것\" 머스크 경고 현실화?",
+          "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\""
+        ],
+        "topic": "자금난 엔스케일, 데이터센터 부지 매각 검토…머스크 'AI 부채 위기 이미 왔다'",
+        "why_now": "'머스크 AI 부채 위기 이미 와…필리지수 1.8%↓', '美 AI 데이터센터 또 건설 중단', '자금조달 난항 엔스케일, 부지 매각도 검토' 기사가 나옴",
+        "angle": "'AI 거품 터지나?' 이게 왜 난리냐면 형식. 데이터센터 건설 중단 → 머스크 경고 → 지수 하락 흐름을 3단계로 정리",
+        "target": "미국주식·AI 관심층, 20~40대 투자자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "'대거 망할 것'은 머스크 발언 인용이므로 단정하지 말고 '경고' 수준으로 전달. 투자 조언처럼 보이지 않도록 주의"
+      },
+      {
+        "rank": 6,
+        "keyword": "오늘 날씨",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "[오늘 날씨] 전국 겨울비 대부분 그쳐…아침 최저 0도",
+          "역대 가장 긴 겨울비 끝났나…눈·비 뒤 기온 뚝",
+          "강원 산간에 80㎝ 폭설...설경 속 주민들 피해 걱정"
+        ],
+        "topic": "역대 가장 긴 겨울비 끝, 기온 뚝…강원 산간엔 80㎝ 폭설",
+        "why_now": "'전국 겨울비 대부분 그쳐 아침 최저 0도', '역대 가장 긴 겨울비 끝났나', '강원 산간에 80㎝ 폭설' 기사가 나옴",
+        "angle": "'비 끝나자마자 80cm 눈?' 지역별 극과 극 날씨 비교 + 오늘 옷차림 가이드 30초",
+        "target": "전 연령 출퇴근러, 겨울 여행 계획자",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "폭설 피해 우려 지역이 있으므로 가볍게만 다루고 안전 안내 포함"
+      },
+      {
+        "rank": 7,
+        "keyword": "대관령",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "'붉은 양의 해', 대관령 초원 양 떼 도심서 만난다",
+          "삼양라운드힐, 국립과천과학관에 양 7마리 대여…동물 체험 운영",
+          "삼양라운드힐, 국립과천과학관에 양 7마리 지원…생태 체험 협력"
+        ],
+        "topic": "'붉은 양의 해' 앞두고 대관령 양 떼가 과천과학관에 출동",
+        "why_now": "'붉은 양의 해, 대관령 초원 양 떼 도심서 만난다', '삼양라운드힐, 국립과천과학관에 양 7마리 대여' 기사가 나옴",
+        "angle": "'대관령 양 7마리가 서울 근교로 출장 왔다' 의인화 상황극 + 체험 정보. 귀여운 영상 중심 힐링 숏폼",
+        "target": "아이 동반 가족, 동물 영상 팬, 나들이 계획층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 8,
+        "keyword": "삼성 갤럭시 z 시리즈",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "갤 폴드8, 아이폰 듀오와 대결서 완승",
+          "아이폰 이용자도 “갤폴드8이 더 낫다”···소비자 평가서 ‘아이폰 듀오’ 재친 ‘갤럭시 Z폴드8’",
+          "삼성 갤럭시Z폴드8, 소비자 평가 12개 항목서 아이폰 듀오 앞서"
+        ],
+        "topic": "갤럭시 Z폴드8, 소비자 평가 12개 항목에서 '아이폰 듀오'에 완승",
+        "why_now": "'갤 폴드8, 아이폰 듀오와 대결서 완승', '아이폰 이용자도 갤폴드8이 더 낫다', '소비자 평가 12개 항목서 앞서' 기사가 나옴",
+        "angle": "'아이폰 유저도 폴드8 손 들었다' 항목별 스코어보드 대결 형식 + 댓글 토론 유도",
+        "target": "스마트폰 교체 고민층, 삼성·애플 팬덤, 20~40대",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "특정 평가기관의 조사 결과이므로 '소비자 평가 기준'임을 명시하고 팬덤 간 비하 표현은 피함"
+      },
+      {
+        "rank": 9,
+        "keyword": "백화점",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "롯데백화점, 오프프라이스 '마크오프' 론칭…의왕 아울렛에 첫 매장",
+          "이월·재고 상품이 주력 상품으로…유통업계 ‘오프프라이스’ 승부수",
+          "명품부터 빈티지까지 최대 90% 할인…롯데百, ‘마크오프’ 첫선"
+        ],
+        "topic": "롯데백화점 오프프라이스 '마크오프' 첫 매장, 명품~빈티지 최대 90% 할인",
+        "why_now": "'롯데백화점 오프프라이스 마크오프 론칭…의왕 아울렛 첫 매장', '명품부터 빈티지까지 최대 90% 할인' 기사가 나옴",
+        "angle": "'백화점이 재고를 주력으로 바꿨다' 숫자 충격(최대 90%) 중심의 쇼핑 꿀팁형 + 방문 전 체크포인트",
+        "target": "가성비 쇼핑족, 20~40대 패션·명품 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "'최대 90%'는 일부 상품 기준일 수 있으니 과장하지 말고 '최대' 표현 유지"
+      },
+      {
+        "rank": 10,
+        "keyword": "europa league",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "Celtic's Yang Hyun-jun Scores 3rd Goal of Season and Wins Decisive Penalty in Europa League Comeback Win",
+          "Yang Hyun-jun scores and wins penalty as Celtic claim third straight Europa League win",
+          "Omonia Nicosia 2-3 Celtic - Europa League - Kasper Hogh ends goal drought with winner - report, reaction & stats"
+        ],
+        "topic": "셀틱 양현준, 시즌 3호 골 + 결승 PK 유도로 유로파리그 역전승 견인",
+        "why_now": "'Celtic's Yang Hyun-jun Scores 3rd Goal of Season and Wins Decisive Penalty', 'Omonia Nicosia 2-3 Celtic' 기사가 나옴",
+        "angle": "'골 넣고 PK까지 얻어낸 양현준' 하이라이트 30초 정리 + 현지 반응. 3연승 흐름과 호그의 결승골 포함",
+        "target": "축구 팬, 해외축구·셀틱 팬, 20~40대 남성",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "경기 결과·득점 내용은 기사 제목 범위 내에서만 언급하고 선수 평가는 과장하지 않음"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 2,
+    "reason": "검색량이 1위 코요태와 같은 1000+로 동률인데, 코요태 건은 실존 인물의 투병 이야기라 웃음 포인트를 잡기 어렵고 리스크가 medium입니다. 철도 건은 fun_score가 6으로 더 높고 리스크가 low라 철도(양산선)를 골랐습니다. 계산: 15년 전에 태어난 아기는 지금 15살, 곧 중학생이므로 맞습니다. 25분은 1500초이고 쇼츠 하나를 약 50초로 보면 1500 나누기 50은 30개입니다. 단위는 두 번 검산했습니다.",
+    "title": "15년 기다린 지하철, 노포에서 양산까지 25분?",
+    "hook": "15년 기다린 지하철이 드디어 옵니다.",
+    "bgm_mood": "upbeat",
+    "style": "vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, vertical composition",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "15년 기다린 지하철이 드디어 옵니다.",
+        "on_screen_text": "15년 만에 실화?",
+        "image_prompt": "A cute round cartoon train with a big happy face bursting out of a tunnel, confetti flying, a small surprised rabbit waiting on the platform"
+      },
+      {
+        "id": 2,
+        "narration": "부산 도시철도 양산선, 31일에 개통해요.",
+        "on_screen_text": "31일 개통",
+        "image_prompt": "A cute cartoon subway train with a red ribbon across its front being cut by a tiny panda wearing a hard hat, sunny city background"
+      },
+      {
+        "id": 3,
+        "narration": "노포에서 양산 북정까지 딱 25분. 쇼츠 서른 개 보면 도착이에요.",
+        "on_screen_text": "쇼츠 30개면 끝",
+        "image_prompt": "A relaxed cartoon cat sitting on a subway seat scrolling a glowing smartphone, a cheerful train window showing quick passing scenery"
+      },
+      {
+        "id": 4,
+        "narration": "15년이면 그때 태어난 아기가 중학생 되는 시간이에요.",
+        "on_screen_text": "아기가 중학생",
+        "image_prompt": "A cartoon baby bear in a diaper on the left and a taller cartoon bear in a school uniform with a backpack on the right, a big calendar page between them"
+      },
+      {
+        "id": 5,
+        "narration": "그 긴 기다림 끝에 양산에서 부산 오가는 길이 편해집니다.",
+        "on_screen_text": "드디어 편해짐",
+        "image_prompt": "A happy cartoon dog commuter with a briefcase relaxing on a comfy subway seat with a big smile, sparkles around, soft warm light"
+      },
+      {
+        "id": 6,
+        "narration": "이제 지각 핑계 하나 사라졌네요.",
+        "on_screen_text": "지각 핑계 삭제",
+        "image_prompt": "A shocked cartoon hamster holding a tiny alarm clock, a broken excuse speech bubble crumbling into pieces, a train in the background"
+      },
+      {
+        "id": 7,
+        "narration": "개통 첫날 바로 타볼래요, 후기 보고 갈래요?",
+        "on_screen_text": "첫날 vs 후기",
+        "image_prompt": "Two cartoon animals at a fork on a platform, an excited fox pointing at a shiny train and a cautious owl holding a magnifying glass, split decision mood"
+      }
+    ],
+    "description": "15년 만에 열리는 부산 도시철도 양산선, 노포에서 양산 북정까지 25분! 개통 첫날 타볼 건가요? #양산선 #부산도시철도 #쇼츠",
+    "tags": [
+      "양산선",
+      "부산도시철도",
+      "도시철도",
+      "양산",
+      "노포",
+      "철도",
+      "개통",
+      "출퇴근",
+      "쇼츠"
+    ],
+    "comment_question": "양산선 개통 첫날 바로 탄다 vs 후기 보고 간다, 당신의 선택은?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 3,
+      "placeholder": 3,
+      "pollinations": 1
+    }
+  },
+  "effects": {
+    "duration": 30.19,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Happy Alley",
+    "bgm_mood": "upbeat",
+    "bgm_credit": "Music: \"Happy Alley\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "15년 기다린 지하철이 드디어 옵니다.",
+      "on_screen_text": "15년 만에 실화?",
+      "image": "runs/2026-12-11/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "부산 도시철도 양산선, 31일에 개통해요.",
+      "on_screen_text": "31일 개통",
+      "image": "runs/2026-12-11/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "노포에서 양산 북정까지 딱 25분. 쇼츠 서른 개 보면 도착이에요.",
+      "on_screen_text": "쇼츠 30개면 끝",
+      "image": "runs/2026-12-11/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "15년이면 그때 태어난 아기가 중학생 되는 시간이에요.",
+      "on_screen_text": "아기가 중학생",
+      "image": "runs/2026-12-11/scene_04.jpg",
+      "provider": "pollinations"
+    },
+    {
+      "id": 5,
+      "narration": "그 긴 기다림 끝에 양산에서 부산 오가는 길이 편해집니다.",
+      "on_screen_text": "드디어 편해짐",
+      "image": "runs/2026-12-11/scene_05.jpg",
+      "provider": "placeholder"
+    },
+    {
+      "id": 6,
+      "narration": "이제 지각 핑계 하나 사라졌네요.",
+      "on_screen_text": "지각 핑계 삭제",
+      "image": "runs/2026-12-11/scene_06.jpg",
+      "provider": "placeholder"
+    },
+    {
+      "id": 7,
+      "narration": "개통 첫날 바로 타볼래요, 후기 보고 갈래요?",
+      "on_screen_text": "첫날 vs 후기",
+      "image": "runs/2026-12-11/scene_07.jpg",
+      "provider": "placeholder"
+    }
+  ],
+  "thumbnail": "runs/2026-12-11/thumbnail.jpg",
+  "video_file": "videos/2026-12-11.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-11T09:58:04+09:00"
+}

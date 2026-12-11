@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-11",
+    "status": "qa_failed",
+    "title": "15년 기다린 지하철, 노포에서 양산까지 25분?",
+    "overall": 53,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-11/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 30.19
+  },
+  {
     "date": "2026-12-10",
     "status": "qa_failed",
     "title": "안세영이 \"어떻게 더 늘어요?\" 물었더니 생긴 일",
