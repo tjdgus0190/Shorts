@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-13",
+    "status": "qa_failed",
+    "title": "이 상황에 제 발로? 20기 영호 나솔사계 재등장 화제",
+    "overall": 63,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-13/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 41.57
+  },
+  {
     "date": "2026-12-12",
     "status": "qa_failed",
     "title": "손흥민 곁 11년 지킨 골키퍼가 장갑을 벗는다",
