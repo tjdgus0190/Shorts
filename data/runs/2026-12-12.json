@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-12",
+  "status": "qa_failed",
+  "started_at": "2026-12-12T09:53:44+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-12T09:53:44+09:00",
+      "note": "",
+      "seconds": 21.7
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-12T09:54:05+09:00",
+      "note": "",
+      "seconds": 18.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-12T09:54:24+09:00",
+      "note": "",
+      "seconds": 38.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-12T09:55:03+09:00",
+      "note": "",
+      "seconds": 42.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-12T09:55:45+09:00",
+      "note": "1차",
+      "seconds": 23.5
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-12T09:56:09+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 23.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-12T09:56:33+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 23.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-12T09:56:56+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 34.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-12T09:57:31+09:00",
+      "note": "2차",
+      "seconds": 25.8
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-12T09:57:57+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 36.5
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-12T09:58:33+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 30.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-12T09:59:04+09:00",
+      "note": "3차",
+      "seconds": 21.5
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 50,
+        "hook": 55,
+        "clarity": 65,
+        "visual": 68,
+        "subtitle": 72,
+        "safety": 80
+      },
+      "overall": 62,
+      "pass": false,
+      "issues": [
+        "훅 논리 오류: 요리스는 손흥민의 팀 동료(같은 LAFC)인데 '손흥민이 골 넣어도 막아줄 사람이 없다'고 하면 상대 골키퍼가 없어진다는 뜻으로 읽힌다. 은퇴 소식과 연결되지 않고 낚시성 문구로 느껴진다. 어색한 문장에 비해 내용이 약하다.",
+        "재미 부족: 반전이나 드립이 거의 없다. '은퇴 발표 → 20년 → 11년 인연 → 결혼 드립'으로 이어지는 뉴스 요약에 가깝다. 결혼 드립 하나가 유일한 웃음 포인트이고 그마저 약하다.",
+        "사실 확인 필요: '손흥민과 11년 인연'. 손흥민은 2015년 토트넘에 입단했고 요리스는 이후 토트넘을 떠났다가 LAFC에서 다시 만났다. 함께 뛴 기간이 연속 11년인지 확인이 필요하다. 계산하면 2015~2026이 11년이지만 같은 팀이던 기간은 더 짧을 수 있다.",
+        "사실 확인 필요: '새로 온 낭시 감독'. 실제 LAFC 감독 인사인지, 표기가 맞는지 확인이 필요하다. 또 '20년 선수 생활'이 정확한 연수인지, 'LAFC에서 공식 발표'한 것이 맞는지도 확인이 필요하다.",
+        "비유 어색: '갓 태어난 아기가 어른이 되는 시간'은 20년을 설명하는 데 쓸 수는 있지만 임팩트가 약하다. 씬3 이미지는 아기 곰이 성장하는 장면이 아니라 곰 두 마리가 공을 잡고 있는 장면이라 대본과 맞지 않는다.",
+        "캐릭터 일관성 부족: 요리스 역할이 씬1에서는 여우, 이후에는 곰이다. 손흥민 역할의 호랑이도 장면마다 디자인과 유니폼이 다르다. 시청자가 누가 누군지 헷갈릴 수 있다.",
+        "이미지 품질: 씬4 유니폼에 'PY'와 '77' 같은 의미 없는 글자와 나이키 로고가 보인다. 씬1에서는 공이 골대 밖에 있어 '공이 굴러 들어가는' 연출과 맞지 않는다. 씬6 이미지는 하단 약 25%가 빈 초록 영역이다.",
+        "자막 위치: 중앙 자막이 씬1의 공, 씬4의 곰 팔, 씬2의 공처럼 이미지의 중심 요소를 가린다. 상단 검은 박스 자막과 하단 자막이 따로 놀아 시선이 분산된다.",
+        "영상 상하단 블러 여백이 크고 이미지가 중앙 띠 형태로 작게 보인다. 쇼츠 화면을 충분히 활용하지 못한다.",
+        "측정상 길이가 43.5초로 7장면에 비해 늘어진다. 씬별 내용이 단순해 리듬이 처진다."
+      ],
+      "retry_target": "planner",
+      "feedback": "훅을 다시 쓰세요. 지금 문장은 요리스가 손흥민의 동료라는 사실과 충돌해 의미가 헷갈립니다. 예: '손흥민 11년 곁을 지킨 골키퍼가 장갑을 벗습니다' 또는 '손흥민이 마지막으로 못 뚫은 골키퍼' 같은 구체적인 감정이나 반전 훅으로 바꾸세요. 대본에는 반전과 드립을 한두 개 더 넣고, '결혼' 드립만 남기지 마세요. 예를 들면 '11년 동안 슛은 받아주고 이별은 못 막았다' 같은 문장입니다. 사실도 확인하세요. 11년 인연이 연속인지 합산인지, 낭시 감독이 실제 인물인지, 20년 경력이 맞는지 근거를 찾고, 불확실하면 단정 표현을 빼세요. 씬3의 아기→어른 비유는 이미지 프롬프트를 '아기 곰 하나가 어른 곰으로 변하는 한 장면'으로 명확히 하거나 다른 시각 장치로 바꾸세요. 캐릭터는 요리스=곰, 손흥민=호랑이로 고정하고 모든 프롬프트에 같은 외형 묘사를 넣으세요. 이미지 프롬프트에는 'no text, no logos'를 추가하세요. 길이는 30초 안팎으로 줄이세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 58,
+        "hook": 68,
+        "clarity": 72,
+        "visual": 52,
+        "subtitle": 70,
+        "safety": 78
+      },
+      "overall": 65,
+      "pass": false,
+      "issues": [
+        "캐릭터 일관성이 깨졌습니다. 곰이 장면마다 다른 캐릭터로 보입니다. 프레임 2(공식 발표)는 캐피바라처럼 생겼고 왼쪽 귀의 흉터가 보이지 않습니다. 프레임 3(포옹)은 돼지코 얼굴에 흰 유니폼이라 초록 골키퍼 유니폼 설정과 다릅니다. 프레임 4(누가 더 서운?)는 곰이 빨간 티셔츠를 입고 있고 배경이 회색 단색이라, 기획서에 적은 'green goalkeeper jersey'와 'evening light'가 지켜지지 않았습니다. 시청자가 곰을 요리스로 계속 알아보기 어렵습니다.",
+        "프레임 1~2의 유니폼에 Nike 로고와 adidas 로고가 보입니다. 프롬프트에는 'plain blank jerseys'라고 적었는데도 나왔습니다. 상표 노출 위험이 있으니 재생성이 필요합니다.",
+        "프레임 3에서 곰의 손과 호랑이 손의 형태가 어색합니다. 호랑이 손가락이 과장되어 있고 곰 팔이 호랑이 몸과 겹쳐 보입니다.",
+        "프레임 1(0.6초)은 장갑을 벗는 장면이 아니라 손을 모으고 서 있는 모습입니다. 상단의 'on_screen_text(장갑을 벗는다)'가 하단 자막 '손흥민 곁을 11년'과 내용이 겹칩니다. 첫 3초에 같은 정보가 위아래에서 반복됩니다.",
+        "이미지가 9:16 화면 중앙에 작게 들어가 있고, 위아래는 흐릿한 확대 배경으로 채워져 있습니다. 화면 활용도가 낮아 시선이 덜 잡힙니다.",
+        "곰이 요리스이고 호랑이가 손흥민이라는 설정을 영상 안에서 설명하지 않습니다. 첫 문장에도 '손흥민'만 나오고 요리스는 두 번째 장면에서야 이름이 나옵니다. 처음 보는 시청자는 왜 곰과 호랑이가 나오는지 알기 어렵습니다.",
+        "재미 요소가 '이별은 못 막았네요' 한 줄뿐이고, 나머지는 은퇴 소식을 전하는 뉴스 톤입니다. 장면 3의 '20년이면 아기가 베테랑' 문장도 상식 정리에 가깝습니다.",
+        "요리스의 LAFC 은퇴 공식 발표 내용, '20년 선수 생활', '손흥민과 11년 인연'은 확인 필요합니다. 11년이라는 숫자는 토트넘에서 함께한 기간과 LAFC에서 함께한 기간을 합친 값인지 근거를 확인해야 합니다. 현재로서는 오류라고 단정하지 않습니다.",
+        "실존 인물을 동물 캐릭터로 표현했고 '누가 더 서운할까' 같은 감정 추측을 넣었습니다. 명예훼손 수준은 아니지만 악의적으로 읽히지 않도록 톤을 조심해야 합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "producer 재작업 지시: (1) 곰(요리스) 캐릭터를 모든 장면에서 통일하세요. 같은 시드나 참조 이미지를 쓰고, 프롬프트 맨 앞에 '둥근 얼굴, 왼쪽 귀의 작은 흰 흉터, 초록 골키퍼 유니폼, 검은 코'를 고정 문구로 넣으세요. 장면 2(캐피바라 느낌), 장면 4(돼지코에 흰 유니폼), 장면 6(빨간 티셔츠, 회색 배경)은 다시 생성해야 합니다. (2) 'Nike', 'adidas' 같은 로고가 나오지 않게 하세요. 네거티브 프롬프트에 'logo, brand, text, letters, emblem'을 넣고, 유니폼은 'solid color jersey, no logos, no patterns'로 지정하세요. (3) 장면 1은 장갑을 벗는 동작이 첫 프레임부터 보이게 하세요. 장갑 하나가 손에서 반쯤 빠지는 클로즈업이 좋습니다. (4) 장면 4의 손과 팔이 겹치는 부분이 깨지지 않게 하세요. 포옹을 어깨 너머 구도로 바꾸거나 손이 보이지 않는 구도로 바꾸면 됩니다. (5) 이미지를 9:16 세로 구도로 만들어 화면을 꽉 채우세요. 위아래 흐린 확대 배경은 최소화하세요. 참고로 planner에게는 다음을 전달하세요. 첫 문장에 '요리스'와 '손흥민'을 함께 넣고, 곰과 호랑이가 누구인지 첫 장면 자막이나 라벨로 밝히세요. 상단 on_screen_text와 하단 자막이 겹치지 않게 하세요. 장면 3과 4에는 드립을 한 줄씩 더 넣으세요. 은퇴 발표 사실과 '11년'이라는 기간은 출처로 확인하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 55,
+        "hook": 58,
+        "clarity": 75,
+        "visual": 62,
+        "subtitle": 76,
+        "safety": 80
+      },
+      "overall": 65,
+      "pass": false,
+      "issues": [
+        "훅이 '장갑을 벗습니다'라는 뉴스 헤드라인 낭독에 그친다. 반전이나 궁금증을 일으키는 장치가 없어서 첫 3초에 스크롤을 멈추게 하기 약하다.",
+        "전체가 은퇴 소식 전달과 정리 톤이다. 재미 포인트는 5번 장면의 '슛은 막아도 이별은 못 막았다'는 말장난 하나뿐이다. 3번 장면의 '20년이면 아기가 베테랑이 된다'는 문장은 일반론이라 늘어진다.",
+        "'11년 인연'은 확인 필요. 요리스와 손흥민의 토트넘 동행은 2015~2023년이고 LAFC 합류까지 합쳐도 햇수가 애매하다. '11년 곁을 지켰다'는 표현이 사실과 맞는지, '인연'이라는 표현으로 바꿔야 하는지 확인이 필요하다. 요리스의 LAFC 은퇴 공식 발표 여부와 '20년 선수 생활'도 확인 필요하다.",
+        "캐릭터 일관성이 깨졌다. 곰의 귀 흉터가 f1(공식 발표)과 f2(11년 인연)에는 없고, f0와 f3에서만 보인다. 화풍도 f2만 3D 렌더 느낌이고 나머지는 2D 일러스트다.",
+        "f0은 기획의 '장갑이 반쯤 벗겨지는' 장면이 아니라 손바닥을 펼친 모습이다. 장갑 벗기라는 핵심 이미지가 전달되지 않는다. f2는 호랑이가 어깨 위가 아니라 곰의 머리 위에 올라타 있어서 프롬프트의 어깨 포옹 구도와 다르다.",
+        "f3에서 호랑이 유니폼이 흰색이 아닌 베이지 계열이다. 자막이 호랑이 몸통과 곰 사이를 가린다. f1에서는 자막이 연단을 덮는다.",
+        "실존 인물을 동물 캐릭터로 표현했다. 위험하지는 않지만 호랑이가 손흥민이라는 설정이 화면만으로는 전달되지 않는다.",
+        "자막은 가독성이 좋고 키워드 강조도 있다. 다만 한 번에 3~4어절씩 끊겨서 문장이 중간에 잘려 보인다."
+      ],
+      "retry_target": "planner",
+      "feedback": "대본과 훅을 먼저 고쳐주세요. (1) 첫 문장에서 소식을 바로 알려주지 말고 궁금증이나 반전을 먼저 던지세요. 예: '손흥민 옆에서 11년 동안 한 번도 안 한 게 하나 있습니다' 같은 식입니다. (2) 3번 장면의 일반론은 빼고, 5번 장면의 '슛은 막아도 이별은 못 막는다' 같은 드립을 한두 개 더 넣어 리듬을 만드세요. (3) '11년 곁을 지킴'과 '20년 선수 생활'은 근거를 확인하세요. 확인되지 않으면 '함께한 시간' 같은 안전한 표현으로 바꾸세요. (4) 호랑이가 손흥민이라는 점을 나레이션이나 자막으로 한 번 짚어주세요. 이미지 쪽 후속 지시: 곰의 귀 흉터를 전 장면에서 유지하고 화풍을 2D로 통일하세요. 1번 장면은 장갑이 실제로 벗겨지는 모습으로 다시 생성하고, 4번 장면은 호랑이가 어깨에 턱을 괴는 구도로 맞추세요."
+    }
+  ],
+  "marketer": {
+    "summary": "손흥민의 동료 요리스 은퇴 소식부터 앤트로픽 나스닥100 입성 논란, 배드민턴 이소희·백하나의 믹스트존 웃음까지, 스포츠와 시장 이슈가 함께 뜬 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "손흥민",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "[오피셜] 결국 ‘공식발표’ 손흥민과 ‘11년 인연’ 마침표, 토트넘 레전드 GK 요리스, LAFC에서 현역 은...",
+          "손흥민과 울고 웃었던 요리스, 20년 선수생활 마침표",
+          "도스 산토스 때문에 2년차 시즌 망한 손흥민, LAFC 새로 부임한 낭시 감독과 호흡은 어떨까?"
+        ],
+        "topic": "손흥민과 11년 인연 요리스, LAFC에서 20년 선수생활 마침표",
+        "why_now": "'[오피셜] 손흥민과 11년 인연 마침표, 토트넘 레전드 GK 요리스 LAFC에서 현역 은퇴', '손흥민과 울고 웃었던 요리스, 20년 선수생활 마침표' 기사가 나옴",
+        "angle": "토트넘부터 LAFC까지 손흥민과 요리스가 함께한 11년을 30초로 정리하는 '찐친 케미 타임라인'. 마지막에 '이제 골 넣어도 막아줄 사람이 없다' 같은 가벼운 드립으로 마무리",
+        "target": "축구 팬, 토트넘·LAFC 팬, 20~40대 남성",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 2,
+        "keyword": "고현정",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
+          "고현정, 제주 2박 3일 여행인데 바지만 최소 5개",
+          "고현정, 결국 바닥에 주저앉아 오열..여행 비용까지 스태프들이 다 냈다"
+        ],
+        "topic": "고현정 제주 2박 3일 여행, 바지만 5개 챙긴 짐 논란",
+        "why_now": "'고현정, 제주 2박 3일 여행인데 바지만 최소 5개', '고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득' 기사가 나옴",
+        "angle": "'2박 3일인데 바지가 5개?' 짐 싸기 상황극. 나도 여행 가면 옷만 한가득이라는 공감형 드립으로 풀기. 외모·체형 언급은 피하고 짐 싸기 공감에 집중",
+        "target": "20~50대 여성, 여행 좋아하는 시청자",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "실존 인물 신체 묘사 기사가 섞여 있어 체형 언급은 빼고, 오열·비용 부담 같은 자극적 제목은 확인 없이 다루지 않아야 함"
+      },
+      {
+        "rank": 3,
+        "keyword": "상장",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "매출 1000억도 ‘주저’ 다산제약, 상장 도전 또 미룬다",
+          "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+          "[IPO챗] 연말 IPO 한파 속 내주 제논 등 4개사 공모주 청약"
+        ],
+        "topic": "폭락장에 상장 첫날 239% 폭등한 종목 vs 연말 IPO 한파",
+        "why_now": "'상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등', '연말 IPO 한파 속 내주 제논 등 4개사 공모주 청약', '다산제약 상장 또 미룬다' 기사가 나옴",
+        "angle": "'다들 상장 미루는데 이 회사만 첫날 239%' 대비 구도. 100만 원이 337만 원 되는 숫자 비교로 보여주기. 투자 권유로 보이지 않게 이슈 정리 톤 유지",
+        "target": "주식·공모주 관심 있는 20~40대",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 권유로 오해될 수 있어 '정보 정리' 문구와 투자 유의 안내 필요"
+      },
+      {
+        "rank": 4,
+        "keyword": "이소희",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현장?",
+          "’왕중왕전’ 3연패 겨냥…배드민턴 이소희·백하나 4강행",
+          "'세계 1위' 서승재·김원호, 월드투어 파이널스 3연승으로 준결승행"
+        ],
+        "topic": "이소희·백하나 상대 팀이 달려와 안긴 믹스트존 웃음바다",
+        "why_now": "'이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존', '왕중왕전 3연패 겨냥 이소희·백하나 4강행' 기사가 나옴",
+        "angle": "'이기고도 안기는 분위기'를 상황극으로 재현하고, 왕중왕전 3연패 도전과 서승재·김원호의 3연승까지 묶어 '배드민턴 한국 팀 오늘 난리났다' 30초 정리",
+        "target": "스포츠 팬, 배드민턴 동호인, 전 연령",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 5,
+        "keyword": "vix",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "VIX Rises to 21.65... Market Focuses on Volatility Amid AI Trading Reversal",
+          "‘Fear Gauge’ Spikes as Markets Test Correction Levels",
+          "Market's selloff has investors more scared than they've been in three weeks, according to 'fear gauge'"
+        ],
+        "topic": "공포지수 VIX 21.65, 3주 만에 투자자들이 가장 겁먹은 이유",
+        "why_now": "'VIX Rises to 21.65', 'Fear Gauge Spikes as Markets Test Correction Levels', 'AI trading reversal' 기사가 나옴",
+        "angle": "'공포지수가 뭔데 오르면 다들 쫄까' 체감 드립. 3주 만에 최고 수준이라는 점과 AI 트레이드 되돌림을 엮은 30초 정리. 개념 강의가 되지 않게 오늘 이슈 중심으로",
+        "target": "미국주식 투자자, 20~40대",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "시장 전망 단정은 피하고 기사에 나온 수치만 사용"
+      },
+      {
+        "rank": 6,
+        "keyword": "유해란",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위",
+          "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
+          "[그랜트 손튼] 세컨드 샷 하는 앨리슨 리"
+        ],
+        "topic": "김주형·유해란 혼성 대회 손턴 인비테이셔널 첫날 공동 3위",
+        "why_now": "'김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위, 선두와 1타 차' 기사가 나옴",
+        "angle": "'남녀 골프 에이스가 한 팀' 구도로 선두와 1타 차 상황을 30초 정리. 남녀 대표 조합의 케미와 역전 우승 기대 포인트를 강조",
+        "target": "골프 팬, 30~50대",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 7,
+        "keyword": "옷",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "\"1600만원 샤넬 왜 사요\"…MZ 열광한 '10만원짜리 옷' [트렌드+]",
+          "올겨울엔 멋 부리려면 코트보다 이런 패딩이에요!",
+          "요즘 명품 살 돈 없다는 2030세대…‘oooo맛 패딩’에 꽂혔다는데"
+        ],
+        "topic": "1600만원 샤넬 대신 10만원 옷, 명품 살 돈 없는 2030의 패딩 선택",
+        "why_now": "'1600만원 샤넬 왜 사요…MZ 열광한 10만원짜리 옷', '명품 살 돈 없다는 2030세대…oooo맛 패딩에 꽂혔다' 기사가 나옴",
+        "angle": "'샤넬 1600만원 vs 패딩 10만원' 숫자 비교 후 '이게 왜 난리냐면' 형식. 올겨울 패딩 유행 포인트로 마무리",
+        "target": "20~30대, 패션 관심층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 8,
+        "keyword": "나스닥 100",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "앤트로픽 나스닥100 입성…'25% 집중 투자' 국내 ETF 주목",
+          "Anthropic, 12일 오전 Russell 지수 편입…패시브 매수 기대",
+          "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”"
+        ],
+        "topic": "앤트로픽 나스닥100 입성, 국내 ETF와 지수 편입 논란",
+        "why_now": "'앤트로픽 나스닥100 입성…25% 집중 투자 국내 ETF 주목', 'Russell 지수 편입…패시브 매수 기대', '미국 5개주 편입 연기 요청' 기사가 나옴",
+        "angle": "'AI 회사가 지수에 들어가면 내 ETF에 생기는 일'을 30초로 정리. 편입 기대와 5개 주의 연기 요청이라는 찬반 구도를 반전 포인트로 활용",
+        "target": "미국주식·ETF 투자자, IT 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 권유로 보이지 않게 기사 내용만 전달하고, 편입 일정·세부 사항은 기사 기준으로만 언급"
+      },
+      {
+        "rank": 9,
+        "keyword": "광역철도",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "동남권순환광역철도 예타 늦어질듯",
+          "전남광주, 광역교통 인프라 '날개'...광주광역철도·신산업선 등 정부 교통·철도 국가계획 대거 반영",
+          "김한종 장성군수, 광주신산업선 장성 연결 총력…미래 성장축 구축"
+        ],
+        "topic": "동남권순환광역철도 예타 지연 vs 전남광주 광역철도 국가계획 대거 반영",
+        "why_now": "'동남권순환광역철도 예타 늦어질듯', '전남광주 광주광역철도·신산업선 등 국가계획 대거 반영' 기사가 나옴",
+        "angle": "'우리 동네 기차는 언제 오나' 지역별 희비 대비. 한쪽은 지연, 한쪽은 반영된 상황을 지도형 30초 요약으로 정리",
+        "target": "해당 지역 거주자, 통근자, 30~50대",
+        "fun_score": 4,
+        "risk": "medium",
+        "risk_note": "지역·정치 이슈로 번질 수 있어 특정 지자체 옹호나 비난 없이 사실만 전달"
+      },
+      {
+        "rank": 10,
+        "keyword": "충주시",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "충주시 관련 이슈(뉴스 제목 없음)",
+        "why_now": "제공된 뉴스 제목이 없어 급상승 이유를 확인할 수 없음",
+        "angle": "근거 없이 주제를 만들 수 없으므로 이슈 확인 후 제작 권장. 확인 전에는 보류",
+        "target": "충주 지역 시청자",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "뉴스 근거가 없어 사실을 지어낼 위험이 있음"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 5000+로 1위이고, 11년 인연 후 은퇴라는 감정과 드립 포인트가 함께 있어 선택. 사실은 제목에 있는 내용만 사용: 요리스 LAFC 현역 은퇴 공식 발표, 토트넘 레전드 GK, 손흥민과 11년 인연, 20년 선수생활, 울고 웃었던 사이. 11년이 연속인지 합산인지는 제목만으로 알 수 없어 '연속'이나 '내내' 같은 단정 표현을 뺐다. 낭시 감독은 제목 한 줄로는 실존과 역할을 확인할 수 없어 대본에서 삭제. 이전 대본의 '마지막까지 한솥밥'도 근거가 없어 삭제. 20년은 제목 그대로 쓰고 계산은 없음. 캐릭터는 요리스=갈색 곰, 손흥민=주황 호랑이로 고정. 이미지 프롬프트의 'no text, no logos'는 FLUX가 부정 표현을 오히려 그리므로, 같은 의도를 긍정형인 'plain blank jerseys, clean plain background'로 넣음.",
+    "title": "손흥민 곁 11년 지킨 골키퍼가 장갑을 벗는다",
+    "hook": "손흥민 곁을 11년 지킨 골키퍼가 장갑을 벗습니다.",
+    "bgm_mood": "sad",
+    "style": "vibrant 3D cartoon, soft warm lighting, high detail, vertical composition, plain blank jerseys, clean plain background",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "손흥민 곁을 11년 지킨 골키퍼가 장갑을 벗습니다.",
+        "on_screen_text": "장갑을 벗는다",
+        "image_prompt": "A big brown bear with a round face and a small white scar on the left ear, wearing a green goalkeeper jersey, slowly taking off a pair of big gloves at sunset in an empty stadium, a nearby orange tiger with black stripes and a white belly watching quietly, plain blank jerseys, clean plain background"
+      },
+      {
+        "id": 2,
+        "narration": "토트넘 레전드 요리스가 LAFC에서 현역 은퇴를 공식 발표했어요. 20년 선수 생활의 마침표입니다.",
+        "on_screen_text": "공식 발표",
+        "image_prompt": "A big brown bear with a round face and a small white scar on the left ear, wearing a green goalkeeper jersey, standing at a podium with a microphone, golden confetti falling, plain blank jerseys, clean plain background"
+      },
+      {
+        "id": 3,
+        "narration": "20년이면 아기였던 선수가 베테랑이 되는 시간입니다.",
+        "on_screen_text": "무려 20년",
+        "image_prompt": "A small brown bear cub with a round face and a small white scar on the left ear holding a tiny glove, standing in front of a huge shadow of the same bear as a tall adult wearing a green goalkeeper jersey, one single scene, warm sunset light, clean plain background"
+      },
+      {
+        "id": 4,
+        "narration": "손흥민이랑은 11년 인연이에요. 같이 울고 웃었던 사이죠.",
+        "on_screen_text": "11년 인연",
+        "image_prompt": "An orange tiger with black stripes and a white belly and a big brown bear with a round face and a small white scar on the left ear, both in plain blank soccer jerseys, hugging each other, one laughing and one crying happy tears, stadium lights, clean plain background"
+      },
+      {
+        "id": 5,
+        "narration": "11년 동안 슛은 잘 막더니, 이별은 못 막았네요.",
+        "on_screen_text": "이별은 못 막음",
+        "image_prompt": "A big brown bear with a round face and a small white scar on the left ear, in a green goalkeeper jersey, diving sideways with outstretched gloves, while a glowing soccer ball labeled by a heart shape flies past into the net, orange tiger with black stripes watching with wide eyes, plain blank jerseys, clean plain background"
+      },
+      {
+        "id": 6,
+        "narration": "그래서 묻습니다. 손흥민이 더 서운할까요, 요리스가 더 서운할까요?",
+        "on_screen_text": "누가 더 서운?",
+        "image_prompt": "An orange tiger with black stripes and a white belly on the left and a big brown bear with a round face and a small white scar on the left ear on the right, both in plain blank jerseys, facing each other with teary puppy eyes, soft evening light, clean plain background"
+      }
+    ],
+    "description": "손흥민과 11년 인연, 토트넘 레전드 GK 요리스가 LAFC에서 현역 은퇴를 발표했습니다. 20년 선수 생활의 마침표, 여러분은 어떻게 보셨나요?\n#손흥민 #요리스 #LAFC",
+    "tags": [
+      "손흥민",
+      "요리스",
+      "LAFC",
+      "토트넘",
+      "은퇴",
+      "축구",
+      "쇼츠"
+    ],
+    "comment_question": "손흥민이 더 서운할까, 요리스가 더 서운할까? 편 갈라 주세요!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 33.78,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Sad Trio",
+    "bgm_mood": "sad",
+    "bgm_credit": "Music: \"Sad Trio\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "손흥민 곁을 11년 지킨 골키퍼가 장갑을 벗습니다.",
+      "on_screen_text": "장갑을 벗는다",
+      "image": "runs/2026-12-12/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "토트넘 레전드 요리스가 LAFC에서 현역 은퇴를 공식 발표했어요. 20년 선수 생활의 마침표입니다.",
+      "on_screen_text": "공식 발표",
+      "image": "runs/2026-12-12/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "20년이면 아기였던 선수가 베테랑이 되는 시간입니다.",
+      "on_screen_text": "무려 20년",
+      "image": "runs/2026-12-12/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "손흥민이랑은 11년 인연이에요. 같이 울고 웃었던 사이죠.",
+      "on_screen_text": "11년 인연",
+      "image": "runs/2026-12-12/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "11년 동안 슛은 잘 막더니, 이별은 못 막았네요.",
+      "on_screen_text": "이별은 못 막음",
+      "image": "runs/2026-12-12/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "그래서 묻습니다. 손흥민이 더 서운할까요, 요리스가 더 서운할까요?",
+      "on_screen_text": "누가 더 서운?",
+      "image": "runs/2026-12-12/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-12/thumbnail.jpg",
+  "video_file": "videos/2026-12-12.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-12T09:59:25+09:00"
+}

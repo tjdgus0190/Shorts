@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-12",
+    "status": "qa_failed",
+    "title": "손흥민 곁 11년 지킨 골키퍼가 장갑을 벗는다",
+    "overall": 65,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-12/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 33.78
+  },
+  {
     "date": "2026-12-11",
     "status": "qa_failed",
     "title": "15년 기다린 지하철, 노포에서 양산까지 25분?",
