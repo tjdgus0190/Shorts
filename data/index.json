@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-14",
+    "status": "success",
+    "title": "1대2, 그것도 꼴찌한테? 맨유 승점 택배 사건",
+    "overall": 73,
+    "qa_attempts": 2,
+    "thumbnail": "runs/2026-12-14/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 49.82
+  },
+  {
     "date": "2026-12-13",
     "status": "qa_failed",
     "title": "이 상황에 제 발로? 20기 영호 나솔사계 재등장 화제",
