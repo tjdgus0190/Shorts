@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-15",
+    "status": "qa_failed",
+    "title": "안병훈이 LIV에서 260억을 못 받았다는데",
+    "overall": 67,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-15/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 46.04
+  },
+  {
     "date": "2026-12-14",
     "status": "success",
     "title": "1대2, 그것도 꼴찌한테? 맨유 승점 택배 사건",
