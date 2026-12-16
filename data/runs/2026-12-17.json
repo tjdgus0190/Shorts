@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-17",
+  "status": "success",
+  "started_at": "2026-12-17T03:28:30+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-17T03:28:30+09:00",
+      "note": "",
+      "seconds": 20.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-17T03:28:51+09:00",
+      "note": "",
+      "seconds": 13.0
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-17T03:29:04+09:00",
+      "note": "",
+      "seconds": 103.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-17T03:30:47+09:00",
+      "note": "",
+      "seconds": 35.2
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-17T03:31:23+09:00",
+      "note": "1차",
+      "seconds": 19.6
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-17T03:31:42+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 20.0
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-17T03:32:02+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 104.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-17T03:33:47+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 41.2
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-17T03:34:28+09:00",
+      "note": "2차",
+      "seconds": 21.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-17T03:34:49+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 22.2
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-17T03:35:11+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 25.9
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-17T03:35:37+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 37.7
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-17T03:36:15+09:00",
+      "note": "3차",
+      "seconds": 19.1
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-17T03:36:34+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 55,
+        "hook": 62,
+        "clarity": 72,
+        "visual": 85,
+        "subtitle": 78,
+        "safety": 82
+      },
+      "overall": 69,
+      "pass": false,
+      "issues": [
+        "훅이 약함: 첫 문장의 '우리를 울렸던 그 팀'이 누구인지 3초 안에 알 수 없고, 고양이 이미지도 스포츠 뉴스와 연결되지 않아 스크롤을 멈출 이유가 부족함.",
+        "재미 부족: 전체가 '결승 진출 소식'을 순서대로 전하는 뉴스 요약 톤임. 반전이나 드립이 없고, 장면 5의 하키미 발언은 평범한 인용에 그침. 장면 6의 '뿌듯하기도 하고 얄밉기도'가 유일한 감정 포인트인데 약함.",
+        "사실 확인 필요: 마멜로디가 '홍명보호'를 울렸다는 표현이 맞는지 확인이 필요함. 울산(클럽)과 대표팀 '홍명보호'를 한 문장에 섞어 서술해 혼동을 줄 수 있음.",
+        "사실 확인 필요: '남미 챔피언 제압', 'PSG 인터콘티넨털컵 2연패 도전', 하키미 발언의 출처와 대회 결과는 보도 원문으로 재확인해야 함.",
+        "장면 2의 on_screen_text '펑펑 울었던 그 팀'이 주어 없이 어색함. 장면 2에는 우는 호랑이 이미지가 있어도 울산(호랑이)이라는 연결이 시청자에게 전달되지 않을 수 있음.",
+        "시각: 장면 3의 해가 라마를 껴안은 듯한 구도라 '제압'으로 읽히지 않음. 이미지 깨짐은 없음.",
+        "자막: 하단 자막이 캐릭터와 트로피 위에 걸쳐 일부 가림. 가독성은 양호함.",
+        "장면 5의 곰(하키미)과 장면 4의 PSG 곰이 서로 다른 디자인이라 같은 캐릭터로 보이지 않을 수 있음."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 훅을 구체화하세요. 첫 문장에 팀 이름이나 충격 요소를 넣으세요(예: '울산 울린 팀이 세계 결승 갔다. 상대는 PSG'). '우리'가 누구인지도 명확히 하세요. 2) 뉴스 나열 구조를 바꿔 반전이나 드립을 하나 이상 넣으세요. 예를 들면 '울산 울리더니 남미까지 정리' 같은 약자의 질주 서사나, 하키미의 '평소처럼' 발언과 마멜로디의 기세를 대비시키는 식입니다. 3) '홍명보호'와 울산 관련 표현을 사실 확인 후 정확히 쓰고(확인 필요), 남미 챔피언 승리, PSG 2연패 도전, 하키미 발언도 원문 기준으로 재확인하세요. 4) 장면 2의 on_screen_text는 '울산 울린 그 팀'처럼 주어를 분명히 하세요. 5) 장면 3은 해 마스코트가 라마를 이기는 구도가 선명하도록 image_prompt를 수정하고, PSG 곰 캐릭터는 장면 4, 5, 7에서 같은 디자인이 유지되도록 맞추세요. 6) 마지막 질문형 엔딩은 유지하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 62,
+        "hook": 66,
+        "clarity": 72,
+        "visual": 72,
+        "subtitle": 70,
+        "safety": 72
+      },
+      "overall": 68,
+      "pass": false,
+      "issues": [
+        "홍명보호(국가대표)도 마멜로디가 울렸다는 대목은 사실 확인 필요. 울산전 결과와 혼동했거나 근거 없는 주장일 수 있고, 틀리면 허위 사실이 됨.",
+        "하키미 발언과 감독의 '일반 경기처럼' 발언은 출처가 없어 확인 필요. 대회 맥락과 날짜도 함께 검증해야 함.",
+        "대본이 뉴스 요약 톤임. 반전이나 큰 드립이 없고 마지막 시청자 질문으로만 마무리해서 재미가 약함. 7개 장면이 각각 약 8초라 리듬이 느리고 길이가 56.9초로 쇼츠치고 김.",
+        "첫 프레임이 마멜로디가 아닌 주황 고양이라 이후 해/곰 마스코트와 연결이 안 됨. 장면 1 이미지와 팀 정체성이 어긋나 훅 직후 혼란이 생김.",
+        "썰렁한 훅. '이게 무슨 소설이야'는 약하고, 첫 3초에 구체적인 충격 포인트가 없음.",
+        "자막이 화면 중앙 하단의 캐릭터 몸통, 트로피, 라마 위에 겹침. 'PSG 최종'처럼 어색하게 끊기는 구간도 있음. 이미지 비율이 달라 상하 블러 여백이 크게 보임.",
+        "장면 간 해 마스코트의 디자인이 일정하지 않음. 장면 3은 둥근 얼굴이고 장면 6은 작고 뾰족한 눈매라 같은 캐릭터로 보기 어려움.",
+        "장면 5의 곰 이미지 프롬프트(벤치에서 주스 마시기)와 장면 4의 곰이 한 장면 안에서 반복돼 시각적 변화가 적음."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) '홍명보호도 울렸다'는 근거를 확인하고, 불확실하면 삭제하거나 '울산을 꺾은 팀'처럼 확인된 사실만 쓰세요. 하키미·감독 발언도 출처를 확인하세요. 2) 첫 문장을 구체적 충격 포인트로 바꾸세요. 예: '울산 울린 팀이 PSG랑 세계 결승입니다' 식으로 첫 3초에 대비를 압축하세요. 3) 장면당 길이를 줄여 전체를 35~45초로 맞추고, 중간에 확실한 반전이나 드립을 하나 넣으세요. 'PSG는 평소처럼 하라는데 마멜로디는 이미 울산 울린 팀' 같은 대비 개그가 한 방법입니다. 4) 장면 1에 고양이 대신 마멜로디 마스코트(해)를 쓰도록 image_prompt를 통일하고, 캐릭터 설명(색, 눈, 모양)을 모든 장면에 동일하게 적으세요. 5) 자막은 캐릭터 얼굴과 몸을 덜 가리도록 하단으로 내리고 어절 단위로 끊어 달라고 effector에 전달하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 64,
+        "hook": 72,
+        "clarity": 75,
+        "visual": 68,
+        "subtitle": 70,
+        "safety": 80
+      },
+      "overall": 70,
+      "pass": true,
+      "issues": [
+        "자막 중복: 상단 on_screen_text 박스와 하단 말자막이 동시에 떠서 화면이 번잡함. 하단 자막이 캐릭터 얼굴·몸통·라마를 가림(f0, f1).",
+        "캐릭터 일관성: 태양 마스코트의 디자인이 장면마다 다름. f0은 둥글고 두꺼운 광선과 검은 눈, f1은 초록 눈, f3는 뾰족한 광선과 갈색 눈썹과 빨간 눈. 같은 캐릭터로 보기 어려움.",
+        "장면 불일치(f1): 프롬프트는 눈이 빙글빙글 도는 라마인데, 실제 라마는 멀쩡하게 웃고 있어 '제압' 연출이 약함. 배경 간판 'PAIS'는 글자가 깨진 것으로 보임.",
+        "장면 불일치(f3): 배경이 밋밋한 흰색이라 경기장 분위기가 없음. PSG 곰이 하품하는 모습이 흐릿하고 불분명해 '온도 차이' 대비가 약함.",
+        "톤이 뉴스 요약에 가까움. 반전이나 강한 드립이 부족하고 마지막 질문형 CTA만 있음.",
+        "확인 필요: 하키미 발언('더 많은 우승을 원한다')과 감독의 '일반 경기처럼' 발언은 출처가 기획서에 없음. 마멜로디가 남미 챔피언을 꺾고 결승에 올랐다는 대진 내용도 업로드 전 사실 확인 필요.",
+        "'세계 결승'이라는 제목 표현은 인터콘티넨털컵 결승을 과장한 것일 수 있음. 오해 소지가 있어 확인 필요."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 개선하면 좋은 점. (1) 상단 박스 텍스트와 하단 자막 중 하나만 남기거나, 하단 자막을 화면 맨 아래 안전 영역으로 내려 캐릭터를 가리지 않게 하세요. (2) 이미지 프롬프트에 마스코트 외형(눈 색, 광선 모양)을 고정하는 문구를 넣어 장면 간 일관성을 맞추세요. 장면 6은 경기장 배경과 하품하는 곰을 더 뚜렷하게 연출하세요. (3) 첫 문장에 반전이나 드립을 하나 더 넣어 훅과 재미를 올리세요. 예: '울산 울린 팀이 PSG 앞에 섰습니다. 근데 PSG는 평소처럼 하랍니다.' (4) 하키미와 감독 발언의 출처, 대진 결과를 업로드 전에 확인하세요. 제목의 '세계 결승'은 '인터콘티넨털컵 결승'으로 바꾸는 편이 안전합니다."
+    }
+  ],
+  "marketer": {
+    "summary": "PSG의 인터콘티넨털컵 2연패 도전과 마멜로디 선다운즈 결승, 근로장려금 지급일, AI 대학 교육 지원이 오늘 한국 검색을 이끌었다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "psg 대 마멜로디 선다운즈",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌",
+          "아슈라프 하키미: 더 많은 우승을 원한다, 감독님은 대륙간 컵을 일반 경기처럼 대하길 원한다",
+          "홍명보호와 울산 펑펑 울렸던 ‘남아공 챔피언’ 마멜로디, 세계 정상 향해 나아간다...‘남미 챔피언’ 제압하고 PSG와 결승 맞대결"
+        ],
+        "topic": "홍명보호와 울산을 울렸던 '남아공 챔피언' 마멜로디가 남미 챔피언을 꺾고 PSG와 결승까지 간 사연",
+        "why_now": "뉴스 제목: '홍명보호와 울산 펑펑 울렸던 남아공 챔피언 마멜로디, 남미 챔피언 제압하고 PSG와 결승 맞대결', 'PSG, 인터콘티넨털컵 2연패 도전'",
+        "angle": "'우리를 울리던 그 팀이 세계 결승에 갔다' 30초 정리. 한국 축구 팬 시점의 '아는 팀이 출세했다' 드립과 PSG 2연패 도전 구도를 대비",
+        "target": "축구 팬 10~40대, 홍명보호·울산 팬",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 2,
+        "keyword": "알파이하 대 알나스르",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "Licensable picture: Press conference of UN Secretary-General Antonio Guterres in New York",
+          "Traders work on the floor of the NYSE in New York",
+          "Licensable picture: Press conference of UN Secretary-General Antonio Guterres in New York"
+        ],
+        "topic": "알나스르 경기 검색 폭증, 한국 팬들이 지금 이 경기를 찾는 이유",
+        "why_now": "뉴스 제목이 UN 사무총장 기자회견, 뉴욕증시 등 경기와 무관한 사진 캡션뿐이라 검색 배경 확인 불가. 같은 경기의 영문 키워드(al-fayha vs al-nassr)에는 사우디 프로리그 경기 정보가 있음",
+        "angle": "사우디 리그 경기 하이라이트·한 줄 요약형. 경기 결과가 확인된 뒤 핵심 장면 중심으로 제작 권장",
+        "target": "해외축구·사우디 리그 팬",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "뉴스 제목으로는 경기 내용을 알 수 없어 사실 확인 후 제작 필요"
+      },
+      {
+        "rank": 3,
+        "keyword": "대학",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
+          "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+          "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대"
+        ],
+        "topic": "문과·예체능도 AI 배운다, 교육부가 132억 원 투입하는 대학 AI 교육 정리",
+        "why_now": "뉴스 제목: '교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대', '대학생 AI 공동구독 지원사업 추진'",
+        "angle": "'대학생 AI 구독료 부담 없이 쓴다고?' 대학생 시점 30초 정리와 '문과도 AI 배워야 하는 시대' 상황극",
+        "target": "대학생, 수험생, 학부모",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 4,
+        "keyword": "al-fayha vs al-nassr",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+          "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+          "How to get Al Fateh FC vs Al Nassr FC tickets: Saudi Pro League prices, fixture information, last-minute sales & more"
+        ],
+        "topic": "알파이하 vs 알나스르 사우디 프로리그 맞대결 포인트",
+        "why_now": "뉴스 제목: 'Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head'",
+        "angle": "상대전적·스탯으로 보는 '이 경기 이렇게 봐라' 숫자 비교형. 한국어 키워드와 묶어 한 편으로 제작",
+        "target": "해외축구 팬",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "경기 결과는 제목에 없으므로 임의로 단정 금지"
+      },
+      {
+        "rank": 5,
+        "keyword": "psg vs mamelodi sundowns",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
+          "Ferran loves a final: Spaniard fires PSG ahead against Sundowns",
+          "Paris back on top of the world!"
+        ],
+        "topic": "페란 토레스 선제골, PSG가 다시 세계 정상에 오른 결승전",
+        "why_now": "뉴스 제목: 'Ferran loves a final: Spaniard fires PSG ahead against Sundowns', 'Paris back on top of the world!'",
+        "angle": "'결승만 가면 득점하는 남자' 페란 토레스 드립과 PSG 우승 장면 30초 요약",
+        "target": "축구 팬, 해외축구 하이라이트 시청자",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 6,
+        "keyword": "근로장려금",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "근로·자녀장려금 17일 지급... 금액 조회 방법은?",
+          "자녀장려금, 근로장려금과 다른 4가지…소득 정산 구분",
+          "오늘 2026 근로장려금 상반기 지급일"
+        ],
+        "topic": "오늘 근로·자녀장려금 지급, 내 입금액 1분 만에 조회하는 법",
+        "why_now": "뉴스 제목: '근로·자녀장려금 17일 지급... 금액 조회 방법은?', '자녀장려금, 근로장려금과 다른 4가지'",
+        "angle": "'오늘 통장 확인해보세요' 알림형 정보 쇼츠. 근로장려금과 자녀장려금 차이 4가지를 짧게 비교",
+        "target": "저소득 근로자, 자영업자, 육아 가구 30~50대",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "금액·자격 조건은 국세청 공식 안내 기준으로 확인 필요"
+      },
+      {
+        "rank": 7,
+        "keyword": "psg",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "PSG : l’ouverture du score de Ferran Torres face au Mamelodi",
+          "DIRECT - Finale de la Coupe Intercontinentale : PSG - Mamelodi Sundowns",
+          "PSG : comme le Real Madrid et l'AC Milan"
+        ],
+        "topic": "PSG, 레알 마드리드·AC 밀란과 어깨를 나란히 하다",
+        "why_now": "뉴스 제목: 'PSG : comme le Real Madrid et l'AC Milan', '인터콘티넨털컵 결승 PSG - Mamelodi Sundowns'",
+        "angle": "'PSG가 레알·밀란과 같은 반열에' 기록 비교형 숫자 쇼츠. 구체 기록은 확인 후 사용",
+        "target": "축구 팬",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "제목에 구체 기록이 없으므로 수치는 공식 자료로 검증 필요"
+      },
+      {
+        "rank": 8,
+        "keyword": "에어부산",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단",
+          "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
+          "에어부산·진에어·에어서울, 연탄나눔 봉사활동"
+        ],
+        "topic": "에어부산·진에어·에어서울 연탄 나눔 봉사 현장",
+        "why_now": "뉴스 제목: '에어부산·진에어·에어서울, 연탄나눔 봉사활동', '에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달'",
+        "angle": "'하늘 위 승무원이 연탄을 나르면' 훈훈한 반전 모먼트. 항공사 연탄 나눔 숫자 정리",
+        "target": "일반 대중, 항공·승무원 직업 관심층",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": "기업 홍보성 이슈라 광고처럼 보이지 않게 주의"
+      },
+      {
+        "rank": 9,
+        "keyword": "양현종",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
+          "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
+          "황재균, 지연과 이혼했는데 어쩌나…김구라 “한때 유명 연예인 사로잡았을 정도”"
+        ],
+        "topic": "'라디오스타' 야구 특집, 류현진이 밝힌 다저스 협상 비화 '20초 남기고 600만 달러 더'",
+        "why_now": "뉴스 제목: '20초 남기고 600만 달러 더…류현진이 밝힌 다저스 협상 비화', '라디오스타 야구 특집 류현진·윤석민·황재균·양현종 출연'",
+        "angle": "'협상 마감 20초 전 600만 달러' 숫자 충격 포인트와 야구 레전드 토크 하이라이트",
+        "target": "야구 팬, 예능 시청자 20~40대",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "황재균 이혼 관련 기사는 사생활 이슈이므로 다루지 말고 야구·협상 비화 중심으로 제작"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "진중권",
+        "blocked_by": "탄핵"
+      }
+    ]
+  },
+  "selected_attempt": 3,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 1위(2000+)이고 재미 포인트도 가장 큼. QA 반영: 1) '홍명보호' 표현은 확인이 불확실해서 전부 삭제하고 뉴스 제목에 있는 '울산을 울린 팀'만 사용. 하키미와 감독 발언은 제목에 있는 내용(더 많은 우승을 원함, 감독은 대륙간 컵을 일반 경기처럼 대하길 원함)만 그대로 사용하고 새 내용은 추가하지 않음. 2) 첫 문장을 '울산 울린 팀이 PSG랑 세계 결승입니다'로 바꿔 첫 3초에 대비를 압축. 3) 장면 문장을 짧게 쪼개 전체 약 38~42초로 맞췄고, 'PSG는 평소처럼, 마멜로디는 울산 울리고 남미 눕히고 온 팀' 대비 개그를 장면 6에 배치. 4) 모든 장면에서 마멜로디 마스코트를 동일한 캐릭터 설명(둥근 노란 해, 주황 광선 테두리, 크고 둥근 검은 눈, 넓은 미소)으로 통일하고 PSG는 남색 곰 캐릭터로 통일, 고양이 삭제. 5) effector 전달 사항: 자막은 화면 하단 영역에 배치해 캐릭터 얼굴과 몸을 가리지 않게 하고, 어절 단위로 끊어서 표시할 것. 경기 스코어나 과정처럼 제목에 없는 내용은 뺐고 숫자 계산은 없음.",
+    "title": "울산 울린 팀이 PSG랑 세계 결승 갔습니다",
+    "hook": "울산 울린 팀이 PSG랑 세계 결승입니다.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "울산 울린 팀이 PSG랑 세계 결승입니다. 이게 실화입니까.",
+        "on_screen_text": "울산 울린 팀이 결승",
+        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, holding a tiny golden trophy above its head with a surprised happy face, bright stadium lights behind it, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 2,
+        "narration": "마멜로디 선다운즈. 남아공 챔피언인데요. 울산을 펑펑 울렸던 바로 그 팀입니다.",
+        "on_screen_text": "그 팀이 맞습니다",
+        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, standing proudly on a soccer field while a small orange cartoon tiger sits behind it crying big tears, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 3,
+        "narration": "근데 여기서 안 멈췄어요. 남미 챔피언까지 제압하고 결승까지 올라갔습니다.",
+        "on_screen_text": "남미도 정리",
+        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, raising one arm in victory on a soccer field, a cartoon llama lying on the grass with swirly dizzy eyes beside it, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 4,
+        "narration": "결승 상대는 인터콘티넨털컵 2연패에 도전하는 PSG. 최종 보스 등장입니다.",
+        "on_screen_text": "최종 보스 PSG",
+        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown, standing proudly beside a golden trophy, dramatic stadium lighting, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 5,
+        "narration": "하키미는 더 많은 우승을 원한대요. 근데 감독님은 이 대회도 일반 경기처럼 하라네요.",
+        "on_screen_text": "그냥 평소처럼",
+        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown, relaxing on a bench and sipping juice through a straw with a calm smile, stadium background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 6,
+        "narration": "PSG는 평소처럼 하라는데, 마멜로디는 울산 울리고 남미 눕히고 온 팀이에요. 온도 차이 보세요.",
+        "on_screen_text": "온도 차이 실화",
+        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and fiery determined eyebrows, running fast toward the camera with speed lines, a chubby navy blue cartoon bear with a red cape and a small golden crown yawning in the far background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      },
+      {
+        "id": 7,
+        "narration": "PSG 2연패냐, 마멜로디의 반란이냐. 여러분은 누구한테 거시겠어요?",
+        "on_screen_text": "PSG냐 반란이냐",
+        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown facing a cute round yellow cartoon sun mascot with orange rays and big round black eyes across a golden trophy, tense playful standoff, bright stadium, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+      }
+    ],
+    "description": "울산을 울렸던 남아공 챔피언 마멜로디가 남미 챔피언을 제압하고 PSG와 인터콘티넨털컵 결승에서 맞붙습니다. PSG의 2연패냐, 마멜로디의 반란이냐!\n#PSG #마멜로디 #인터콘티넨털컵",
+    "tags": [
+      "PSG",
+      "마멜로디",
+      "마멜로디선다운즈",
+      "인터콘티넨털컵",
+      "하키미",
+      "울산",
+      "축구",
+      "쇼츠"
+    ],
+    "comment_question": "결승 승자는? PSG 2연패 vs 마멜로디의 반란, 편 갈라봅시다!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 49.87,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Hep Cats",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Hep Cats\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "울산 울린 팀이 PSG랑 세계 결승입니다. 이게 실화입니까.",
+      "on_screen_text": "울산 울린 팀이 결승",
+      "image": "runs/2026-12-17/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "마멜로디 선다운즈. 남아공 챔피언인데요. 울산을 펑펑 울렸던 바로 그 팀입니다.",
+      "on_screen_text": "그 팀이 맞습니다",
+      "image": "runs/2026-12-17/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "근데 여기서 안 멈췄어요. 남미 챔피언까지 제압하고 결승까지 올라갔습니다.",
+      "on_screen_text": "남미도 정리",
+      "image": "runs/2026-12-17/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "결승 상대는 인터콘티넨털컵 2연패에 도전하는 PSG. 최종 보스 등장입니다.",
+      "on_screen_text": "최종 보스 PSG",
+      "image": "runs/2026-12-17/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "하키미는 더 많은 우승을 원한대요. 근데 감독님은 이 대회도 일반 경기처럼 하라네요.",
+      "on_screen_text": "그냥 평소처럼",
+      "image": "runs/2026-12-17/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "PSG는 평소처럼 하라는데, 마멜로디는 울산 울리고 남미 눕히고 온 팀이에요. 온도 차이 보세요.",
+      "on_screen_text": "온도 차이 실화",
+      "image": "runs/2026-12-17/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "PSG 2연패냐, 마멜로디의 반란이냐. 여러분은 누구한테 거시겠어요?",
+      "on_screen_text": "PSG냐 반란이냐",
+      "image": "runs/2026-12-17/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-17/thumbnail.jpg",
+  "video_file": "videos/2026-12-17.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-17T03:36:34+09:00"
+}
