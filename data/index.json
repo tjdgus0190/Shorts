@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "status": "success",
+    "title": "방어회 반값에 양배추 3통 3480원? 이마트 난리",
+    "overall": 72,
+    "qa_attempts": 1,
+    "thumbnail": "runs/2026-12-16/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 48.62
+  },
+  {
     "date": "2026-12-15",
     "status": "qa_failed",
     "title": "안병훈이 LIV에서 260억을 못 받았다는데",
