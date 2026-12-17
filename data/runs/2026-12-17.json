@@ -1,436 +1,422 @@
 {
   "date": "2026-12-17",
-  "status": "success",
-  "started_at": "2026-12-17T03:28:30+09:00",
+  "status": "qa_failed",
+  "started_at": "2026-12-17T23:41:35+09:00",
   "llm_provider": "claude_cli",
   "stages": [
     {
       "name": "marketer",
       "label": "마케터",
       "status": "done",
-      "started_at": "2026-12-17T03:28:30+09:00",
+      "started_at": "2026-12-17T23:41:35+09:00",
       "note": "",
-      "seconds": 20.3
+      "seconds": 25.9
     },
     {
       "name": "planner",
       "label": "기획자",
       "status": "done",
-      "started_at": "2026-12-17T03:28:51+09:00",
+      "started_at": "2026-12-17T23:42:01+09:00",
       "note": "",
-      "seconds": 13.0
+      "seconds": 18.5
     },
     {
       "name": "producer",
       "label": "제작자",
       "status": "done",
-      "started_at": "2026-12-17T03:29:04+09:00",
+      "started_at": "2026-12-17T23:42:19+09:00",
       "note": "",
-      "seconds": 103.7
+      "seconds": 27.1
     },
     {
       "name": "effector",
       "label": "이펙터",
       "status": "done",
-      "started_at": "2026-12-17T03:30:47+09:00",
+      "started_at": "2026-12-17T23:42:47+09:00",
       "note": "",
-      "seconds": 35.2
+      "seconds": 30.7
     },
     {
       "name": "qa",
       "label": "QA",
       "status": "done",
-      "started_at": "2026-12-17T03:31:23+09:00",
+      "started_at": "2026-12-17T23:43:17+09:00",
       "note": "1차",
-      "seconds": 19.6
+      "seconds": 22.8
     },
     {
       "name": "planner",
       "label": "기획자",
       "status": "done",
-      "started_at": "2026-12-17T03:31:42+09:00",
+      "started_at": "2026-12-17T23:43:40+09:00",
       "note": "QA 1차 피드백 반영",
-      "seconds": 20.0
+      "seconds": 21.7
     },
     {
       "name": "producer",
       "label": "제작자",
       "status": "done",
-      "started_at": "2026-12-17T03:32:02+09:00",
+      "started_at": "2026-12-17T23:44:02+09:00",
       "note": "QA 1차 피드백 반영",
-      "seconds": 104.7
+      "seconds": 27.3
     },
     {
       "name": "effector",
       "label": "이펙터",
       "status": "done",
-      "started_at": "2026-12-17T03:33:47+09:00",
+      "started_at": "2026-12-17T23:44:29+09:00",
       "note": "QA 1차 피드백 반영",
-      "seconds": 41.2
+      "seconds": 30.1
     },
     {
       "name": "qa",
       "label": "QA",
       "status": "done",
-      "started_at": "2026-12-17T03:34:28+09:00",
+      "started_at": "2026-12-17T23:44:59+09:00",
       "note": "2차",
-      "seconds": 21.3
-    },
-    {
-      "name": "planner",
-      "label": "기획자",
-      "status": "done",
-      "started_at": "2026-12-17T03:34:49+09:00",
-      "note": "QA 2차 피드백 반영",
-      "seconds": 22.2
+      "seconds": 21.9
     },
     {
       "name": "producer",
       "label": "제작자",
       "status": "done",
-      "started_at": "2026-12-17T03:35:11+09:00",
+      "started_at": "2026-12-17T23:45:21+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 68.1
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-17T23:46:29+09:00",
       "note": "QA 2차 피드백 반영",
       "seconds": 25.9
     },
     {
-      "name": "effector",
-      "label": "이펙터",
-      "status": "done",
-      "started_at": "2026-12-17T03:35:37+09:00",
-      "note": "QA 2차 피드백 반영",
-      "seconds": 37.7
-    },
-    {
       "name": "qa",
       "label": "QA",
       "status": "done",
-      "started_at": "2026-12-17T03:36:15+09:00",
+      "started_at": "2026-12-17T23:46:55+09:00",
       "note": "3차",
-      "seconds": 19.1
-    },
-    {
-      "name": "uploader",
-      "label": "업로드",
-      "status": "done",
-      "started_at": "2026-12-17T03:36:34+09:00",
-      "note": "",
-      "seconds": 0.0
+      "seconds": 22.4
     }
   ],
   "qa": [
     {
       "attempt": 1,
       "scores": {
-        "fun": 55,
-        "hook": 62,
-        "clarity": 72,
-        "visual": 85,
-        "subtitle": 78,
-        "safety": 82
+        "fun": 62,
+        "hook": 70,
+        "clarity": 55,
+        "visual": 72,
+        "subtitle": 65,
+        "safety": 62
       },
-      "overall": 69,
+      "overall": 64,
       "pass": false,
       "issues": [
-        "훅이 약함: 첫 문장의 '우리를 울렸던 그 팀'이 누구인지 3초 안에 알 수 없고, 고양이 이미지도 스포츠 뉴스와 연결되지 않아 스크롤을 멈출 이유가 부족함.",
-        "재미 부족: 전체가 '결승 진출 소식'을 순서대로 전하는 뉴스 요약 톤임. 반전이나 드립이 없고, 장면 5의 하키미 발언은 평범한 인용에 그침. 장면 6의 '뿌듯하기도 하고 얄밉기도'가 유일한 감정 포인트인데 약함.",
-        "사실 확인 필요: 마멜로디가 '홍명보호'를 울렸다는 표현이 맞는지 확인이 필요함. 울산(클럽)과 대표팀 '홍명보호'를 한 문장에 섞어 서술해 혼동을 줄 수 있음.",
-        "사실 확인 필요: '남미 챔피언 제압', 'PSG 인터콘티넨털컵 2연패 도전', 하키미 발언의 출처와 대회 결과는 보도 원문으로 재확인해야 함.",
-        "장면 2의 on_screen_text '펑펑 울었던 그 팀'이 주어 없이 어색함. 장면 2에는 우는 호랑이 이미지가 있어도 울산(호랑이)이라는 연결이 시청자에게 전달되지 않을 수 있음.",
-        "시각: 장면 3의 해가 라마를 껴안은 듯한 구도라 '제압'으로 읽히지 않음. 이미지 깨짐은 없음.",
-        "자막: 하단 자막이 캐릭터와 트로피 위에 걸쳐 일부 가림. 가독성은 양호함.",
-        "장면 5의 곰(하키미)과 장면 4의 PSG 곰이 서로 다른 디자인이라 같은 캐릭터로 보이지 않을 수 있음."
+        "금액이 서로 맞지 않음: 훅과 1번 장면은 '1020만원'인데 제목과 3번 장면은 '1000만원짜리 수표'. 20만원 차이가 설명되지 않음.",
+        "배수 계산 자체는 맞음: 10만원 × 100 = 1000만원 (10만 → 100만 → 1000만, 만 단위로 두 번 검산). 다만 '10만원권으로 착각'이 수표와 현금권 개념을 섞어 논리가 어색함. 10만원짜리 수표라는 말은 자연스럽지 않음.",
+        "실존 연예인(조혜련, 강호동)이 나오는 일화인데 출처가 없음. 사실 여부(금액, 전화로 돌려달라고 한 일, 시점)는 확인 필요. 틀렸다면 명예훼손 위험이 있고, 제목과 설명에 실명 해시태그가 붙어 있어 위험이 큼.",
+        "2번 장면에서 강호동이 곰, 조혜련이 토끼로 나오는데 4~7번 장면에서는 조혜련이 고양이로 나옴. 캐릭터가 일관되지 않아 누가 누구인지 헷갈림. 확인한 프레임에서도 고양이 색이 흰색에서 주황색으로 바뀜.",
+        "3번 장면 프레임에 비트코인 코인이 있음. 수표 이야기와 맞지 않는 소품이고, 돋보기 속 종이는 수표로 읽히지 않음.",
+        "자막 문제: 3번 장면 프레임에서 '은혜 평생 바쳐야겠다 / 받은 조혜련은 이'처럼 줄 순서가 뒤섞이고 문장이 중간에서 끊겨 읽기 어려움. 하단 자막이 캐릭터의 몸통과 소품(돋보기, 손)을 가림.",
+        "재미 부족: 반전은 있지만 설명 위주로 전개되고, 대사에 드립이 약함. '평생 충성 계획이 전화 한 통에 끝났다' 한 줄 말고는 웃음 포인트가 없음. 결말의 '돌려줄 건가요?' 질문도 흔한 방식임.",
+        "훅 문장이 '돌려달라고 합니다' 하나뿐이라 누가 누구에게 하는 전화인지 알 수 없고, 햄스터 이미지와 어울리지 않음."
       ],
       "retry_target": "planner",
-      "feedback": "1) 훅을 구체화하세요. 첫 문장에 팀 이름이나 충격 요소를 넣으세요(예: '울산 울린 팀이 세계 결승 갔다. 상대는 PSG'). '우리'가 누구인지도 명확히 하세요. 2) 뉴스 나열 구조를 바꿔 반전이나 드립을 하나 이상 넣으세요. 예를 들면 '울산 울리더니 남미까지 정리' 같은 약자의 질주 서사나, 하키미의 '평소처럼' 발언과 마멜로디의 기세를 대비시키는 식입니다. 3) '홍명보호'와 울산 관련 표현을 사실 확인 후 정확히 쓰고(확인 필요), 남미 챔피언 승리, PSG 2연패 도전, 하키미 발언도 원문 기준으로 재확인하세요. 4) 장면 2의 on_screen_text는 '울산 울린 그 팀'처럼 주어를 분명히 하세요. 5) 장면 3은 해 마스코트가 라마를 이기는 구도가 선명하도록 image_prompt를 수정하고, PSG 곰 캐릭터는 장면 4, 5, 7에서 같은 디자인이 유지되도록 맞추세요. 6) 마지막 질문형 엔딩은 유지하세요."
+      "feedback": "1) 사실 확인: 이 일화의 출처와 정확한 금액(1000만원인지 1020만원인지)을 먼저 확인하세요. 확인되지 않으면 실명을 빼고 '지인 결혼식/부모님 칠순' 같은 익명 사연으로 바꾸거나 주제를 교체하세요. 해시태그와 제목에서도 실명을 빼세요. 2) 금액·논리 정리: 제목, 훅, 3번 장면의 금액을 하나로 통일하세요. '10만원 → 1000만원, 100배'는 맞지만 '10만원권 착각'이라는 설명은 '0을 하나 더 썼다' 같은 쉬운 설명으로 바꾸세요. 3) 훅 강화: '10만원 낼 걸 1000만원을 냈다'를 첫 문장에 넣어 곧바로 상황을 보여주세요. 전화 장면은 반전 직전으로 미루세요. 4) 재미: 받는 사람의 과장된 감동('평생 모시겠습니다')과 전화 후 급변하는 태도를 대사로 크게 키워 대비를 만드세요. 마지막 질문은 댓글을 유도하는 편 가르기 형태('돌려준다 vs 임자') 그대로 두되 더 짧게 하세요. 5) 캐릭터 고정: 장면 프롬프트에 '주는 사람=곰, 받는 사람=토끼'처럼 고정 캐릭터를 쓰고 전 장면에서 유지하게 하세요. 햄스터, 고양이 등 다른 캐릭터는 쓰지 마세요. 6) 소품 정리: 비트코인 같은 관련 없는 소품을 빼고 '수표 한 장'을 분명히 보이게 하세요. 7) (참고, effector) 자막은 문장 단위로 끊고 한 번에 한 줄씩 보여주고, 캐릭터를 가리지 않도록 위치를 조정하세요."
     },
     {
       "attempt": 2,
       "scores": {
-        "fun": 62,
-        "hook": 66,
+        "fun": 58,
+        "hook": 70,
         "clarity": 72,
-        "visual": 72,
+        "visual": 52,
         "subtitle": 70,
-        "safety": 72
+        "safety": 90
       },
-      "overall": 68,
+      "overall": 67,
       "pass": false,
       "issues": [
-        "홍명보호(국가대표)도 마멜로디가 울렸다는 대목은 사실 확인 필요. 울산전 결과와 혼동했거나 근거 없는 주장일 수 있고, 틀리면 허위 사실이 됨.",
-        "하키미 발언과 감독의 '일반 경기처럼' 발언은 출처가 없어 확인 필요. 대회 맥락과 날짜도 함께 검증해야 함.",
-        "대본이 뉴스 요약 톤임. 반전이나 큰 드립이 없고 마지막 시청자 질문으로만 마무리해서 재미가 약함. 7개 장면이 각각 약 8초라 리듬이 느리고 길이가 56.9초로 쇼츠치고 김.",
-        "첫 프레임이 마멜로디가 아닌 주황 고양이라 이후 해/곰 마스코트와 연결이 안 됨. 장면 1 이미지와 팀 정체성이 어긋나 훅 직후 혼란이 생김.",
-        "썰렁한 훅. '이게 무슨 소설이야'는 약하고, 첫 3초에 구체적인 충격 포인트가 없음.",
-        "자막이 화면 중앙 하단의 캐릭터 몸통, 트로피, 라마 위에 겹침. 'PSG 최종'처럼 어색하게 끊기는 구간도 있음. 이미지 비율이 달라 상하 블러 여백이 크게 보임.",
-        "장면 간 해 마스코트의 디자인이 일정하지 않음. 장면 3은 둥근 얼굴이고 장면 6은 작고 뾰족한 눈매라 같은 캐릭터로 보기 어려움.",
-        "장면 5의 곰 이미지 프롬프트(벤치에서 주스 마시기)와 장면 4의 곰이 한 장면 안에서 반복돼 시각적 변화가 적음."
+        "계산 검산: 10만원 → 1000만원은 10만 × 100 = 1000만이고, '0을 두 개 더 썼다'는 100배와 일치합니다. 숫자 오류는 없습니다.",
+        "캐릭터 일관성이 깨집니다. 같은 곰이 장면마다 다른 종처럼 보입니다. 1번 프레임은 정장 입은 갈색 곰, 2번은 수달이나 다람쥐 같은 털북숭이, 3번과 4번은 만화풍 아기곰입니다. 토끼 디자인도 프레임마다 다릅니다.",
+        "장면 6 프레임(85%)이 기획과 다릅니다. 기획은 토끼가 수표를 가슴에 껴안은 모습인데, 실제로는 곰이 수표를 들고 있습니다. 곰 머리 위에 토끼 귀와 구름이 겹쳐 합성 오류처럼 보입니다. '충성 위기' 장면의 의미가 전달되지 않습니다.",
+        "수표의 글자가 깨져 있습니다('Stasy chefim', 'Chechat', 'LA7J220' 등). 임의의 영문이 나와 품질이 떨어져 보입니다.",
+        "장면 2 프레임에서 0 모양 고리가 곰의 눈을 완전히 가립니다. 놀란 표정이 안 보이고, 수표에 찍힌 '1,200'이 '1000만원'과 맞지 않습니다.",
+        "장면 4 프레임의 전화기가 자막에 가려 잘 안 보입니다. 이 장면의 핵심 소품이라 아쉽습니다. 수표를 든 쪽도 토끼가 아니라 종이를 든 것처럼 보입니다.",
+        "하단 자막이 이미지 중앙 하단의 수표와 전화기 위에 겹칩니다. 상단 on-screen text 박스와 하단 자막이 둘 다 있어 화면이 복잡합니다.",
+        "웃음 포인트가 약합니다. 반전(전화로 돌려달라는 요청)은 예측 가능하고, 장면 6은 상황을 설명만 합니다. 결말이 투표 유도뿐이라 펀치라인이 부족합니다. 상황이 '칠순 잔치'인지 곰과 토끼의 관계가 어떤지도 영상만 보면 모호합니다.",
+        "'수표로 축의금'이라는 설정이 현실성에서 약간 어색합니다(확인 필요). 칠순 잔치에서 1000만원을 낸다는 설정도 개연성이 낮습니다."
       ],
-      "retry_target": "planner",
-      "feedback": "1) '홍명보호도 울렸다'는 근거를 확인하고, 불확실하면 삭제하거나 '울산을 꺾은 팀'처럼 확인된 사실만 쓰세요. 하키미·감독 발언도 출처를 확인하세요. 2) 첫 문장을 구체적 충격 포인트로 바꾸세요. 예: '울산 울린 팀이 PSG랑 세계 결승입니다' 식으로 첫 3초에 대비를 압축하세요. 3) 장면당 길이를 줄여 전체를 35~45초로 맞추고, 중간에 확실한 반전이나 드립을 하나 넣으세요. 'PSG는 평소처럼 하라는데 마멜로디는 이미 울산 울린 팀' 같은 대비 개그가 한 방법입니다. 4) 장면 1에 고양이 대신 마멜로디 마스코트(해)를 쓰도록 image_prompt를 통일하고, 캐릭터 설명(색, 눈, 모양)을 모든 장면에 동일하게 적으세요. 5) 자막은 캐릭터 얼굴과 몸을 덜 가리도록 하단으로 내리고 어절 단위로 끊어 달라고 effector에 전달하세요."
+      "retry_target": "producer",
+      "feedback": "(1) 모든 장면 프롬프트에 캐릭터 고정 묘사를 똑같이 넣으세요. 예: 'chubby light-brown bear, navy suit, red bow tie' / 'small white rabbit with pink inner ears'. 가능하면 동일 seed나 참조 이미지를 쓰세요. (2) 장면 6은 '토끼가 수표를 가슴에 안고 있다'는 구도가 나오도록 다시 생성하세요. 곰은 빼거나 멀리 작게 두어 합성 오류를 없애세요. (3) 수표에 글자가 생기지 않게 'blank check, no text, no letters' 또는 'plain white paper with a gold seal'로 바꾸고, negative prompt에 text, letters, numbers를 넣으세요. (4) 장면 2는 0 모양을 눈 위가 아니라 수표 위 허공에 띄우고 곰의 놀란 표정이 보이게 하세요. 장면 4는 전화기를 화면 중앙 위쪽에 크게 두어 자막에 안 가리게 하세요. 중요한 소품은 하단 30% 밖에 배치하세요. (5) 기획 개선 팁: 장면 6의 설명 대사를 '…근데 이미 지갑에 넣었는데요?' 같은 드립으로 바꾸면 재미가 오릅니다. 결말에 '알고 보니 곰이 낸 건 100만원 아니고 10만원이었다' 같은 한 번 더 꼬는 반전이 있으면 좋겠습니다."
     },
     {
       "attempt": 3,
       "scores": {
-        "fun": 64,
-        "hook": 72,
-        "clarity": 75,
-        "visual": 68,
-        "subtitle": 70,
-        "safety": 80
+        "fun": 58,
+        "hook": 70,
+        "clarity": 68,
+        "visual": 48,
+        "subtitle": 72,
+        "safety": 90
       },
-      "overall": 70,
-      "pass": true,
+      "overall": 66,
+      "pass": false,
       "issues": [
-        "자막 중복: 상단 on_screen_text 박스와 하단 말자막이 동시에 떠서 화면이 번잡함. 하단 자막이 캐릭터 얼굴·몸통·라마를 가림(f0, f1).",
-        "캐릭터 일관성: 태양 마스코트의 디자인이 장면마다 다름. f0은 둥글고 두꺼운 광선과 검은 눈, f1은 초록 눈, f3는 뾰족한 광선과 갈색 눈썹과 빨간 눈. 같은 캐릭터로 보기 어려움.",
-        "장면 불일치(f1): 프롬프트는 눈이 빙글빙글 도는 라마인데, 실제 라마는 멀쩡하게 웃고 있어 '제압' 연출이 약함. 배경 간판 'PAIS'는 글자가 깨진 것으로 보임.",
-        "장면 불일치(f3): 배경이 밋밋한 흰색이라 경기장 분위기가 없음. PSG 곰이 하품하는 모습이 흐릿하고 불분명해 '온도 차이' 대비가 약함.",
-        "톤이 뉴스 요약에 가까움. 반전이나 강한 드립이 부족하고 마지막 질문형 CTA만 있음.",
-        "확인 필요: 하키미 발언('더 많은 우승을 원한다')과 감독의 '일반 경기처럼' 발언은 출처가 기획서에 없음. 마멜로디가 남미 챔피언을 꺾고 결승에 올랐다는 대진 내용도 업로드 전 사실 확인 필요.",
-        "'세계 결승'이라는 제목 표현은 인터콘티넨털컵 결승을 과장한 것일 수 있음. 오해 소지가 있어 확인 필요."
+        "캐릭터 일관성 붕괴: 3번째 프레임(장면 4쪽)에서 토끼가 곰의 주황색 귀·몸통과 합쳐진 혼종으로 나옵니다. 프롬프트에는 '작은 흰 토끼'만 있는데 큰 토끼 안에 작은 토끼가 또 있습니다.",
+        "4번째 프레임(장면 6쪽)도 같은 문제입니다. 토끼가 갈색 털 배를 가진 혼종이고, 작은 토끼가 하나 더 등장합니다. 프롬프트의 '수표를 껴안은 토끼 1마리'와 다릅니다.",
+        "2번째 프레임(장면 2쪽)은 곰의 빨간 나비넥타이가 수표 위로 올라와 있어서 수표가 리본 달린 봉투처럼 보입니다. 곰이 수표에 가려지고, 작은 토끼가 갑자기 옆에 서서 웃고 있어 '충격' 연출과 맞지 않습니다. 금색 링도 '0'보다는 장식 고리로 읽힙니다.",
+        "1번째 프레임(장면 1쪽)은 수표 글자가 깨져 있습니다('NEXT', '$' 등 의미 없는 영문). 토끼는 받는 연기를 하지 않고 곰 옆에 붙어 있으며, 대본의 '건네는' 동작이 보이지 않습니다.",
+        "이미지가 화면 중앙에 박혀 위아래가 흐릿한 확대 배경으로 채워져 있습니다. 쇼츠 세로 화면을 충분히 활용하지 못합니다.",
+        "수치 검산: 10만원 × 100 = 1,000만원이고, 0이 두 개 늘어나는 것도 맞습니다. 단위 오류는 없습니다.",
+        "재미 부족: 반전(돌려달라는 전화)이 장면 5에서야 나오고 전개가 예측 가능합니다. 장면 3~4에서 '형님, 평생 모시겠습니다'와 같은 상투적 감정 표현이 반복됩니다. 곰과 토끼의 관계(부모님 칠순과 누구의 수표인지)도 불분명해 이해하기 어렵습니다.",
+        "자막은 읽을 수 있지만 상단 박스 문구와 하단 자막이 동시에 떠서 화면이 번잡합니다. 하단 자막이 인물 몸통과 수표를 가립니다."
       ],
-      "retry_target": null,
-      "feedback": "합격이지만 개선하면 좋은 점. (1) 상단 박스 텍스트와 하단 자막 중 하나만 남기거나, 하단 자막을 화면 맨 아래 안전 영역으로 내려 캐릭터를 가리지 않게 하세요. (2) 이미지 프롬프트에 마스코트 외형(눈 색, 광선 모양)을 고정하는 문구를 넣어 장면 간 일관성을 맞추세요. 장면 6은 경기장 배경과 하품하는 곰을 더 뚜렷하게 연출하세요. (3) 첫 문장에 반전이나 드립을 하나 더 넣어 훅과 재미를 올리세요. 예: '울산 울린 팀이 PSG 앞에 섰습니다. 근데 PSG는 평소처럼 하랍니다.' (4) 하키미와 감독 발언의 출처, 대진 결과를 업로드 전에 확인하세요. 제목의 '세계 결승'은 '인터콘티넨털컵 결승'으로 바꾸는 편이 안전합니다."
+      "retry_target": "producer",
+      "feedback": "이미지 일관성이 가장 큰 문제입니다. 1) 모든 장면 프롬프트에 캐릭터 고정 문구를 똑같이 넣고, 토끼는 'a small white rabbit, ONLY white fur, no brown, no orange'로, 곰은 'a chubby light-brown bear, only one bear, only one rabbit'로 명시하세요. 장면 4와 6에는 'single character, no second rabbit, no bear features on the rabbit'과 같은 negative 문구를 추가하고, 혼종이 나오면 시드나 문구를 바꿔 재생성하세요. 2) 장면 2는 나비넥타이가 수표 위에 겹치지 않도록 수표를 곰 얼굴 아래 가슴 위치에 두고, 토끼는 프레임에서 빼거나 뒤로 보내세요. 수표 위 글자는 'blank check with no text'로 지정해 깨진 영문을 없애세요. 3) 장면 1은 곰이 토끼에게 수표를 건네는 동작이 보이도록 하세요. 4) 이미지가 위아래 흐린 배경 없이 9:16 전체를 채우도록 세로 구도로 생성하세요. 5) 장면 4는 전화기 안에 인물이 들어가 보이지 않도록 전화기를 소품 크기로 작게 만들어야 합니다. 후속 개선 팁(planner): 훅 직후에 반전 암시를 앞당기고, 장면 5의 '돌려주실 수 있을까요?'에 토끼의 짧은 드립을 붙이면 재미가 올라갑니다."
     }
   ],
   "marketer": {
-    "summary": "PSG의 인터콘티넨털컵 2연패 도전과 마멜로디 선다운즈 결승, 근로장려금 지급일, AI 대학 교육 지원이 오늘 한국 검색을 이끌었다.",
+    "summary": "오늘은 '5천만원 주고 이혼 후 인생역전' 해외 화제 사연, 강호동 1020만원 축의금 반전 에피소드, 모더나 mRNA 암 백신 주가 급등, 201조 미래대응기금 출범 등 돈과 반전 이야기가 검색을 이끈 날",
     "topics": [
       {
         "rank": 1,
-        "keyword": "psg 대 마멜로디 선다운즈",
+        "keyword": "가정폭력",
         "traffic": "2000+",
         "traffic_num": 2000,
         "news": [
-          "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌",
-          "아슈라프 하키미: 더 많은 우승을 원한다, 감독님은 대륙간 컵을 일반 경기처럼 대하길 원한다",
-          "홍명보호와 울산 펑펑 울렸던 ‘남아공 챔피언’ 마멜로디, 세계 정상 향해 나아간다...‘남미 챔피언’ 제압하고 PSG와 결승 맞대결"
+          "19세 결혼, 가정폭력에 막노동하던 女…‘굴욕 방송’으로 인생역전한 사연[아하 중국]",
+          "폭력 남편에 5천만원 주고 이혼하더니…100만 인플루언서 된 여성, 화제",
+          "막노동하던 女, 폭력 남편에 5000만원 준 뒤 ‘인생 역전’…무슨 사연? [월드픽]"
         ],
-        "topic": "홍명보호와 울산을 울렸던 '남아공 챔피언' 마멜로디가 남미 챔피언을 꺾고 PSG와 결승까지 간 사연",
-        "why_now": "뉴스 제목: '홍명보호와 울산 펑펑 울렸던 남아공 챔피언 마멜로디, 남미 챔피언 제압하고 PSG와 결승 맞대결', 'PSG, 인터콘티넨털컵 2연패 도전'",
-        "angle": "'우리를 울리던 그 팀이 세계 결승에 갔다' 30초 정리. 한국 축구 팬 시점의 '아는 팀이 출세했다' 드립과 PSG 2연패 도전 구도를 대비",
-        "target": "축구 팬 10~40대, 홍명보호·울산 팬",
-        "fun_score": 8,
-        "risk": "low",
-        "risk_note": ""
+        "topic": "폭력 남편에게 5천만원 주고 이혼한 뒤 100만 인플루언서가 된 중국 여성의 인생역전 사연 30초 정리",
+        "why_now": "뉴스 제목에 '19세 결혼, 가정폭력에 막노동하던 女…굴욕 방송으로 인생역전', '폭력 남편에 5천만원 주고 이혼하더니 100만 인플루언서 된 여성'이 올라와 있음",
+        "angle": "'5천만원 주고 이혼했는데 왜 인생이 풀렸나' 질문형 오프닝 → 사연 타임라인 → 결말 반전. 가해 행위를 희화화하지 않고 당사자의 선택과 재기 서사에 집중하는 응원형 톤",
+        "target": "20~40대 여성, 해외 화제 사연·인생역전 스토리 시청층",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "가정폭력은 민감 주제. 폭력 묘사나 상황극 금지, 피해 당사자 조롱 금지, 뉴스 제목에 없는 세부사항 추가 금지. 필요 시 도움 안내(여성긴급전화 1366) 자막 권장"
       },
       {
         "rank": 2,
-        "keyword": "알파이하 대 알나스르",
+        "keyword": "xsmb",
         "traffic": "1000+",
         "traffic_num": 1000,
         "news": [
-          "Licensable picture: Press conference of UN Secretary-General Antonio Guterres in New York",
-          "Traders work on the floor of the NYSE in New York",
-          "Licensable picture: Press conference of UN Secretary-General Antonio Guterres in New York"
+          "Phân tích thống kê XSMB Thứ 6 Ngày 18/12/2026 - Chốt Số Vàng May Mắn",
+          "kết quả xổ số miền bắc ngày 14 tháng 8 năm 2024",
+          "Kết quả xổ số miền Bắc hôm nay ngày 17/12/2026: XSMB thứ Năm hàng tuần"
         ],
-        "topic": "알나스르 경기 검색 폭증, 한국 팬들이 지금 이 경기를 찾는 이유",
-        "why_now": "뉴스 제목이 UN 사무총장 기자회견, 뉴욕증시 등 경기와 무관한 사진 캡션뿐이라 검색 배경 확인 불가. 같은 경기의 영문 키워드(al-fayha vs al-nassr)에는 사우디 프로리그 경기 정보가 있음",
-        "angle": "사우디 리그 경기 하이라이트·한 줄 요약형. 경기 결과가 확인된 뒤 핵심 장면 중심으로 제작 권장",
-        "target": "해외축구·사우디 리그 팬",
-        "fun_score": 4,
-        "risk": "low",
-        "risk_note": "뉴스 제목으로는 경기 내용을 알 수 없어 사실 확인 후 제작 필요"
+        "topic": "베트남 북부 복권(XSMB) 결과 검색이 한국 실시간 트렌드에 오른 이유",
+        "why_now": "뉴스 제목이 모두 베트남어 복권 결과 및 번호 분석 기사로, 한국 이슈와 직접 연관된 내용이 없음",
+        "angle": "'한국 트렌드에 갑자기 뜬 정체불명 알파벳' 형태의 가벼운 호기심 콘텐츠 정도만 가능. 번호 예측이나 도박 유도는 제외",
+        "target": "트렌드 호기심 시청층",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "복권·도박 홍보로 비칠 수 있고, 한국 시청자 관심사와 거리가 멀어 제작 비추천. 번호 추천 형식은 피할 것"
       },
       {
         "rank": 3,
-        "keyword": "대학",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "keyword": "조혜련",
+        "traffic": "500+",
+        "traffic_num": 500,
         "news": [
-          "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
-          "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-          "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대"
+          "조혜련, 어머니 칠순에 강호동 1020만 원 축의…“전화 와서 돌려달라고”",
+          "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
+          "강호동, 1000만 원권 수표를 10만 원권으로 착각…남다른 재력 ‘화제’"
         ],
-        "topic": "문과·예체능도 AI 배운다, 교육부가 132억 원 투입하는 대학 AI 교육 정리",
-        "why_now": "뉴스 제목: '교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대', '대학생 AI 공동구독 지원사업 추진'",
-        "angle": "'대학생 AI 구독료 부담 없이 쓴다고?' 대학생 시점 30초 정리와 '문과도 AI 배워야 하는 시대' 상황극",
-        "target": "대학생, 수험생, 학부모",
-        "fun_score": 5,
+        "topic": "조혜련 어머니 칠순에 강호동이 낸 1020만원 축의금, '돌려달라' 전화의 반전 사연",
+        "why_now": "'조혜련, 어머니 칠순에 강호동 1020만 원 축의…전화 와서 돌려달라고', '1000만 원권 수표를 10만 원권으로 착각' 기사 다수",
+        "angle": "'10만원 낸 줄 알았는데 1000만원이었다' 숫자 반전 중심 상황극. 수표 착각 → 전화 → 조혜련의 반응 순서로 30초 구성, 마지막에 '평생 바쳐야겠다' 발언으로 마무리",
+        "target": "예능·연예 이슈 시청층, 전 연령",
+        "fun_score": 9,
         "risk": "low",
-        "risk_note": ""
+        "risk_note": "훈훈한 에피소드지만 발언은 기사 내용 범위 안에서만 인용하고, 재력 언급이 조롱으로 흐르지 않도록 주의"
       },
       {
         "rank": 4,
-        "keyword": "al-fayha vs al-nassr",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "keyword": "모더나",
+        "traffic": "500+",
+        "traffic_num": 500,
         "news": [
-          "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
-          "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
-          "How to get Al Fateh FC vs Al Nassr FC tickets: Saudi Pro League prices, fixture information, last-minute sales & more"
+          "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+          "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+          "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등"
         ],
-        "topic": "알파이하 vs 알나스르 사우디 프로리그 맞대결 포인트",
-        "why_now": "뉴스 제목: 'Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head'",
-        "angle": "상대전적·스탯으로 보는 '이 경기 이렇게 봐라' 숫자 비교형. 한국어 키워드와 묶어 한 편으로 제작",
-        "target": "해외축구 팬",
-        "fun_score": 4,
-        "risk": "low",
-        "risk_note": "경기 결과는 제목에 없으므로 임의로 단정 금지"
+        "topic": "머크·모더나 맞춤형 mRNA 암 백신 방광암 2상 성과, 프리마켓 주가 40% 급등 정리",
+        "why_now": "'머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등', 'UBS 급등세 중간 결과 불확실성에 꺾일 수도' 기사",
+        "angle": "'백신 회사가 이제 암을 겨냥한다' 쉬운 설명 + '하루 만에 40%' 숫자 충격. 마지막에 UBS의 신중론을 넣어 균형 잡기",
+        "target": "주식·미국주식 투자자, 20~40대 건강·과학 관심층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "투자 권유로 오해될 수 있음. 매수·매도 추천 금지, '2상 중간 결과이며 불확실성 존재' 문구와 투자 유의 자막 필수. 의학적 효능 단정 금지"
       },
       {
         "rank": 5,
-        "keyword": "psg vs mamelodi sundowns",
+        "keyword": "정동원",
         "traffic": "200+",
         "traffic_num": 200,
         "news": [
-          "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
-          "Ferran loves a final: Spaniard fires PSG ahead against Sundowns",
-          "Paris back on top of the world!"
+          "정동원 극장가로… 군 복무 공백 달랜다",
+          "'정동원 성탄총동원 더 무비' 우주총동원과 2년 만의 재회! 12월 24일 크리스마스 이브 특별 상영",
+          "영화사그램, 정동원 성탄총동원 더 무비 24일 특별 상영"
         ],
-        "topic": "페란 토레스 선제골, PSG가 다시 세계 정상에 오른 결승전",
-        "why_now": "뉴스 제목: 'Ferran loves a final: Spaniard fires PSG ahead against Sundowns', 'Paris back on top of the world!'",
-        "angle": "'결승만 가면 득점하는 남자' 페란 토레스 드립과 PSG 우승 장면 30초 요약",
-        "target": "축구 팬, 해외축구 하이라이트 시청자",
-        "fun_score": 7,
+        "topic": "군 복무 중인 정동원, '성탄총동원 더 무비' 12월 24일 크리스마스 이브 특별 상영",
+        "why_now": "'정동원 극장가로… 군 복무 공백 달랜다', '우주총동원과 2년 만의 재회! 12월 24일 특별 상영' 기사",
+        "angle": "'군대 간 가수 대신 극장에서 만나자' 팬 공감형 정리. 팬들이 크리스마스 이브를 보낼 법한 상황극 + 상영 정보 30초 요약",
+        "target": "정동원 팬층, 트로트·중장년 및 10대 팬덤",
+        "fun_score": 6,
         "risk": "low",
-        "risk_note": ""
+        "risk_note": "상영일·내용은 기사 기준으로만 언급하고 군 복무 관련 사생활 추측은 피할 것"
       },
       {
         "rank": 6,
-        "keyword": "근로장려금",
+        "keyword": "검단신도시",
         "traffic": "200+",
         "traffic_num": 200,
         "news": [
-          "근로·자녀장려금 17일 지급... 금액 조회 방법은?",
-          "자녀장려금, 근로장려금과 다른 4가지…소득 정산 구분",
-          "오늘 2026 근로장려금 상반기 지급일"
+          "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
+          "검단IC 2028년으로 또 지연…공정률 95% 계획에 실제 6%"
         ],
-        "topic": "오늘 근로·자녀장려금 지급, 내 입금액 1분 만에 조회하는 법",
-        "why_now": "뉴스 제목: '근로·자녀장려금 17일 지급... 금액 조회 방법은?', '자녀장려금, 근로장려금과 다른 4가지'",
-        "angle": "'오늘 통장 확인해보세요' 알림형 정보 쇼츠. 근로장려금과 자녀장려금 차이 4가지를 짧게 비교",
-        "target": "저소득 근로자, 자영업자, 육아 가구 30~50대",
-        "fun_score": 6,
-        "risk": "low",
-        "risk_note": "금액·자격 조건은 국세청 공식 안내 기준으로 확인 필요"
+        "topic": "검단IC 공정률 계획 95%인데 실제 6%? 또 밀린 검단신도시 교통 사업",
+        "why_now": "'검단IC 2028년으로 또 지연…공정률 95% 계획에 실제 6%', '연내 착공 계획 연결도로 예산 문제로 내년으로' 기사",
+        "angle": "'계획 95% vs 실제 6%' 숫자 비교 중심 '이게 왜 난리냐면' 형식. 입주민 입장 상황극으로 출퇴근 불편을 공감형으로 표현",
+        "target": "인천·수도권 거주자, 부동산·내집마련 관심층",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "지역 현안과 행정 비판이 얽혀 있어 특정 기관·인물 비난 금지. 기사에 없는 지연 사유나 집값 전망은 추가하지 말 것"
       },
       {
         "rank": 7,
-        "keyword": "psg",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "keyword": "전인화",
+        "traffic": "200+",
+        "traffic_num": 200,
         "news": [
-          "PSG : l’ouverture du score de Ferran Torres face au Mamelodi",
-          "DIRECT - Finale de la Coupe Intercontinentale : PSG - Mamelodi Sundowns",
-          "PSG : comme le Real Madrid et l'AC Milan"
+          "전인화, 30년 넘게 함께 산 시어머니의 유언에 뭉클. 시어머니 레시피로 만드는 [가지찜무침] | KBS 261217 방송",
+          "전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑)",
+          "전인화, 아들과 방송 첫 동반 출연…장혁 닮은꼴"
         ],
-        "topic": "PSG, 레알 마드리드·AC 밀란과 어깨를 나란히 하다",
-        "why_now": "뉴스 제목: 'PSG : comme le Real Madrid et l'AC Milan', '인터콘티넨털컵 결승 PSG - Mamelodi Sundowns'",
-        "angle": "'PSG가 레알·밀란과 같은 반열에' 기록 비교형 숫자 쇼츠. 구체 기록은 확인 후 사용",
-        "target": "축구 팬",
-        "fun_score": 6,
+        "topic": "전인화 '편스토랑' 시어머니 유언 레시피와 유동근 반찬 투정 3일 파업",
+        "why_now": "'30년 넘게 함께 산 시어머니의 유언에 뭉클, 가지찜무침', '유동근 반찬 투정에 3일간 파업', '아들과 방송 첫 동반 출연' 기사",
+        "angle": "'반찬 투정에 3일 파업' 부부 에피소드로 웃음 시작 → 시어머니 레시피 이야기로 뭉클하게 마무리하는 웃음+감동 구조",
+        "target": "30~60대 여성, 가족·요리 예능 시청층",
+        "fun_score": 7,
         "risk": "low",
-        "risk_note": "제목에 구체 기록이 없으므로 수치는 공식 자료로 검증 필요"
+        "risk_note": "가족 이야기는 방송에서 공개된 내용 범위로만 다루고, 아들 외모 비교 등 사생활 평가는 피할 것"
       },
       {
         "rank": 8,
-        "keyword": "에어부산",
+        "keyword": "스타필드 빌리지 청주",
         "traffic": "100+",
         "traffic_num": 100,
         "news": [
-          "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단",
-          "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
-          "에어부산·진에어·에어서울, 연탄나눔 봉사활동"
+          "충청권 첫 스타필드 청주 상륙…5성급 호텔 결합 '차별화'",
+          "충청권 첫 스타필드 오는 18일 개점",
+          "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요"
         ],
-        "topic": "에어부산·진에어·에어서울 연탄 나눔 봉사 현장",
-        "why_now": "뉴스 제목: '에어부산·진에어·에어서울, 연탄나눔 봉사활동', '에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달'",
-        "angle": "'하늘 위 승무원이 연탄을 나르면' 훈훈한 반전 모먼트. 항공사 연탄 나눔 숫자 정리",
-        "target": "일반 대중, 항공·승무원 직업 관심층",
-        "fun_score": 3,
+        "topic": "충청권 첫 스타필드, 18일 청주 개점 — 5성급 호텔 결합이 차별점",
+        "why_now": "'충청권 첫 스타필드 오는 18일 개점', '충청권 첫 스타필드 청주 상륙…5성급 호텔 결합 차별화' 기사",
+        "angle": "'충청도 사람들 드디어 스타필드 생겼다' 지역민 반응형 상황극 + 개점 정보 요약, '이번 주말 어디 가지' 체크리스트 형식",
+        "target": "청주·충청권 거주자, 쇼핑몰·나들이 관심층",
+        "fun_score": 6,
         "risk": "low",
-        "risk_note": "기업 홍보성 이슈라 광고처럼 보이지 않게 주의"
+        "risk_note": "광고성으로 보이지 않도록 기사 확인된 정보(개점일, 호텔 결합)만 사용하고 입점 브랜드 등 미확인 정보는 언급 금지"
       },
       {
         "rank": 9,
-        "keyword": "양현종",
+        "keyword": "수익률",
         "traffic": "100+",
         "traffic_num": 100,
         "news": [
-          "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
-          "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
-          "황재균, 지연과 이혼했는데 어쩌나…김구라 “한때 유명 연예인 사로잡았을 정도”"
+          "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A - 전체 | 카드/한컷 | 멀티미디어",
+          "201조 미래대응기금 출범…여유자금 65% 국내 투자",
+          "반도체 세수 호황에 201조원 미래대응기금 출범…129조원 금융시장 운용"
         ],
-        "topic": "'라디오스타' 야구 특집, 류현진이 밝힌 다저스 협상 비화 '20초 남기고 600만 달러 더'",
-        "why_now": "뉴스 제목: '20초 남기고 600만 달러 더…류현진이 밝힌 다저스 협상 비화', '라디오스타 야구 특집 류현진·윤석민·황재균·양현종 출연'",
-        "angle": "'협상 마감 20초 전 600만 달러' 숫자 충격 포인트와 야구 레전드 토크 하이라이트",
-        "target": "야구 팬, 예능 시청자 20~40대",
-        "fun_score": 7,
+        "topic": "반도체 세수로 출범한 201조 미래대응기금, 129조는 금융시장에서 굴린다",
+        "why_now": "'반도체 세수 호황에 201조원 미래대응기금 출범', '여유자금 65% 국내 투자', '129조원 금융시장 운용' 기사",
+        "angle": "'201조가 뭔데?' 숫자 스케일 설명 → '내 월급으로 환산하면' 비교 → 수익률이 중요한 이유 한 줄. 기금 구조를 30초로 쉽게 정리",
+        "target": "재테크·경제 관심 20~40대 직장인",
+        "fun_score": 5,
         "risk": "medium",
-        "risk_note": "황재균 이혼 관련 기사는 사생활 이슈이므로 다루지 말고 야구·협상 비화 중심으로 제작"
+        "risk_note": "정책·재정 이슈라 정치적 해석으로 흐를 수 있음. 기사 수치만 인용하고 기금 운용 평가나 수익률 전망은 단정하지 말 것"
       }
     ],
     "trend_count": 10,
     "excluded": [
       {
-        "keyword": "진중권",
-        "blocked_by": "탄핵"
+        "keyword": "소방관",
+        "blocked_by": "사고"
       }
     ]
   },
-  "selected_attempt": 3,
+  "selected_attempt": 2,
   "plan": {
-    "chosen_rank": 1,
-    "reason": "검색량 1위(2000+)이고 재미 포인트도 가장 큼. QA 반영: 1) '홍명보호' 표현은 확인이 불확실해서 전부 삭제하고 뉴스 제목에 있는 '울산을 울린 팀'만 사용. 하키미와 감독 발언은 제목에 있는 내용(더 많은 우승을 원함, 감독은 대륙간 컵을 일반 경기처럼 대하길 원함)만 그대로 사용하고 새 내용은 추가하지 않음. 2) 첫 문장을 '울산 울린 팀이 PSG랑 세계 결승입니다'로 바꿔 첫 3초에 대비를 압축. 3) 장면 문장을 짧게 쪼개 전체 약 38~42초로 맞췄고, 'PSG는 평소처럼, 마멜로디는 울산 울리고 남미 눕히고 온 팀' 대비 개그를 장면 6에 배치. 4) 모든 장면에서 마멜로디 마스코트를 동일한 캐릭터 설명(둥근 노란 해, 주황 광선 테두리, 크고 둥근 검은 눈, 넓은 미소)으로 통일하고 PSG는 남색 곰 캐릭터로 통일, 고양이 삭제. 5) effector 전달 사항: 자막은 화면 하단 영역에 배치해 캐릭터 얼굴과 몸을 가리지 않게 하고, 어절 단위로 끊어서 표시할 것. 경기 스코어나 과정처럼 제목에 없는 내용은 뺐고 숫자 계산은 없음.",
-    "title": "울산 울린 팀이 PSG랑 세계 결승 갔습니다",
-    "hook": "울산 울린 팀이 PSG랑 세계 결승입니다.",
+    "chosen_rank": 3,
+    "reason": "1위 xsmb는 베트남 복권 결과라 한국 시청자와 접점이 없고 도박 홍보로 비칠 수 있어 제외했다. 2위인 이 건은 '10만원 낼 걸 1000만원', '평생 바치겠다더니 돌려달라는 전화'라는 반전 대비가 가장 웃겨서 골랐다. QA 반영: 출처와 정확한 금액(1000만원 vs 1020만원)을 이 환경에서 확인할 수 없어 실명을 모두 빼고 '지인 부모님 칠순' 익명 사연으로 바꿨고, 제목, 해시태그, 태그에서도 실명을 제거했다. 금액은 1000만원 하나로 통일했다. 계산: 1000만원 ÷ 10만원 = 100배(만 단위로 두 번 검산). 10만원에서 1000만원이 되려면 0이 두 개 더 붙으므로 '0을 두 개 더 썼다'로 설명했다. 사실은 '부모님 칠순, 축의금, 1000만원 수표, 평생 바쳐야겠다는 마음, 전화로 돌려달라'만 사용하고 그 외 디테일은 지어내지 않았다. 전화 장면은 반전 직전까지 미뤘고, 캐릭터는 주는 사람=곰, 받는 사람=토끼로 고정했다.",
+    "title": "10만원 낼 걸 1000만원 냈다? 칠순 잔치 대참사",
+    "hook": "10만원 낼 걸 1000만원을 냈습니다.",
     "bgm_mood": "funny",
-    "style": "vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame",
+    "style": "vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions, a brown bear and a white rabbit as the only characters",
     "scenes": [
       {
         "id": 1,
-        "narration": "울산 울린 팀이 PSG랑 세계 결승입니다. 이게 실화입니까.",
-        "on_screen_text": "울산 울린 팀이 결승",
-        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, holding a tiny golden trophy above its head with a surprised happy face, bright stadium lights behind it, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "10만원 낼 걸 1000만원을 냈습니다. 그것도 부모님 칠순 잔치에서요.",
+        "on_screen_text": "실화냐",
+        "image_prompt": "a big brown bear in a suit handing a single long paper check with a gold seal to a white rabbit at a festive birthday banquet, party balloons in the background, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 2,
-        "narration": "마멜로디 선다운즈. 남아공 챔피언인데요. 울산을 펑펑 울렸던 바로 그 팀입니다.",
-        "on_screen_text": "그 팀이 맞습니다",
-        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, standing proudly on a soccer field while a small orange cartoon tiger sits behind it crying big tears, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "수표 한 장 건넸을 뿐인데 0을 두 개나 더 썼어요. 무려 백 배.",
+        "on_screen_text": "무려 100배",
+        "image_prompt": "a brown bear holding a single paper check up close with wide shocked eyes, two giant glowing round zero shapes floating above the check, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 3,
-        "narration": "근데 여기서 안 멈췄어요. 남미 챔피언까지 제압하고 결승까지 올라갔습니다.",
-        "on_screen_text": "남미도 정리",
-        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and a wide smile, raising one arm in victory on a soccer field, a cartoon llama lying on the grass with swirly dizzy eyes beside it, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "받은 쪽은 눈물 펑펑. 형님, 평생 모시겠습니다!",
+        "on_screen_text": "평생 모시겠습니다",
+        "image_prompt": "a white rabbit crying happy tears with paws clasped, kneeling dramatically in front of a brown bear, a single paper check glowing in its paws, golden sparkles, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 4,
-        "narration": "결승 상대는 인터콘티넨털컵 2연패에 도전하는 PSG. 최종 보스 등장입니다.",
-        "on_screen_text": "최종 보스 PSG",
-        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown, standing proudly beside a golden trophy, dramatic stadium lighting, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "모두가 훈훈하게 박수 치던 그때, 전화가 한 통 옵니다.",
+        "on_screen_text": "그때 전화가",
+        "image_prompt": "a ringing smartphone with sound waves on a banquet table, a white rabbit holding a single paper check in the background looking curious, dramatic spotlight, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 5,
-        "narration": "하키미는 더 많은 우승을 원한대요. 근데 감독님은 이 대회도 일반 경기처럼 하라네요.",
-        "on_screen_text": "그냥 평소처럼",
-        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown, relaxing on a bench and sipping juice through a straw with a calm smile, stadium background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "저기, 그거 돌려주실 수 있을까요?",
+        "on_screen_text": "여기서 반전",
+        "image_prompt": "a brown bear awkwardly holding a phone to its ear with an embarrassed smile and sweat drops, a white rabbit frozen with a stunned face holding a single paper check, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 6,
-        "narration": "PSG는 평소처럼 하라는데, 마멜로디는 울산 울리고 남미 눕히고 온 팀이에요. 온도 차이 보세요.",
-        "on_screen_text": "온도 차이 실화",
-        "image_prompt": "A cute round yellow cartoon sun mascot with orange rays around its head, big round black eyes and fiery determined eyebrows, running fast toward the camera with speed lines, a chubby navy blue cartoon bear with a red cape and a small golden crown yawning in the far background, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "평생 모시겠다던 다짐이 전화 한 통에 시험대에 올랐습니다.",
+        "on_screen_text": "충성 위기",
+        "image_prompt": "a white rabbit with a flat comedic expression holding a single paper check tight to its chest, a tiny storm cloud above its head, a cracked heart-shaped flag beside it, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       },
       {
         "id": 7,
-        "narration": "PSG 2연패냐, 마멜로디의 반란이냐. 여러분은 누구한테 거시겠어요?",
-        "on_screen_text": "PSG냐 반란이냐",
-        "image_prompt": "A chubby navy blue cartoon bear with a red cape and a small golden crown facing a cute round yellow cartoon sun mascot with orange rays and big round black eyes across a golden trophy, tense playful standoff, bright stadium, vibrant 3D cartoon, soft lighting, bright colors, high detail, cute characters, wide shot with empty space at the bottom of the frame"
+        "narration": "돌려준다 vs 받은 사람이 임자. 당신의 선택은?",
+        "on_screen_text": "너라면?",
+        "image_prompt": "a brown bear and a white rabbit on opposite sides pulling a single paper check like a tug of war, comedic sweat drops flying, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, cute exaggerated expressions"
       }
     ],
-    "description": "울산을 울렸던 남아공 챔피언 마멜로디가 남미 챔피언을 제압하고 PSG와 인터콘티넨털컵 결승에서 맞붙습니다. PSG의 2연패냐, 마멜로디의 반란이냐!\n#PSG #마멜로디 #인터콘티넨털컵",
+    "description": "10만원 낼 걸 1000만원을 냈다면? 칠순 잔치에서 벌어진 축의금 반전 사연! 여러분이라면 돌려줄까요, 받은 사람이 임자일까요?\n#축의금 #반전사연 #쇼츠",
     "tags": [
-      "PSG",
-      "마멜로디",
-      "마멜로디선다운즈",
-      "인터콘티넨털컵",
-      "하키미",
-      "울산",
-      "축구",
-      "쇼츠"
+      "축의금",
+      "칠순",
+      "수표",
+      "1000만원",
+      "반전사연",
+      "썰",
+      "웃긴이야기",
+      "쇼츠",
+      "실시간트렌드"
     ],
-    "comment_question": "결승 승자는? PSG 2연패 vs 마멜로디의 반란, 편 갈라봅시다!"
+    "comment_question": "돌려준다 vs 받은 사람이 임자, 어느 쪽?"
   },
   "production": {
     "image_providers": {
@@ -438,60 +424,60 @@
     }
   },
   "effects": {
-    "duration": 49.87,
+    "duration": 35.69,
     "tts_provider": "edge",
     "voice": "ko-KR-SunHiNeural",
-    "bgm": "Hep Cats",
+    "bgm": "Sneaky Snitch",
     "bgm_mood": "funny",
-    "bgm_credit": "Music: \"Hep Cats\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+    "bgm_credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
   },
   "storyboard": [
     {
       "id": 1,
-      "narration": "울산 울린 팀이 PSG랑 세계 결승입니다. 이게 실화입니까.",
-      "on_screen_text": "울산 울린 팀이 결승",
+      "narration": "10만원 낼 걸 1000만원을 냈습니다. 그것도 부모님 칠순 잔치에서요.",
+      "on_screen_text": "실화냐",
       "image": "runs/2026-12-17/scene_01.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 2,
-      "narration": "마멜로디 선다운즈. 남아공 챔피언인데요. 울산을 펑펑 울렸던 바로 그 팀입니다.",
-      "on_screen_text": "그 팀이 맞습니다",
+      "narration": "수표 한 장 건넸을 뿐인데 0을 두 개나 더 썼어요. 무려 백 배.",
+      "on_screen_text": "무려 100배",
       "image": "runs/2026-12-17/scene_02.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 3,
-      "narration": "근데 여기서 안 멈췄어요. 남미 챔피언까지 제압하고 결승까지 올라갔습니다.",
-      "on_screen_text": "남미도 정리",
+      "narration": "받은 쪽은 눈물 펑펑. 형님, 평생 모시겠습니다!",
+      "on_screen_text": "평생 모시겠습니다",
       "image": "runs/2026-12-17/scene_03.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 4,
-      "narration": "결승 상대는 인터콘티넨털컵 2연패에 도전하는 PSG. 최종 보스 등장입니다.",
-      "on_screen_text": "최종 보스 PSG",
+      "narration": "모두가 훈훈하게 박수 치던 그때, 전화가 한 통 옵니다.",
+      "on_screen_text": "그때 전화가",
       "image": "runs/2026-12-17/scene_04.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 5,
-      "narration": "하키미는 더 많은 우승을 원한대요. 근데 감독님은 이 대회도 일반 경기처럼 하라네요.",
-      "on_screen_text": "그냥 평소처럼",
+      "narration": "저기, 그거 돌려주실 수 있을까요?",
+      "on_screen_text": "여기서 반전",
       "image": "runs/2026-12-17/scene_05.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 6,
-      "narration": "PSG는 평소처럼 하라는데, 마멜로디는 울산 울리고 남미 눕히고 온 팀이에요. 온도 차이 보세요.",
-      "on_screen_text": "온도 차이 실화",
+      "narration": "평생 모시겠다던 다짐이 전화 한 통에 시험대에 올랐습니다.",
+      "on_screen_text": "충성 위기",
       "image": "runs/2026-12-17/scene_06.jpg",
       "provider": "cloudflare"
     },
     {
       "id": 7,
-      "narration": "PSG 2연패냐, 마멜로디의 반란이냐. 여러분은 누구한테 거시겠어요?",
-      "on_screen_text": "PSG냐 반란이냐",
+      "narration": "돌려준다 vs 받은 사람이 임자. 당신의 선택은?",
+      "on_screen_text": "너라면?",
       "image": "runs/2026-12-17/scene_07.jpg",
       "provider": "cloudflare"
     }
@@ -500,7 +486,7 @@
   "video_file": "videos/2026-12-17.mp4",
   "upload": {
     "status": "skipped",
-    "reason": "YT_* 시크릿 없음"
+    "reason": "QA 불합격"
   },
-  "finished_at": "2026-12-17T03:36:34+09:00"
+  "finished_at": "2026-12-17T23:47:18+09:00"
 }
