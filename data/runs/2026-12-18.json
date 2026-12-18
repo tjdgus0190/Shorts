@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-18",
+  "status": "success",
+  "started_at": "2026-12-18T23:28:22+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-18T23:28:22+09:00",
+      "note": "",
+      "seconds": 21.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-18T23:28:43+09:00",
+      "note": "",
+      "seconds": 19.0
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-18T23:29:02+09:00",
+      "note": "",
+      "seconds": 47.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-18T23:29:49+09:00",
+      "note": "",
+      "seconds": 47.7
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-18T23:30:37+09:00",
+      "note": "1차",
+      "seconds": 16.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-18T23:30:54+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 16.8
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-18T23:31:10+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 37.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-18T23:31:48+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 39.0
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-18T23:32:27+09:00",
+      "note": "2차",
+      "seconds": 15.2
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-18T23:32:42+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 60,
+        "hook": 66,
+        "clarity": 76,
+        "visual": 62,
+        "subtitle": 76,
+        "safety": 80
+      },
+      "overall": 68,
+      "pass": false,
+      "issues": [
+        "첫 프레임(씬1)의 동전에 비트코인(₿) 마크가 찍혀 있음. '천원' 내용과 어긋나고 암호화폐 광고처럼 보일 수 있음.",
+        "씬1 배경이 스케이트장이 아니라 눈 덮인 거리처럼 보임. 프롬프트의 ice rink가 잘 반영되지 않음.",
+        "씬3 여우는 주머니를 뒤집어 보이지 않고 앞치마 같은 걸 잡고 서 있음. 뒤의 빛나는 링크도 안 보여서 '빈 주머니' 개그가 전달되지 않음.",
+        "씬5는 곰 마스코트 둘과 리본뿐이라 시장 개장식이라는 맥락이 약함. 오세훈 시장 참석 언급은 확인 필요(최신 보도 기준으로 검증 권장).",
+        "씬7 펭귄은 스케이트가 아니라 썰매나 스키 같은 이상한 도구를 타고 있고, 우측 구석에 작은 워터마크 같은 흔적이 있음.",
+        "중간 장면에서 동물 캐릭터가 정면 정자세로 서 있는 컷이 많아 재미와 움직임이 부족함. 반전(엉덩방아) 장면의 임팩트는 프레임상 확인되지 않음.",
+        "하단 자막이 캐릭터 몸통을 일부 가림(씬1, 씬3). 가독성은 양호함.",
+        "44초는 쇼츠 길이로 무난하지만 정보가 얕고 후반 드립 밀도가 낮아 이탈 가능성이 있음."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 다음을 개선하면 좋음. 1) 동전 이미지 프롬프트에 'Korean 1000 won' 대신 'plain silver coin, no symbols, no text'를 넣어 ₿ 같은 마크를 막고, 얼음 링크가 분명히 보이도록 'ice skating rink with rink boards and skates'를 명시. 2) 씬3은 'pockets turned inside out'을 강조하고, 씬7은 'ice skates on blades'로 도구를 정확히 지정. 3) 훅을 '천원'이라는 숫자 대비(커피 한 잔 vs 스케이트장)로 더 세게 던지면 첫 3초 이탈이 줄어듦. 4) 엉덩방아 씬에 효과음이나 줌인을 넣어 반전 타이밍을 살리기. 5) 시장 참석 언급은 출처를 확인하거나, 부담되면 '개장식도 열렸대' 정도로 완화."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 60,
+        "hook": 70,
+        "clarity": 80,
+        "visual": 72,
+        "subtitle": 68,
+        "safety": 90
+      },
+      "overall": 71,
+      "pass": true,
+      "issues": [
+        "마지막 프레임(f3) 왼쪽 배경에 'T COUL' 같은 깨진 영문 글자가 보임. 이미지 생성 때 생긴 글자 깨짐이라 업로드 시 눈에 띌 수 있음",
+        "노란 강조 자막이 화면 중앙~하단에 놓여 캐릭터 몸통과 소품을 가림. f0은 펭귄 배, f1은 여우가 든 동전, f3은 펭귄 몸통을 덮음",
+        "상단 on_screen_text 박스와 하단 자막이 동시에 떠서 글자가 중복되고 화면이 복잡함",
+        "씬 1의 펭귄이 든 동전은 빈 은색 원판이라 '천원'이라는 맥락이 약함. 씬 3의 동전은 '1'만 보이고 천원으로 읽히지 않음",
+        "f1의 여우는 주머니를 뒤집은 모습이 아니고 발 모양도 어색함. 장면 3의 '주머니 탈탈' 연출이 불일치",
+        "내용이 '천원, 도심 한복판, 개장식' 정보 나열에 가깝고, 반전(엉덩방아)은 있으나 드립이 약해 재미가 중간 수준",
+        "길이가 40초라 쇼츠로는 약간 긺. 씬 4의 '개장식도 열렸대'는 문장이 어색하게 끊기고 중간 이탈 위험이 있음",
+        "'서울광장 스케이트장 이용료 천원'과 개장 시점은 확인 필요. 이번 시즌 요금이 다를 수 있으니 업로드 전 공식 공지를 확인할 것"
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 개선하면 좋겠음. (1) 자막을 화면 하단 안전영역으로 내리고 상단 박스 텍스트와 중복되지 않게 정리할 것. (2) 씬 6 이미지는 배경 글자 깨짐을 막으려고 프롬프트에 'no text, no letters, no signage'를 넣어 다시 생성할 것. (3) 동전에 '1000'이 읽히게 하거나 숫자 없는 무지 동전을 유지할 것. (4) 다음 기획에서는 초반 3초 훅 뒤에 반전을 더 일찍 넣고(엉덩방아 개그 비중 확대), 정보 나열을 줄여 전체 길이를 30초 안팎으로 줄일 것. (5) 업로드 전 서울광장 스케이트장 요금·개장 일정을 공식 공지로 확인할 것."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘 트렌드는 서울광장 천원 스케이트장과 스타필드 크리스마스 팝업 같은 연말 나들이 소재, 베스티 13년 만의 역주행 1위, 스포츠 스타 아내와 연상 연인 이야기 같은 연예 화제가 중심입니다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "시장",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "이용료 천원! 서울광장 스케이트장, 행사부터 꿀팁까지",
+          "[동정] 오세훈 서울시장, 서울광장 스케이트장 개장식 참석",
+          "도심 속에서 즐기는 스케이팅"
+        ],
+        "topic": "이용료 천원! 서울광장 스케이트장 개장, 이 가격에 이 위치가 실화?",
+        "why_now": "'서울광장 스케이트장 이용료 천원', '오세훈 서울시장 개장식 참석' 등 개장 소식이 보도됨",
+        "angle": "'천원으로 할 수 있는 겨울 놀이' 상황극과 가격 비교(커피·편의점 간식 vs 스케이트장). 도심 한복판 스케이팅 영상에 꿀팁 30초 정리를 붙인 형식",
+        "target": "10~30대, 연말 데이트·가족 나들이 코스를 찾는 사람",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "개장식에 시장이 참석했다는 사실만 언급하고 정치색 있는 해석은 피할 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "xsmb",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Phân tích thống kê XSMB Thứ 7 Ngày 19/12/2026 - Chốt Số Vàng May Mắn",
+          "kết quả xổ số miền bắc ngày 21 tháng 8",
+          "kết quả xổ số trực tiếp miền bắc thứ 6 - Ứng dụng trên Google Play"
+        ],
+        "topic": "베트남 북부 복권(XSMB) 결과 검색이 한국에서도 뜨는 이유",
+        "why_now": "뉴스 제목이 모두 베트남어 복권 결과·번호 분석 글로, 한국 이슈와 직접 관련된 근거가 없음",
+        "angle": "한국 이슈로 풀 근거가 부족해 제작 비추천. 굳이 한다면 '검색어 1위인데 정체를 모르겠는 키워드' 정도의 가벼운 소재",
+        "target": "해당 없음",
+        "fun_score": 2,
+        "risk": "high",
+        "risk_note": "복권·도박 성격 콘텐츠이고 번호 예측 글이 많아 도박 조장으로 오해될 수 있음. 제작 제외 권장"
+      },
+      {
+        "rank": 3,
+        "keyword": "스타필드 하남",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "BYD코리아, 스타필드 하남서 '크리스마스 빌리지' 팝업 운영",
+          "BYD코리아, 스타필드 하남서 전기차·플러그인 하이브리드차 팝업 전시",
+          "'10돌' BYD코리아, 동갑내기 '라이언' 태운 씨라이언7 눈길..크리스마스 팝업 연다"
+        ],
+        "topic": "스타필드 하남에 BYD 크리스마스 빌리지 팝업이 떴다",
+        "why_now": "BYD코리아가 스타필드 하남에서 크리스마스 빌리지 팝업을 열고 씨라이언7 등을 전시한다는 보도",
+        "angle": "'쇼핑몰 갔다가 전기차 구경하게 된 사람' 상황극. 팝업 분위기와 전시 차량을 30초로 훑는 현장 브이로그형",
+        "target": "20~40대, 주말 나들이 계획 중인 가족·커플",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "기업 홍보성 팝업이라 광고처럼 보일 수 있음. 협찬이 아니면 특정 브랜드 칭찬 일색은 피할 것"
+      },
+      {
+        "rank": 4,
+        "keyword": "기성용",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "‘기성용♥’ 한혜진, 축구선수 아내 14년 차인데…“오프사이드도 몰라”",
+          "한혜진은 14년 마음고생, 야노 시호는 남편 은퇴에 뭉클…스포츠 스타 아내의 무게 [Oh!쎈 이슈]",
+          "남편이 축구선수 기성용인데…결혼 14년 차 한혜진 “아직도 축구 몰라”"
+        ],
+        "topic": "결혼 14년 차 한혜진 \"아직도 오프사이드를 몰라요\"",
+        "why_now": "한혜진이 축구선수 아내 14년 차인데도 오프사이드를 모른다고 말한 것이 보도됨",
+        "angle": "'축구선수 아내가 오프사이드를 모르면 생기는 일' 상황극과 공감 드립. 스포츠 스타 아내들의 고충이라는 기사 흐름도 함께 활용",
+        "target": "20~40대 부부·커플, 축구 팬",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "실존 인물의 결혼 생활 이야기이므로 조롱이나 불화 암시는 금지하고 발언 내용만 가볍게 다룰 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "스테파니",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
+          "애정 이상 無…스테파니, 23세 연상 ♥브래디 앤더슨 최초 공개 (미우새)",
+          "스테파니, ♥23세 연상 美 남친과 한국 데이트…거침없는 스킨십에 깜짝 (미우새)"
+        ],
+        "topic": "스테파니, 23세 연상 미국인 남친 '미우새'에서 첫 공개",
+        "why_now": "스테파니가 23세 연상 브래디 앤더슨과의 교제를 미우새에서 공개했고, '엄마와 4살 차'라는 제목이 화제",
+        "angle": "'숫자로 보는 이 커플' 정리와 방송 반응 요약. 한국 데이트 장면에 대한 스튜디오 반응을 짧게 모아 소개",
+        "target": "20~40대 예능·연예 뉴스 시청자",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "실존 인물의 연애와 나이 차이는 악플이 몰리기 쉬움. 나이 차이를 비꼬거나 평가하지 말고 방송 내용만 전달할 것"
+      },
+      {
+        "rank": 6,
+        "keyword": "베스티",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "베스티, 역주행 돌풍에 13년 만에 TV 음악 방송 첫 1위",
+          "베스티, '가요대축제'서 '연애의 조건' 무대…같은 날 '뮤직뱅크' 1위까지",
+          "“키 조금 크고 강동원 살짝 닮고~” 베스티, 역주행 돌풍 타고 13년 만에 음방 첫 1위"
+        ],
+        "topic": "베스티, 13년 만에 음방 1위! '연애의 조건' 역주행 스토리",
+        "why_now": "역주행 돌풍으로 뮤직뱅크 1위를 하고 같은 날 가요대축제 무대도 올랐다는 보도",
+        "angle": "'13년 만의 1위' 타임라인 정리와 '키 조금 크고 강동원 살짝 닮고~' 가사 챌린지·밈. 노래 소개와 역주행 반전 서사를 묶은 형식",
+        "target": "10~40대 음악 팬, 추억의 노래를 찾는 사람",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 7,
+        "keyword": "나영희",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
+          "\"이걸 왜 올리나\"…나영희 빈소 사진 공개한 선배 배우에 '눈살'",
+          "한지일, 나영희 모친 빈소 사진 공개에 시끌"
+        ],
+        "topic": "나영희 모친상 빈소 사진 공개 논란, 무엇이 문제였나",
+        "why_now": "한지일이 나영희 모친상 빈소와 상주 모습을 SNS에 올려 비판받고 공개 사과했다는 보도",
+        "angle": "제작 비추천. 다룬다면 '조문 예절과 SNS 올리기 전 체크할 것' 같은 일반 교훈형으로 하고 당사자 실명 언급은 최소화",
+        "target": "30~50대, SNS 에티켓에 관심 있는 사람",
+        "fun_score": 3,
+        "risk": "high",
+        "risk_note": "상중인 유족과 실존 인물이 얽힌 사안이라 재미 요소로 소비하기 부적절함. 드립 금지, 제작 보류 권장"
+      },
+      {
+        "rank": 8,
+        "keyword": "포항시",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+          "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
+          "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차"
+        ],
+        "topic": "포항 도시숲 7곳, 탄소배출권 승인 지자체 최다",
+        "why_now": "포항 도시숲 7곳이 탄소배출권 외부사업으로 승인됐고, 온실가스 흡수량이 지자체 중 최다라는 보도",
+        "angle": "'나무가 돈 버는 시대' 식으로 도시숲 승인 내용을 30초에 정리하고, 승인 규모와 감축량 숫자를 쉽게 비교해 보여주는 형식",
+        "target": "20~40대, 환경·지역 뉴스에 관심 있는 사람",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "기사마다 수치 표기(96t, 2880톤 등)가 달라 기간·기준을 확인한 뒤 사용할 것"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "평창군",
+        "blocked_by": "사고"
+      },
+      {
+        "keyword": "도박",
+        "blocked_by": "사망"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 500+로 후보 중 가장 높고 재미 점수도 7로 같거나 높음. 천원이라는 숫자 자체가 훅이 되고 엉덩방아 공감 드립을 붙이기 좋음. QA 피드백 반영: 훅을 천원 대비로 강화, 시장 참석은 개장식도 열렸다는 정도로 완화, 동전은 아무 무늬 없는 은색 동전으로 지정, 링크와 스케이트 도구를 명시, 엉덩방아 장면은 쿵 효과음과 클로즈업 줌인으로 반전 타이밍 강조. 사실은 제목에 있는 서울광장 스케이트장, 이용료 천원, 개장식, 도심 스케이팅만 사용. 계산 없음.",
+    "title": "커피 한 잔도 못 사는 천원으로 스케이트를? 서울광장 난리",
+    "hook": "커피 한 잔도 못 사는 천원으로 스케이트를 탄다고? 이거 실화냐.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, bright winter colors, high detail, cute characters",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "커피 한 잔도 못 사는 천원으로 스케이트를 탄다고? 이거 실화냐.",
+        "on_screen_text": "천원 실화냐",
+        "image_prompt": "a shocked cute penguin holding one plain smooth silver coin with a blank surface, wide eyes, standing in front of an ice skating rink with rink boards, winter city background"
+      },
+      {
+        "id": 2,
+        "narration": "서울광장 스케이트장이 개장했는데 이용료가 딱 천원이야.",
+        "on_screen_text": "이용료 천원",
+        "image_prompt": "a cheerful outdoor ice skating rink with rink boards in the middle of a city plaza, grand opening ribbon, happy cartoon skaters, snowy evening"
+      },
+      {
+        "id": 3,
+        "narration": "주머니 탈탈 털어도 천원이면 끝이야. 근데 그걸로 겨울을 통째로 즐긴대.",
+        "on_screen_text": "가성비 미쳤다",
+        "image_prompt": "a cute cartoon fox with both pockets turned inside out, holding one plain silver coin, looking amazed, a sparkling ice skating rink with rink boards glowing behind it"
+      },
+      {
+        "id": 4,
+        "narration": "위치는 도심 한복판. 빌딩 숲 사이에서 스케이팅이라니 영화 주인공 각이지. 개장식도 열렸대.",
+        "on_screen_text": "도심 한복판",
+        "image_prompt": "a graceful cartoon rabbit wearing ice skates gliding on an ice skating rink with rink boards, surrounded by tall glowing city buildings, ribbon and confetti, dramatic movie-style lighting"
+      },
+      {
+        "id": 5,
+        "narration": "근데 반전은 우리 현실이야. 스케이트 신고 일어서는 순간 쿵. 엉덩방아부터 배우게 돼.",
+        "on_screen_text": "여기서 반전",
+        "image_prompt": "dramatic close-up of a clumsy cartoon hamster wearing ice skates slipping on ice with legs in the air, stars spinning above its head, funny exaggerated expression, rink boards behind"
+      },
+      {
+        "id": 6,
+        "narration": "천원에 엉덩방아까지 포함이면 가성비 끝판왕. 너는 타는 파야, 구경하는 파야?",
+        "on_screen_text": "타냐 구경하냐",
+        "image_prompt": "split scene, a happy penguin on ice skates with shiny blades gliding on the left, a cat wrapped in a scarf holding hot cocoa on a bench beside the rink boards on the right"
+      }
+    ],
+    "description": "서울광장 스케이트장 이용료가 천원! 커피 한 잔도 못 사는 돈으로 도심 한복판에서 겨울을 즐길 수 있대요. 엉덩방아는 덤일지도?\n여러분은 타는 파? 구경하는 파?\n#서울광장스케이트장 #천원 #겨울나들이",
+    "tags": [
+      "서울광장스케이트장",
+      "스케이트장",
+      "천원",
+      "서울광장",
+      "겨울나들이",
+      "연말데이트",
+      "쇼츠",
+      "오늘의이슈"
+    ],
+    "comment_question": "너는 직접 타는 파 vs 벤치에서 구경하는 파? 엉덩방아 몇 번까지 가능?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 40.21,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Scheming Weasel faster",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Scheming Weasel faster\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "커피 한 잔도 못 사는 천원으로 스케이트를 탄다고? 이거 실화냐.",
+      "on_screen_text": "천원 실화냐",
+      "image": "runs/2026-12-18/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "서울광장 스케이트장이 개장했는데 이용료가 딱 천원이야.",
+      "on_screen_text": "이용료 천원",
+      "image": "runs/2026-12-18/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "주머니 탈탈 털어도 천원이면 끝이야. 근데 그걸로 겨울을 통째로 즐긴대.",
+      "on_screen_text": "가성비 미쳤다",
+      "image": "runs/2026-12-18/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "위치는 도심 한복판. 빌딩 숲 사이에서 스케이팅이라니 영화 주인공 각이지. 개장식도 열렸대.",
+      "on_screen_text": "도심 한복판",
+      "image": "runs/2026-12-18/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "근데 반전은 우리 현실이야. 스케이트 신고 일어서는 순간 쿵. 엉덩방아부터 배우게 돼.",
+      "on_screen_text": "여기서 반전",
+      "image": "runs/2026-12-18/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "천원에 엉덩방아까지 포함이면 가성비 끝판왕. 너는 타는 파야, 구경하는 파야?",
+      "on_screen_text": "타냐 구경하냐",
+      "image": "runs/2026-12-18/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-18/thumbnail.jpg",
+  "video_file": "videos/2026-12-18.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-18T23:32:42+09:00"
+}

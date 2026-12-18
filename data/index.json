@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-18",
+    "status": "success",
+    "title": "커피 한 잔도 못 사는 천원으로 스케이트를? 서울광장 난리",
+    "overall": 71,
+    "qa_attempts": 2,
+    "thumbnail": "runs/2026-12-18/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 40.21
+  },
+  {
     "date": "2026-12-17",
     "status": "qa_failed",
     "title": "10만원 낼 걸 1000만원 냈다? 칠순 잔치 대참사",
