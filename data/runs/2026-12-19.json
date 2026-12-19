@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-19",
+  "status": "success",
+  "started_at": "2026-12-19T22:39:44+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-19T22:39:44+09:00",
+      "note": "",
+      "seconds": 22.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-19T22:40:07+09:00",
+      "note": "",
+      "seconds": 19.5
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-19T22:40:26+09:00",
+      "note": "",
+      "seconds": 25.5
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-19T22:40:52+09:00",
+      "note": "",
+      "seconds": 26.8
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-19T22:41:19+09:00",
+      "note": "1차",
+      "seconds": 20.8
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-19T22:41:40+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 19.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-19T22:41:59+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 24.5
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-19T22:42:24+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 26.8
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-19T22:42:50+09:00",
+      "note": "2차",
+      "seconds": 17.3
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-19T22:43:08+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 60,
+        "hook": 65,
+        "clarity": 75,
+        "visual": 68,
+        "subtitle": 65,
+        "safety": 85
+      },
+      "overall": 68,
+      "pass": false,
+      "issues": [
+        "fun: 대본이 '대기의 강 예보 → 제설차 → 동네 대비'로 이어지는 뉴스 나열 톤입니다. 재미 포인트는 5번 장면의 '제설차가 먼저 출근해요' 드립 하나뿐이고, 반전이나 클라이맥스가 없습니다.",
+        "hook: '하늘에 강이 흐른다는데 미국이 난리'라는 문장은 호기심은 주지만 구체성이 약합니다. '난리'의 실체(카테고리 3 등급, 크리스마스 전 폭풍)는 2번 장면에서야 나옵니다. 또 1번 장면의 강은 하늘이 아니라 땅 위 계곡에 흐르는 것처럼 보여서, 훅의 '하늘에 강'이 화면에서 전달되지 않습니다.",
+        "visual: 2번 장면(f1)만 어둡고 사실적인 판타지 화풍이라 나머지 3D 카툰 톤과 어긋납니다. 올빼미 옆 나뭇가지에는 눈 모양 옹이가 있어 기괴합니다.",
+        "visual: 6번 장면(f3)에서 여우의 빨간 '반대' 표지가 자막에 가려지고 손에 든 모습도 분명하지 않아 찬성 vs 반대 구도가 약합니다.",
+        "visual: 정사각형에 가까운 이미지를 세로 프레임 중앙에 넣고 위아래를 블러로 채워서, 화면 활용도가 낮고 상하단 빈 공간이 큽니다.",
+        "subtitle: 하단 자막이 캐릭터의 몸통과 발 위에 겹칩니다. f2에서는 토끼 발과 삽을, f3에서는 라쿤과 여우의 몸통 및 표지를 가립니다.",
+        "subtitle: 상단 on_screen_text 박스가 이미지 경계에 걸쳐 있고(f1), 검은 박스 스타일이라 투박합니다.",
+        "clarity: 2번 장면에서 '카테고리 3'이 무슨 뜻인지 설명이 없습니다. 3번 장면의 '스노퀄미 패스'와 4번 장면의 '컬럼비아강' 같은 지명은 한국 시청자에게 낯설고 장면별 연결도 약합니다. (카테고리 등급 자체는 대기의 강 규모 척도에 실제로 있습니다.)",
+        "description: 설명란은 '30초로 정리'라고 쓰여 있지만 실제 길이는 41.9초입니다. 쇼츠 길이로는 허용 범위지만 문구는 수정해야 합니다.",
+        "사실 확인 필요: 대본의 '크리스마스 전에 온다', '스노퀄미 패스 제설 작업' 같은 구체적 날씨 정보는 출처로 검증하지 못했습니다. 업로드 전에 기상 예보와 맞는지 확인이 필요합니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "대본의 재미와 훅을 보강해 주세요. (1) 훅은 '지금 미국 하늘에 강이 흐르고 있고, 등급(카테고리 3)까지 있다'처럼 가장 놀라운 사실을 첫 문장에 바로 넣으세요. (2) 정보를 나열하는 구조를 버리고 '하늘에서 강이 쏟아져도 제설차는 출근한다' 같은 하나의 웃음 구도로 재구성하세요. 3~4번 장면은 합치거나 줄이고, 마지막에 반전이나 짧은 드립을 넣으세요. (3) '카테고리 3'은 '태풍처럼 등급이 있다' 정도로 한 줄 설명을 붙이고, 낯선 지명은 줄이거나 '미국 북서부'로 통일하세요. (4) 설명란의 '30초' 표기는 실제 길이에 맞게 고치세요. 참고로 producer는 2번 장면을 3D 카툰 톤으로 다시 생성하고 1번 장면에는 하늘에 강이 흐르는 구도를 분명히 넣어야 합니다. effector는 하단 자막을 캐릭터 얼굴과 소품을 가리지 않는 위치로 옮겨야 합니다."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 62,
+        "hook": 70,
+        "clarity": 78,
+        "visual": 60,
+        "subtitle": 75,
+        "safety": 90
+      },
+      "overall": 70,
+      "pass": true,
+      "issues": [
+        "장면 1 (훅 프레임): 기획은 '하늘에 흐르는 강'인데, 실제 이미지는 눈밭 위 지상의 강이다. 비버는 햄스터·마멋처럼 보인다. 첫 3초의 핵심 개념(하늘의 강)이 화면에 전달되지 않는다.",
+        "장면 2: 대기의 강이 폭포처럼 올빼미 밑으로 떨어지는 모습으로 그려졌고, 보름달이 눈에 띈다. '수증기 강이 폭풍 구름을 타고 온다'는 설명과 어긋난다. 메달은 달려 있지만 '등급'이 시각적으로 드러나지 않는다.",
+        "장면 5: 하늘에서 내려오는 강이 가는 파란 리본 같고, 선물 상자가 끝에 붙어 있어 어색하다. 라쿤은 이미 선물 상자를 들고 있어 '선물 아니고 강'이라는 농담과 시각 연출이 충돌한다.",
+        "영상이 43.7초로 쇼츠치고 긴 편인데 정보량이 적어 중반(장면 3~4)에서 이탈할 수 있다.",
+        "웃음 포인트는 장면 4의 '이불이 안 놔준다'와 장면 5의 선물 드립뿐이다. 반전이 약하고 뉴스 요약 톤이 남아 있어 재미가 중간 수준이다.",
+        "상단 on_screen_text의 검은 박스와 하단 자막이 동시에 나온다. 위아래 블러 레터박스와 겹쳐 화면이 다소 답답하다. 하단 자막은 이미지 위에 얹혀 있지만 읽기에는 문제없다.",
+        "확인 필요: 카테고리 3 등급, 크리스마스 전 미국 북서부 도달, 제설차 출동이 실제 뉴스와 일치하는지 날짜와 출처를 확인해야 한다. 대기의 강 등급이 1~5단계라는 점 자체는 맞는 설명이다.",
+        "TTS는 edge, 이미지는 cloudflare 6장으로 placeholder나 mock은 아니다."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 개선 여지가 있다. (1) 장면 1 프롬프트를 'river made of clouds floating in the sky, ground far below, no ground river'처럼 지상 강이 나오지 않게 바꾸고, 비버는 'beaver with flat tail and buck teeth'로 특징을 명시한다. (2) 장면 5는 라쿤이 빈손으로 하늘의 강을 올려다보게 해서 '선물 아니고 강'의 허탈함을 살린다. (3) 대본을 35초 안팎으로 줄이고 첫 문장 직후에 반전 한 줄을 넣어 리듬을 올린다. (4) 장면 2에는 '카테고리 3' 숫자 배지나 등급표를 화면에 넣어 등급 개념을 시각화한다. (5) 업로드 전에 카테고리 3과 일정이 최신 뉴스와 맞는지 확인한다."
+    }
+  ],
+  "marketer": {
+    "summary": "오늘 트렌드는 해외 한파·폭풍 날씨, 프리미어리그 브렌트퍼드-뉴캐슬전과 김지수 출전 여부, 이정재의 피부 공개, 종합소득세 예약신고 도입, 한고은 부부의 도시락 다이어트로 나뉩니다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "weather tomorrow",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
+          "A category 3 atmospheric river is forecast to hit the Northwest before Christmas",
+          "Communities along Columbia River in WA, OR prepare for possible snowfall"
+        ],
+        "topic": "미국 북서부에 크리스마스 전 대형 폭풍(카테고리 3 대기의 강)이 온다는데, 눈 치우는 제설차 영상 30초 정리",
+        "why_now": "스노퀄미 패스 제설 작업, 크리스마스 전 북서부에 카테고리 3 대기의 강 예보, 컬럼비아강 일대 적설 대비 뉴스",
+        "angle": "\"내일 날씨 검색했더니 이런 일이?\" 식으로 제설차 영상과 대기의 강 개념을 30초로 정리하고, 한국 겨울과 비교하는 드립을 얹는 형식",
+        "target": "10~30대 해외 날씨·재난 영상 관심층, 연말 해외여행 계획자",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "해외 재난 상황이므로 피해를 가볍게 조롱하지 않고 날씨 현상 위주로 다룰 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "브렌트퍼드 대 뉴캐슬",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
+          "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
+          "브렌트포드 대 뉴캐슬: 프리미어 리그 4위권 경쟁이 더욱 치열해지고 있다."
+        ],
+        "topic": "김지수, 뉴캐슬전 교체 명단 포함…올 시즌 첫 EPL 출전 가능할까",
+        "why_now": "국가대표 센터백 김지수가 뉴캐슬전 교체 명단에 포함됐고 박승수는 완전 제외됐다는 보도, 4위권 경쟁 치열",
+        "angle": "\"벤치에서 대기 중인 김지수, 오늘 나올까?\" 상황극과 팬 기대 포인트를 묶은 30초 경기 전 체크 쇼츠",
+        "target": "20~40대 남성 축구팬, 해외축구 커뮤니티 이용자",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "선수 출전 여부는 경기 결과에 따라 달라지므로 단정하지 말고, 박승수 제외 내용은 비난 없이 사실만 언급"
+      },
+      {
+        "rank": 3,
+        "keyword": "이정재",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
+          "이정재, 박살난 피부 상태 공개… “참담한 심정” [DA피플]",
+          "\"참담한 심정\" 이정재, 10년만 결별 후폭풍..나연에게도 오지랖? 연예계 '얼굴' 걱정 [Oh!쎈 이슈]"
+        ],
+        "topic": "이정재, 붓고 붉어진 얼굴 공개하며 화장품 사업에 뛰어든 이유",
+        "why_now": "\"참담한 심정\"이라며 피부 상태를 공개했고 화장품 사업에 뛰어든 이유가 기사화됨",
+        "angle": "\"배우가 얼굴 공개까지 한 이유\"를 기사 제목 기준으로 짚고, 피부 고민 공감 포인트로 풀어 가는 형식",
+        "target": "20~40대 여성, 스킨케어 관심층, 이정재 팬",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "실존 인물의 외모·사업 이슈이므로 조롱 금지, 결별 관련 제목은 사생활이라 다루지 말고 피부·사업 내용만 사용"
+      },
+      {
+        "rank": 4,
+        "keyword": "погода завтра",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [],
+        "topic": "러시아어 '내일 날씨' 검색 급증, 한국에서 왜 뜰까",
+        "why_now": "제공된 뉴스 제목이 없어 구체적 이슈 확인 불가",
+        "angle": "근거 없는 이슈 단정은 피하고, 연말 한파 시기 날씨 검색 트렌드로 가볍게 묶는 보조 소재로만 활용 권장",
+        "target": "일반 시청자",
+        "fun_score": 2,
+        "risk": "low",
+        "risk_note": "뉴스 근거가 없어 사실을 지어낼 위험이 있으므로 단독 제작은 비추천, 'weather tomorrow' 소재와 통합 권장"
+      },
+      {
+        "rank": 5,
+        "keyword": "스완지 시티 대 프레스턴 노스 엔드",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Stephen Eustaquio | I'm really enjoying my football",
+          "Swans boss demands tempo - whether facing Preston or Man City",
+          "Swansea Hosts Preston in Championship Clash on December 19"
+        ],
+        "topic": "스완지 vs 프레스턴 챔피언십 경기, 감독이 맨시티전과 똑같이 템포를 요구한 이유",
+        "why_now": "Swans 감독이 프레스턴전이든 맨시티전이든 템포를 요구했다는 기사, 12월 19일 챔피언십 경기",
+        "angle": "\"상대가 누구든 똑같다\"는 감독 발언을 중심으로 한 경기 프리뷰와 유로파 영역 밖 챔피언십 입문 포인트 30초 정리",
+        "target": "해외축구 마니아, 챔피언십 팬",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": "뉴스 제목이 영문이라 세부 내용은 지어내지 말고 제목에 있는 발언만 인용"
+      },
+      {
+        "rank": 6,
+        "keyword": "brentford vs newcastle",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
+          "Premier League live: score, updates and analysis",
+          "Premier League Free Bets & Betting Offers for Gameweek 16 - Brentford vs Newcastle"
+        ],
+        "topic": "브렌트퍼드 vs 뉴캐슬 프리뷰: 4위권 경쟁 판도와 라인업 포인트",
+        "why_now": "프리뷰·예측·라인업 기사와 16라운드 라이브 보도가 쏟아짐",
+        "angle": "\"4위권 싸움, 이 경기 하나로 뒤집힐 수도\"라는 긴장감 있는 라운드 요약, 한국어 키워드와 묶어 김지수 출전 이슈까지 연결",
+        "target": "20~40대 EPL 시청자",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "베팅 프로모션 기사는 사행성 우려가 있어 언급하지 말 것"
+      },
+      {
+        "rank": 7,
+        "keyword": "lotto result 6/45",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "No winner of ₱750.63M Ultra Lotto jackpot on Dec. 18",
+          "STL RESULT Today, December 19, 2026 Visayas, Mindanao",
+          "PCSO Lotto Results | December 18, 2026"
+        ],
+        "topic": "필리핀 울트라 로또 7억 5천만 페소 1등 당첨자 없음, 이월되면 얼마나 커질까",
+        "why_now": "12월 18일 울트라 로또 ₱750.63M 잭팟 당첨자가 없었다는 보도",
+        "angle": "\"1등이 없어서 상금이 이만큼\" 숫자 충격 비교와 \"내가 당첨되면 뭐 한다\" 상상 상황극",
+        "target": "10~40대 일반 시청자, 로또 관심층",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "한국 로또가 아닌 필리핀 결과이므로 혼동 방지 필요, 도박 조장으로 보이지 않게 표현 주의"
+      },
+      {
+        "rank": 8,
+        "keyword": "소득세",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
+          "감사원 \"종합소득세, 꼭 법정기간에 신고안해도…사전예약 가능\"",
+          "세무서 안 가도 된다…프리랜서·노인 종소세 '예약신고' 도입"
+        ],
+        "topic": "세무서 안 가도 된다, 종합소득세 '예약신고' 도입으로 150만 명 혜택",
+        "why_now": "감사원이 사전예약 신고 가능을 밝혔고 프리랜서·노인 대상 예약신고 도입 보도",
+        "angle": "\"5월마다 벌벌 떨던 프리랜서 필수 시청\" 식으로 달라진 점을 30초로 정리하고 신고 스트레스 공감 드립",
+        "target": "프리랜서, 부업러, 자영업자, 부모님 세대 가족",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "세부 신청 방법이나 기한은 제목에 없으므로 공식 안내 확인 필요, 단정적 절세 조언 금지"
+      },
+      {
+        "rank": 9,
+        "keyword": "한고은",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
+          "한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과는",
+          "‘7년 무직’ 남편, ♥한고은 위해 도시락 싼다..외조 제대로 “6개월째, 안 질려” (고은언니)"
+        ],
+        "topic": "7년 무직 남편이 한고은 위해 구운계란 200개·도시락 외조",
+        "why_now": "남편이 구운계란 200개를 머리에 이고 촬영장에 등장, 6개월째 -3kg 식단 도시락을 싸준다는 보도",
+        "angle": "\"이 정도면 외조 끝판왕\" 숫자(계란 200개, 6개월)로 보는 훈훈 상황극과 오이·파프리카 식단 소개",
+        "target": "2040 여성, 부부 예능·다이어트 관심층",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "'7년 무직' 표현은 남편을 비하하는 프레임이 될 수 있어 외조의 훈훈함 중심으로 다루고, 식단 효과는 의학적 단정 금지"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "정청래",
+        "blocked_by": "탄핵"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량 5000+로 가장 높고, 재미 포인트가 압도적으로 큰 다른 후보도 없어서 1위를 골랐습니다. QA 피드백대로 '하늘에서 강이 쏟아져도 제설차는 출근한다'를 하나의 웃음 구도로 잡고, 가장 놀라운 사실(하늘에 강, 게다가 등급)을 첫 문장에 넣었습니다. 사실은 제목에 있는 제설차의 제설 작업, 크리스마스 전 북서부 카테고리 3 대기의 강 예보, 컬럼비아강 일대의 적설 대비만 썼고 지명은 미국 북서부로 통일했습니다. 3, 4번 장면은 하나로 합쳤고 피해 조롱은 피했습니다. 계산이나 숫자 단위 문제는 없습니다.",
+    "title": "하늘에 강이 흐르는데 등급까지 있다고?",
+    "hook": "지금 미국 하늘에 강이 흐르고 있는데, 이 강한테 등급까지 있대요.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "지금 미국 하늘에 강이 흐르고 있는데, 이 강한테 등급까지 있대요.",
+        "on_screen_text": "하늘에 강?",
+        "image_prompt": "a wide blue river flowing across the cloudy sky high above snowy pine trees, a shocked cartoon beaver with big eyes looking up at it, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      },
+      {
+        "id": 2,
+        "narration": "대기의 강이라는 건데요, 태풍처럼 등급이 있고 이번엔 카테고리 3이래요. 이게 크리스마스 전에 미국 북서부로 온대요.",
+        "on_screen_text": "강에 등급?",
+        "image_prompt": "a giant glowing river of water vapor streaming through dark storm clouds toward a snowy mountain range, a small worried cartoon owl on a branch holding a tiny medal with a golden star, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      },
+      {
+        "id": 3,
+        "narration": "근데 제설차는 벌써 출근했어요. 첫 대형 겨울 폭풍이 오기 전에 산길 눈부터 치우는 중이고, 강 근처 동네들도 눈 올 수 있다고 대비하고 있대요.",
+        "on_screen_text": "제설차 출근",
+        "image_prompt": "a chubby orange snowplow truck with friendly headlights pushing a big wave of snow on a mountain road, a cartoon rabbit in a scarf holding a snow shovel waving beside the road, falling snowflakes, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      },
+      {
+        "id": 4,
+        "narration": "하늘에서 강이 쏟아져도 제설차는 출근해요. 저는 비만 와도 이불이 저를 안 놔주는데요.",
+        "on_screen_text": "프로의 자세",
+        "image_prompt": "a determined snowplow truck wearing a tiny necktie driving through heavy snow, a sleepy cartoon penguin wrapped in a blanket with a coffee cup watching from a window, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      },
+      {
+        "id": 5,
+        "narration": "크리스마스 선물이 하늘에서 오는 건 맞는데, 이번엔 선물이 아니라 강이래요.",
+        "on_screen_text": "선물 아니고 강",
+        "image_prompt": "a decorated Christmas tree under a stormy sky where a blue river pours down from the clouds like a gift ribbon, a surprised cartoon raccoon holding a small gift box, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      },
+      {
+        "id": 6,
+        "narration": "여러분은 폭풍이 와도 출근하는 제설차파예요, 이불 속에 숨는 펭귄파예요?",
+        "on_screen_text": "제설차 vs 이불",
+        "image_prompt": "a cartoon snowplow truck on the left and a cozy cartoon penguin under a blanket on the right facing each other like rivals, snowflakes falling softly, vibrant 3D cartoon, soft lighting, high detail, cute characters, bright colors, main subject centered in the upper two thirds of the frame, calm empty space at the bottom"
+      }
+    ],
+    "description": "하늘에 강이 흐르는데 등급까지 있다고? 크리스마스 전 미국 북서부에 오는 카테고리 3 대기의 강과 먼저 출근한 제설차 이야기를 짧게 풀었어요.\n여러분은 제설차파인가요, 이불 속 펭귄파인가요?\n#대기의강 #미국날씨 #쇼츠",
+    "tags": [
+      "날씨",
+      "내일날씨",
+      "대기의강",
+      "미국날씨",
+      "겨울폭풍",
+      "제설차",
+      "크리스마스",
+      "쇼츠"
+    ],
+    "comment_question": "폭풍이 와도 출근하는 제설차파 vs 이불 속에 숨는 펭귄파, 여러분은 어느 쪽인가요?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 43.74,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Sneaky Snitch",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "지금 미국 하늘에 강이 흐르고 있는데, 이 강한테 등급까지 있대요.",
+      "on_screen_text": "하늘에 강?",
+      "image": "runs/2026-12-19/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "대기의 강이라는 건데요, 태풍처럼 등급이 있고 이번엔 카테고리 3이래요. 이게 크리스마스 전에 미국 북서부로 온대요.",
+      "on_screen_text": "강에 등급?",
+      "image": "runs/2026-12-19/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "근데 제설차는 벌써 출근했어요. 첫 대형 겨울 폭풍이 오기 전에 산길 눈부터 치우는 중이고, 강 근처 동네들도 눈 올 수 있다고 대비하고 있대요.",
+      "on_screen_text": "제설차 출근",
+      "image": "runs/2026-12-19/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "하늘에서 강이 쏟아져도 제설차는 출근해요. 저는 비만 와도 이불이 저를 안 놔주는데요.",
+      "on_screen_text": "프로의 자세",
+      "image": "runs/2026-12-19/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "크리스마스 선물이 하늘에서 오는 건 맞는데, 이번엔 선물이 아니라 강이래요.",
+      "on_screen_text": "선물 아니고 강",
+      "image": "runs/2026-12-19/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "여러분은 폭풍이 와도 출근하는 제설차파예요, 이불 속에 숨는 펭귄파예요?",
+      "on_screen_text": "제설차 vs 이불",
+      "image": "runs/2026-12-19/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-19/thumbnail.jpg",
+  "video_file": "videos/2026-12-19.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-19T22:43:08+09:00"
+}
