@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-20",
+    "status": "qa_failed",
+    "title": "상자 하나 바꿨는데 트럭이 40% 더 실린다고?",
+    "overall": 55,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-20/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 45.09
+  },
+  {
     "date": "2026-12-19",
     "status": "success",
     "title": "하늘에 강이 흐르는데 등급까지 있다고?",

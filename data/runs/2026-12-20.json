@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-20",
+  "status": "qa_failed",
+  "started_at": "2026-12-20T22:51:45+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-20T22:51:45+09:00",
+      "note": "",
+      "seconds": 19.1
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-20T22:52:04+09:00",
+      "note": "",
+      "seconds": 20.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-20T22:52:25+09:00",
+      "note": "",
+      "seconds": 31.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-20T22:52:56+09:00",
+      "note": "",
+      "seconds": 48.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-20T22:53:45+09:00",
+      "note": "1차",
+      "seconds": 19.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-20T22:54:04+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 17.4
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-20T22:54:21+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 30.6
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-20T22:54:52+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 41.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-20T22:55:33+09:00",
+      "note": "2차",
+      "seconds": 20.1
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-20T22:55:54+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 130.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-20T22:58:04+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 36.0
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-20T22:58:40+09:00",
+      "note": "3차",
+      "seconds": 18.5
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 62,
+        "hook": 68,
+        "clarity": 82,
+        "visual": 72,
+        "subtitle": 64,
+        "safety": 75
+      },
+      "overall": 69,
+      "pass": false,
+      "issues": [
+        "숫자 검산: 트럭 1대에 40% 더 싣는다면 적재량은 1.4배다. 10대분 짐 ÷ 1.4 = 약 7.14대이므로 '일곱 대 조금 넘게'는 맞다. 단위 오류 없음.",
+        "'연간 138.6t'(백삼십팔점육 톤)과 쿠팡 딸기 트레이 40% 수치는 이 자료만으로는 검증할 수 없다. 확인 필요: 공식 보도자료와 대조하고, 출처가 있으면 설명란에 적는다.",
+        "자막 위치: 나레이션 자막이 화면 중앙~하단에서 주요 피사체를 가린다. 3번째 프레임에서는 고양이와 트럭 위에 자막 두 줄이 겹치고, 2번째 프레임에서는 트럭 번호판 부근을 덮는다.",
+        "상단 제목 자막(on_screen_text)이 검은 박스에 흰 글씨로 들어가 있어 나레이션 자막과 스타일이 달라 보인다. 두 자막이 동시에 떠서 시선이 분산된다.",
+        "이미지 품질: 1번 프레임의 딸기 팔이 가는 검은 선처럼 어색하고, 2번 프레임의 트럭은 딸기가 눈을 가리고 번호판이 비어 있다. 3번 프레임의 트럭들은 장난감 느낌이라 '10대가 7대로 줄어든다'는 시각적 설명이 되지 않는다. 4번 프레임의 왕관 문양('R')은 저작권 우려는 크지 않지만 의미 없는 글자처럼 보인다.",
+        "배경 블러 레터박스: 이미지가 화면 중앙에만 들어가고 위아래가 흐릿하게 채워져 있어, 쇼츠 세로 화면을 다 쓰지 못한다.",
+        "훅이 '상자 하나 바꿨는데 40%'라는 정보 제시 수준이다. 호기심 갭이나 반전이 약하고 '이게 실화입니다'는 흔한 문구다. 대본 전체가 정보 전달 위주에 마지막 질문형 CTA도 평이해서 재미 점수를 크게 올리지 못했다.",
+        "브랜드명(쿠팡)을 직접 언급한다. 사실에 근거한 소개라 명예훼손 위험은 낮지만 허위 수치로 읽히지 않도록 출처 확인이 필요하다."
+      ],
+      "retry_target": null,
+      "feedback": "합격이지만 개선 여지가 있다. (1) 나레이션 자막을 화면 하단 1/4 아래로 내리고 한 줄 위주로 줄여 캐릭터와 트럭을 가리지 않게 한다. 상단 제목 박스와 하단 자막의 폰트와 색 규칙도 통일한다. (2) 훅은 숫자를 먼저 던지기보다 '딸기가 아니라 상자가 바뀌었다' 같은 질문형이나 반전형으로 시작하고, 3초 안에 궁금증이 생기도록 한다. (3) 4번 장면은 트럭 10대가 7대로 줄어드는 비교를 한눈에 보이게 만든다. 예를 들어 위에 10대, 아래에 7대를 나란히 놓는다. (4) 딸기 팔과 트럭 번호판 같은 사소한 이미지 결함은 프롬프트에 'clean hands, no text on license plate'를 추가해 줄인다. (5) 138.6t와 40% 수치는 출처를 확인하고 설명란에 적는다."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 58,
+        "hook": 68,
+        "clarity": 62,
+        "visual": 60,
+        "subtitle": 75,
+        "safety": 82
+      },
+      "overall": 66,
+      "pass": false,
+      "issues": [
+        "씬4 프레임(10대가 7대로)에서 위쪽 줄 트럭이 5대, 아래쪽 줄 트럭이 5대로 보입니다. 자막과 나레이션은 '10대 → 7대'인데 화면 숫자가 맞지 않아, 영상의 핵심 근거 장면이 설득력을 잃습니다. 고양이 캐릭터도 위쪽 트럭 두 대에 얹혀 있어 산만합니다.",
+        "씬1 나레이션 '근데 트럭이 달라졌어요'가 씬3의 '트럭은 그대로인데요'와 모순됩니다. 훅의 논리가 흔들립니다.",
+        "수치 검산: 같은 트럭에 40%를 더 싣는다면 10대분 ÷ 1.4 ≈ 7.14대입니다. '일곱 대 조금 넘게'는 맞습니다. 138.6t도 '백삼십팔점육 톤'으로 단위가 일치합니다. 다만 수치의 출처는 원문 재확인이 필요합니다(기획서에도 명시됨).",
+        "씬7 프레임에서 고양이 배 위치에 번호판 같은 빈 판이 그대로 나옵니다. 프롬프트의 'blank plain license plate'가 캐릭터 장면에 잘못 반영된 것으로 보입니다. 이미지가 어색합니다.",
+        "씬3 프레임은 딸기가 '전용 트레이'가 아니라 지붕 위에 그냥 쌓여 있습니다. 트레이 개념이 시각적으로 전달되지 않고, 트럭이 꽉 찬 느낌도 약합니다.",
+        "씬1 프레임에서 하단 자막이 딸기 발 위에 걸립니다. 상단 검은 박스 텍스트와 하단 자막이 중복되어 정보가 반복됩니다.",
+        "전체적으로 정보 전달에 치우친 톤이라 웃음 포인트가 약합니다. '주인공은 상자죠' 정도가 유일한 드립입니다.",
+        "쿠팡이라는 실명과 수치가 쓰였습니다. 보도 기반이고 설명란에 출처를 명시해 안전 위험은 낮지만, 원문 재확인은 필요합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "씬4 이미지를 다시 만드세요. 이미지 생성 모델은 정확한 개수를 잘 못 맞추므로 구도를 단순화하세요. 예: 위쪽에는 트럭 10대를 작은 아이콘처럼 촘촘히, 아래쪽에는 7대를 크게 배치하고 고양이는 구석 한 곳에만 둡니다. 또는 '10'과 '7' 큰 숫자와 트럭 그림을 함께 쓰세요. 생성 후 트럭 개수를 직접 세어 10과 7이 맞을 때만 통과시키세요. 씬3은 트럭 적재함에 딸기 전용 트레이가 층층이 쌓인 모습이 보이게 프롬프트를 수정하세요. 캐릭터가 중심인 씬(씬7 등)에서는 'blank plain license plate'를 빼서 몸에 빈 판이 생기는 문제를 막으세요. (참고: planner에게는 씬1 '근데 트럭이 달라졌어요' 문장을 삭제하거나 '트럭은 그대로인데 더 실립니다'로 바꿔 씬3과의 모순을 없애도록 전달이 필요합니다.)"
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 48,
+        "hook": 55,
+        "clarity": 55,
+        "visual": 35,
+        "subtitle": 70,
+        "safety": 75
+      },
+      "overall": 55,
+      "pass": false,
+      "issues": [
+        "장면 4(f2)의 이미지가 깨져 있다. 프롬프트는 작은 트럭 아이콘 10대와 큰 트럭 7대인데, 실제로는 트럭으로 보이지 않는 회색·노란 블록이 세로로 늘어서 있고 해상도도 뭉개졌다. 핵심 장면인 '10대가 7대로'가 전달되지 않는다.",
+        "7개 장면 중 3개가 placeholder 이미지다. 마지막 프레임(f3)은 보라~빨강 그라데이션 배경에 글자만 있어 장면 7의 고양이와 딸기 그림이 없다. 감점 대상이다.",
+        "f3에서 같은 문구('대단 vs 늦었다')가 상단 on_screen_text와 화면 중앙에 중복으로 나온다. 하단 자막과 합쳐 글자가 세 군데에 뜬다.",
+        "장면 1 나레이션 '근데 트럭이 달라졌어요'가 장면 3의 '트럭은 그대로인데요'와 모순된다. 첫 문장부터 흐름이 헷갈린다.",
+        "숫자 검산: 40% 더 싣는다면 10대 분량 ÷ 1.4 ≈ 7.14대라서 '일곱 대 조금 넘게'는 맞다. 138.6t 표기도 단위가 맞다. 숫자 오류는 없다.",
+        "쿠팡의 40%와 138.6t은 보도된 예상 수치로, 원문 재확인이 필요하다. description에 이미 명시해 둬서 큰 위험은 아니다.",
+        "전체 톤이 기업 홍보성 정보 전달에 가깝다. 반전과 드립이 '주인공은 상자죠' 정도뿐이라 재미가 약하다. 훅도 '근데 트럭이 달라졌어요'가 혼란을 줘서 스크롤을 멈출 힘이 약하다.",
+        "장면 1 하단 자막이 딸기 몸통 위에 올라가 일부 가린다. 읽는 데는 문제없다."
+      ],
+      "retry_target": "producer",
+      "feedback": "producer 담당: (1) placeholder 3장을 모두 실제 생성 이미지로 교체하세요. 특히 장면 7은 프롬프트대로 고양이가 딸기를 들고 상자 두 개를 보는 장면이어야 합니다. 그라데이션 배경 대체 컷은 쓰지 마세요. (2) 장면 4는 다시 생성하세요. 위·아래로 나뉜 구도는 모델이 무너뜨리기 쉬우니, '트럭 10대 아이콘'과 '트럭 7대 아이콘'을 단순한 평면 아이콘 하나씩 두 장으로 나누거나 'x10', 'x7' 숫자 배지를 넣는 방식을 권합니다. 트럭의 형태가 또렷하게 보여야 하고, 뭉개지거나 해상도가 낮은 결과는 재생성하세요. (3) 장면 7 같은 텍스트 전용 컷은 on_screen_text와 중앙 글자가 겹치지 않게 하세요. 참고로 planner에게는 장면 1의 '근데 트럭이 달라졌어요'를 삭제하거나 수정하라고 전달이 필요합니다(장면 3의 '트럭은 그대로'와 모순). 훅도 '상자 하나 바꿨더니 트럭 3대가 사라졌다'처럼 결과 먼저 보여주는 쪽이 더 강합니다."
+    }
+  ],
+  "marketer": {
+    "summary": "성심당 딸기시루 구매대행 웃돈 논란과 올겨울 첫 폭설·최강 추위가 겹치며, 일상 속 '겨울 이슈'와 재테크·국적 이슈가 함께 뜬 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "상자",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "이사 상자 재사용부터 재활용까지…미시간 켄트 카운티 안내",
+          "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
+          "쿠팡, 딸기 운반상자 바꿨더니…트럭 한 대에 40% 더 싣는다"
+        ],
+        "topic": "쿠팡이 딸기 운반상자를 바꿨더니 트럭 한 대에 40% 더 실린다는 그 '상자 하나 바꾼' 결과",
+        "why_now": "쿠팡, 딸기 운반상자 바꿨더니 트럭 한 대에 40% 더 싣는다 / 딸기 전용 트레이로 온실가스 연간 138.6t 감축 예상 보도",
+        "angle": "'상자 하나 바꿨을 뿐인데' 반전형 30초 정리. 기존 트럭 10대분이 7대로 줄어드는 식의 숫자 비교(보도된 40% 수치 기준)와 딸기 시즌 맞물린 드립",
+        "target": "20~40대 일반 시청자, 물류·쇼핑 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 2,
+        "keyword": "에코프로비엠",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "에코프로 주가 100원 상승 후 장마감",
+          "에코프로비엠, 애프터마켓서 10만원…월요일 거래서 안착 여부 주목",
+          "에코프로 최근 5거래일 주가 등락 현황"
+        ],
+        "topic": "에코프로비엠 애프터마켓 10만원 터치, 월요일 거래에서 안착할 수 있을까",
+        "why_now": "에코프로비엠, 애프터마켓서 10만원…월요일 거래서 안착 여부 주목",
+        "angle": "'10만원 가는 걸 본 개미들의 월요일 아침' 상황극 + 최근 5거래일 흐름 요약. 투자 권유 없이 이슈 정리 중심",
+        "target": "20~50대 주식 투자 관심층",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "투자 종목 언급이므로 매수·매도 권유로 보이지 않게 하고 '투자 참고 아님' 고지 필요"
+      },
+      {
+        "rank": 3,
+        "keyword": "금정산",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
+          "부산에 올겨울 첫눈 내렸다",
+          "부산 금정산에 눈 펑펑…국립공원 지정 후 첫 함박눈"
+        ],
+        "topic": "국립공원 지정 후 첫 함박눈, 부산에 올겨울 첫눈이 내렸다",
+        "why_now": "부산 올겨울 첫눈…금정산 국립공원 지정 후 첫 함박눈",
+        "angle": "'부산 사람들 눈 보고 난리난 이유' 반응형. 눈이 드문 부산의 첫눈 설렘을 상황극과 풍경 영상으로 표현",
+        "target": "부산·경남 거주자, 겨울 풍경 좋아하는 20~40대",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": ""
+      },
+      {
+        "rank": 4,
+        "keyword": "딸기시루",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "딸기시루 4만9000원인데 '구매대행 20만원'…성심당 결국 긴급 공지",
+          "4만 원대 딸기시루 “구매 대행 15만 원”",
+          "“작년에도 6시간 기다려 겨우 구해”…올해도 벌써 난리 난 성심당, 무슨 일?"
+        ],
+        "topic": "4만9000원 딸기시루가 구매대행에서 15~20만원, 성심당이 결국 긴급 공지",
+        "why_now": "딸기시루 4만9000원인데 '구매대행 20만원'…성심당 결국 긴급 공지 / 작년에도 6시간 기다려 구했다",
+        "angle": "'케이크 한 판이 4배 가격?' 숫자 비교 + '6시간 줄 vs 15만원 결제' 고민 상황극. 이슈 30초 정리와 공감 드립",
+        "target": "10~40대 디저트·빵지순례 관심층",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": "특정 업체 언급이므로 구매대행 업자를 비방하지 말고 공지 내용 중심으로 다룰 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "집",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
+          "고금리·보유세에 서울 아파트값 주춤…양도세 개편 전 매도 주목",
+          "\"드디어 집값 올랐다\"…20년 넘게 버틴 노도강 집주인 매도 2배 폭증"
+        ],
+        "topic": "20년 버틴 노도강 집주인들이 집을 팔기 시작했다, 강남은 '뜻밖의 선택'",
+        "why_now": "노도강 집주인 매도 2배 폭증 / 양도세 개편 전 매도 주목 / 강남은 뜻밖의 선택",
+        "angle": "'드디어 올랐다' 20년 버틴 집주인의 속마음 상황극 + 노도강 vs 강남 선택 비교. 보도 내용 위주로 정리",
+        "target": "30~50대 내 집 마련·부동산 관심층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "부동산·세제 정책 이슈로 정치적 해석이 붙기 쉬우니 사실 위주로 다루고 투자 조언은 피할 것"
+      },
+      {
+        "rank": 6,
+        "keyword": "추위",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "지붕마다 눈 1m ...잦은 폭설에 산간마을 주민들 '한숨'",
+          "전국 올겨울 최강 추위…동해안 곳곳 눈비",
+          "경북 칠곡에 대설주의보…포항 등 3곳 대설주의보 유지"
+        ],
+        "topic": "올겨울 최강 추위에 지붕마다 눈 1m, 폭설 맞은 산간마을",
+        "why_now": "전국 올겨울 최강 추위…동해안 눈비 / 지붕마다 눈 1m 산간마을 한숨 / 경북 대설주의보",
+        "angle": "'오늘 밖에 나가면 벌어지는 일' 체감 상황극 + 눈 1m 지붕 비교 영상. 마지막에 간단한 한파 대비 팁 한 줄",
+        "target": "전 연령, 출퇴근 직장인",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "폭설 피해 지역 주민 이야기이므로 피해를 가볍게 조롱하는 톤은 피할 것"
+      },
+      {
+        "rank": 7,
+        "keyword": "국적",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "父 신청해 미국 시민권 받은 자녀…법원 \"한국 국적 유지 못해\"",
+          "부모가 신청해 외국 시민권 땄어도 한국 국적 상실",
+          "부모 신청으로 미국 시민권 취득…법원 “한국 국적 상실”"
+        ],
+        "topic": "부모가 신청해 미국 시민권을 딴 자녀, 법원 '한국 국적 유지 못해'",
+        "why_now": "父 신청해 미국 시민권 받은 자녀…법원 '한국 국적 유지 못해' / 부모 신청으로 외국 시민권 땄어도 한국 국적 상실",
+        "angle": "'내가 모르는 새 국적이 사라진다고?' 반전형 30초 정리. 판결 요지만 간결하게 전달",
+        "target": "20~40대, 해외 거주·이민 관심층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "법원 판결과 국적법 사안이므로 법률 자문처럼 보이지 않게 하고 개별 당사자 특정은 피할 것"
+      },
+      {
+        "rank": 8,
+        "keyword": "박보검",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "‘전설의 한예종 10학번’ 안은진, 16년 우정 이상이 위해 출격(‘보검매직컬2’)",
+          "박보검, 이상이와 다정한 거울 셀카 공개…훈훈한 형제케미 [N샷]",
+          "'보검 매직컬2' 박보검, 생애 첫 어린이 파마에 진땀...안은진 알바생 출격"
+        ],
+        "topic": "'보검 매직컬2' 박보검 생애 첫 어린이 파마에 진땀, 안은진 알바생 출격",
+        "why_now": "보검 매직컬2 박보검, 생애 첫 어린이 파마에 진땀…안은진 알바생 출격 / 이상이와 거울 셀카",
+        "angle": "'미용사 박보검의 진땀 순간' 하이라이트 + 한예종 10학번 우정 케미 포인트 정리. 팬 반응 중심의 훈훈한 톤",
+        "target": "10~30대 팬층, 예능 시청자",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "방송 클립 무단 사용 저작권에 유의하고 공식 공개 영상·이미지 범위 내에서 제작"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "대한민국 청와대",
+        "blocked_by": "대통령"
+      },
+      {
+        "keyword": "사고",
+        "blocked_by": "사고"
+      }
+    ]
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량이 5000+로 가장 높고, 재미 포인트에서 다른 후보를 압도하는 것이 없어 규칙대로 1순위를 선택. '상자 하나 바꿨는데 트럭 40% 더'라는 반전이 쇼츠에 잘 맞음. 계산: 적재량이 1.4배가 되므로 기존 트럭 10대 분량은 10÷1.4≈7.1대, 즉 7대 조금 넘게 필요. 검산: 7.1×1.4≈9.94≈10으로 일치. 온실가스 138.6t은 보도 수치 그대로 사용하고 새로운 숫자는 만들지 않음.",
+    "title": "상자 하나 바꿨는데 트럭이 40% 더 실린다고?",
+    "hook": "상자 하나 바꿨을 뿐인데 트럭에 40퍼센트가 더 실립니다.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "상자 하나 바꿨을 뿐인데 트럭에 40퍼센트가 더 실립니다. 이게 실화입니다.",
+        "on_screen_text": "상자 하나로?",
+        "image_prompt": "a shocked cute cartoon strawberry with wide eyes standing next to a single small cardboard box, dramatic spotlight, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 2,
+        "narration": "쿠팡이 딸기 운반상자를 바꿨거든요. 딸기만을 위한 전용 트레이로요.",
+        "on_screen_text": "딸기 전용 트레이",
+        "image_prompt": "a neat tray holding rows of fresh red strawberries, a tiny cartoon strawberry wearing a VIP sash on top, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 3,
+        "narration": "그랬더니 트럭 한 대에 40퍼센트를 더 싣는답니다. 같은 트럭인데요.",
+        "on_screen_text": "같은 트럭인데?",
+        "image_prompt": "a cute cartoon delivery truck stuffed full with stacked strawberry trays, truck looking surprised with big eyes, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 4,
+        "narration": "열 대 가야 할 짐이 일곱 대 조금 넘게로 끝나는 셈이죠. 트럭 기사님 표정이 궁금해집니다.",
+        "on_screen_text": "10대가 7대로",
+        "image_prompt": "ten tiny toy trucks shrinking into seven trucks in a row with a happy cartoon cat driver cheering, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 5,
+        "narration": "온실가스도 연간 백삼십팔점육 톤 줄어들 걸로 예상한대요.",
+        "on_screen_text": "지구도 신남",
+        "image_prompt": "a happy cartoon planet Earth hugging a strawberry, green leaves and sparkles around, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 6,
+        "narration": "딸기는 그대로인데 상자만 바꿨어요. 이 정도면 딸기보다 상자가 주인공 아닌가요.",
+        "on_screen_text": "주인공은 상자",
+        "image_prompt": "a cardboard box wearing a golden crown and cape standing proudly while a small strawberry claps beside it, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      },
+      {
+        "id": 7,
+        "narration": "결국 포장이 반이었다는 얘기죠. 여러분은 이런 상자 바꿀 생각 해보셨나요?",
+        "on_screen_text": "포장이 반",
+        "image_prompt": "a curious cartoon cat holding a strawberry and looking at two different boxes with a thinking pose, vibrant 3D cartoon, soft lighting, bright pastel colors, high detail, clean background"
+      }
+    ],
+    "description": "상자 하나 바꿨더니 트럭 한 대에 40% 더 실린다는 쿠팡 딸기 트레이 이야기. 온실가스도 연간 138.6t 줄어들 걸로 예상된다고 하네요.\n#쿠팡 #딸기 #쇼츠",
+    "tags": [
+      "쿠팡",
+      "딸기",
+      "딸기트레이",
+      "운반상자",
+      "온실가스",
+      "물류",
+      "오늘이슈",
+      "쇼츠"
+    ],
+    "comment_question": "상자 하나로 트럭 40% 더 싣는다는데, 이거 대단하다 vs 왜 이제야 했냐?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 45.09,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Sneaky Snitch",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "상자 하나 바꿨을 뿐인데 트럭에 40퍼센트가 더 실립니다. 이게 실화입니다.",
+      "on_screen_text": "상자 하나로?",
+      "image": "runs/2026-12-20/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "쿠팡이 딸기 운반상자를 바꿨거든요. 딸기만을 위한 전용 트레이로요.",
+      "on_screen_text": "딸기 전용 트레이",
+      "image": "runs/2026-12-20/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "그랬더니 트럭 한 대에 40퍼센트를 더 싣는답니다. 같은 트럭인데요.",
+      "on_screen_text": "같은 트럭인데?",
+      "image": "runs/2026-12-20/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "열 대 가야 할 짐이 일곱 대 조금 넘게로 끝나는 셈이죠. 트럭 기사님 표정이 궁금해집니다.",
+      "on_screen_text": "10대가 7대로",
+      "image": "runs/2026-12-20/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "온실가스도 연간 백삼십팔점육 톤 줄어들 걸로 예상한대요.",
+      "on_screen_text": "지구도 신남",
+      "image": "runs/2026-12-20/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "딸기는 그대로인데 상자만 바꿨어요. 이 정도면 딸기보다 상자가 주인공 아닌가요.",
+      "on_screen_text": "주인공은 상자",
+      "image": "runs/2026-12-20/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "결국 포장이 반이었다는 얘기죠. 여러분은 이런 상자 바꿀 생각 해보셨나요?",
+      "on_screen_text": "포장이 반",
+      "image": "runs/2026-12-20/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-20/thumbnail.jpg",
+  "video_file": "videos/2026-12-20.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-20T22:58:59+09:00"
+}
