@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-24",
+  "status": "qa_failed",
+  "started_at": "2026-12-24T00:17:05+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-24T00:17:05+09:00",
+      "note": "",
+      "seconds": 25.1
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-24T00:17:30+09:00",
+      "note": "",
+      "seconds": 15.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-24T00:17:45+09:00",
+      "note": "",
+      "seconds": 23.4
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-24T00:18:09+09:00",
+      "note": "",
+      "seconds": 36.0
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-24T00:18:45+09:00",
+      "note": "1차",
+      "seconds": 16.2
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-24T00:19:01+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 37.7
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-24T00:19:39+09:00",
+      "note": "2차",
+      "seconds": 15.0
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-24T00:19:54+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 33.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-24T00:20:27+09:00",
+      "note": "3차",
+      "seconds": 15.5
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 58,
+        "hook": 68,
+        "clarity": 62,
+        "visual": 80,
+        "subtitle": 45,
+        "safety": 75
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "55% 프레임의 자막 읽기 순서가 뒤집힘. 위에 '우리카드는 아예', 아래에 '않아 한국전력이랑'이 떠서 '우리카드는 아예 / 않아 한국전력이랑'으로 읽힘. 원래 순서는 '않아 / 한국전력이랑 / 우리카드는 아예'",
+        "같은 자막 화면에 앞 문장의 끝('않아')과 다음 문장의 시작이 섞여 문장 경계가 무너짐",
+        "자막이 화면 중하단에서 캐릭터를 가림. 0.6초 프레임은 몸통, 55% 프레임은 곰·늑대 얼굴 바로 아래와 네트, 85% 프레임은 햄스터 몸통에 겹침",
+        "'삼대영 승리 중에 점수 차가 역대 최소'는 표현이 어색하고 실제 세트 스코어나 총 득점 차가 없어, 왜 진땀 승인지 바로 와닿지 않음",
+        "여자부에서 남자부로 넘어간 뒤 선수명·득점이 나열되어 중후반이 경기 결과 브리핑처럼 들림. '쇼 선수', '방강호 선수'의 소속팀도 설명이 없음",
+        "확인 필요: 3대0 경기 최소 점수 차 '역대' 기록 여부, 도로공사의 이번 시즌 GS칼텍스전 첫 승과 선두 여부, 선수명 표기와 득점(26점·17점), 한국전력의 3대2 승리와 1위 탈환",
+        "영상 길이는 40.9초인데 설명란에는 '30초 컷'이라고 적혀 있음"
+      ],
+      "retry_target": "effector",
+      "feedback": "1) 자막 이벤트의 시간이 겹치지 않게 앞 자막의 종료 시점을 다음 자막의 시작 이전으로 맞추세요. 겹쳐서 위로 밀려 쌓인 것인지, 줄바꿈 순서 자체가 잘못된 것인지 확인하고 전 구간을 다시 검수하세요. 2) 자막은 문장 단위로 끊어 '않아'와 '한국전력이랑'이 한 화면에 나오지 않게 하세요. 3) 자막 위치를 조금 더 아래로 내려 캐릭터의 얼굴과 몸통을 덜 가리게 하되, 쇼츠 하단 UI 영역은 피하세요. 4) 설명란의 '30초 컷'은 실제 길이에 맞게 고치거나 삭제하세요. 추가 개선 팁(기획): 확인된 세트 스코어를 넣어 '얼마나 아슬아슬했는지'를 숫자로 먼저 보여주고, 남자부 선수 득점 나열은 줄이세요. 위의 '확인 필요' 항목은 업로드 전에 공식 기록과 대조하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 55,
+        "hook": 70,
+        "clarity": 60,
+        "visual": 80,
+        "subtitle": 35,
+        "safety": 75
+      },
+      "overall": 62,
+      "pass": false,
+      "issues": [
+        "[치명적] 55% 지점 프레임에서 자막 순서가 뒤집혀 보임. 위에 '우리카드는 아예', 아래에 '않아 한국전력이랑'이 떠서 읽으면 말이 안 됨. 원문 순서는 '…만만치 않아 / 한국전력이랑 / 우리카드는 아예'. 두 자막 덩어리가 같은 시간에 겹쳐 쌓인 것으로 추정됨",
+        "자막이 문장 경계를 넘어 묶임('않아 한국전력이랑', '없네 너라면'). 문장부호도 없어 끊어 읽기가 어려움",
+        "설명란에는 '30초 컷'이라고 되어 있으나 실제 영상 길이는 45.5초",
+        "'점수 차가 역대 최소'라면서 세트 스코어나 총 점수 차를 보여주지 않음. 훅에서 던진 궁금증이 해소되지 않아 반전이 약함",
+        "전개가 경기 결과 나열에 가까움. 여자부에서 남자부로 넘어가며 긴장감이 끊기고 드립이 적음",
+        "확인 필요: '삼대영 승리 중 점수 차 역대 최소' 기록, 선수명 '쇼'·'방강호'와 득점(26점·17점), 도로공사와 한국전력의 1위 여부. 업로드 전 공식 기록과 대조할 것",
+        "경미: 토끼 장면 배경 광고판에 깨진 글자가 있음"
+      ],
+      "retry_target": "effector",
+      "feedback": "1) 자막 타이밍을 고치세요. 앞 자막의 종료 시각이 다음 자막의 시작 시각을 넘지 않게 해서 동시에 두 덩어리가 뜨지 않도록 하고, 특히 4번 장면을 확인하세요. 2) 자막은 문장 단위에서 먼저 끊어 '않아'와 '한국전력이랑', '없네'와 '너라면'이 한 화면에 섞이지 않게 하세요. 3) 수정 후에는 모든 장면의 전환 지점 프레임을 다시 확인하세요. 4) 함께 손보면 좋은 점: 설명란의 '30초 컷'을 빼거나 실제 길이에 맞추고, 2번 장면에 확인된 세트 스코어나 총 점수 차를 숫자로 넣어 '진땀 승'을 바로 체감하게 하세요. 기록과 선수명은 공식 자료로 확인하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 55,
+        "hook": 70,
+        "clarity": 65,
+        "visual": 80,
+        "subtitle": 40,
+        "safety": 75
+      },
+      "overall": 63,
+      "pass": false,
+      "issues": [
+        "[치명] 55% 지점 자막의 순서가 뒤집혀 보임. 위에 '우리카드는 아예', 아래에 '않아 한국전력이랑'이 떠서 '우리카드는 아예 / 않아 한국전력이랑'으로 읽힘. 앞뒤 자막의 표시 시간이 겹쳐 뒤 자막이 위에 쌓인 것으로 추정",
+        "자막이 문장 경계를 넘어 묶임. '않아'(앞 문장 끝)와 '한국전력이랑'(다음 문장 시작)이 한 덩어리이고, '없네 너라면'도 같은 문제",
+        "0.6초 자막이 '삼대영으로 이겼는데 진땀'에서 끊겨 '진땀 승'이 나뉨. 화면 상단은 '3대0', 자막은 '삼대영'이라 숫자 표기가 달라 첫눈에 덜 들어옴",
+        "영상 길이는 45.5초인데 설명란에는 '30초 컷'이라고 적혀 있음",
+        "확인 필요: '삼대영 승리 중 점수 차 역대 최소' 기록. 실제 세트 점수와 총 점수 차, 비교 범위(여자부·남자부, 정규리그 등)가 대본에 없음",
+        "확인 필요: '쇼 선수 26점', '방강호 선수 17점'의 선수명 표기와 득점, 한국전력의 3-2 승리 및 1위 탈환, 도로공사의 선두 여부와 이번 시즌 GS칼텍스전 첫 승",
+        "'점수 차 최소'가 왜 진땀인지 실제 숫자가 없어 훅의 궁금증이 시원하게 풀리지 않음",
+        "중반 이후가 경기 결과와 득점을 나열하는 뉴스 요약 톤이라 반전과 드립이 약함. 여자부에서 남자부로 넘어가며 이야기가 둘로 갈림",
+        "토끼가 '가슴에서 뛰는 심장' 대신 하트를 손에 들고 있음. 첫 장면 고양이는 땀이나 승리 세리머니가 없어 '진땀 승'보다 놀란 모습으로 보임 (경미)"
+      ],
+      "retry_target": "effector",
+      "feedback": "1) 자막 이벤트가 겹치지 않게 각 자막의 종료 시각을 다음 자막 시작 시각 이하로 자르고, 한 번에 한 덩어리만 표시하세요. 2) 문장부호와 장면 경계에서 반드시 끊으세요. 예: '만만치 않아' / '한국전력이랑 우리카드는' / '아예 풀세트까지', '공짜가 없네' / '너라면'. '진땀 승'은 한 덩어리로 묶으세요. 3) 자막 표기는 TTS 발음과 별개로 '3대0', '3대2', '26점', '17점', '1위'처럼 숫자로 쓰세요. 4) 수정 후 전체 구간에서 자막 겹침을 다시 확인하세요. 함께 전달할 사항(기획): 설명란의 '30초 컷'을 삭제하고, 선수명·득점·기록·순위를 공식 기록으로 확인하세요. 여유가 있으면 실제 세트 점수를 넣어 '3대0인데 총 몇 점 차'를 펀치라인으로 살리세요."
+    }
+  ],
+  "marketer": {
+    "summary": "배구 선두 싸움이 검색 상위를 이끌고, 수지의 '유 퀴즈' 이야기, 5,200니트 TV 패널, 허경영 '불로유' 방송, 유진박 근황이 함께 주목받는 흐름",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "서현숙",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "news": [
+          "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+          "[영상] 연봉 8억 강소휘 맹활약 “최근 부진했던 이유는…”",
+          "이보다 힘겨운 완승은 없다…도공, GS에 역대 최소 점수 차 3-0 승[발리볼 비키니]"
+        ],
+        "topic": "3-0인데 진땀승? 도로공사가 GS칼텍스를 '역대 최소 점수 차'로 꺾은 경기",
+        "why_now": "함께 묶인 뉴스는 도로공사의 GS칼텍스전 시즌 첫 승과 선두 질주 소식. 제목에 '서현숙'은 나오지 않아 검색 급증의 직접 이유는 확인되지 않음",
+        "angle": "'스코어만 보면 압승, 실제로는 심장 폭발' 반전 구성. 3-0 자막 뒤에 '역대 최소 점수 차'를 공개",
+        "target": "20~40대 배구·스포츠 팬",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "키워드와 경기의 연관성이 뉴스 제목만으로는 확인되지 않음. 제작 전에 검색 이유를 확인하고, 확인 전에는 인물의 역할이나 사연을 언급하지 말 것. 경기 영상·사진 저작권 주의"
+      },
+      {
+        "rank": 2,
+        "keyword": "배구",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "남자배구 한국전력, 우리카드 5세트 접전서 꺾고 1위 도약",
+          "[사진]박예진 치어리더 '화이트 산타의 눈웃음'",
+          "‘쇼 26점·방강호 17점’ 한국전력, 우리카드 3-2 꺾고 선두 탈환"
+        ],
+        "topic": "하루 만에 보는 배구 선두 경쟁: 한국전력은 풀세트 접전, 도로공사는 진땀 3-0",
+        "why_now": "한국전력이 우리카드를 3-2로 꺾고 선두를 탈환했고, 여자부 도로공사도 선두를 질주 중",
+        "angle": "'선두 가는 길, 쉬운 게 하나도 없다' 30초 정리. 쇼 26점, 방강호 17점을 게임 스탯창처럼 연출",
+        "target": "20~40대 배구 팬, 겨울 스포츠 입문자",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "중계 영상·보도사진 저작권 주의"
+      },
+      {
+        "rank": 3,
+        "keyword": "수지",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "유재석 “수지와 같은 체육관…오는 순간 다른 느낌”",
+          "“주차장서 물구나무, 나를 채찍질했다” 수지, ‘100억 소녀’ 뒤 혹독한 고백 폭발",
+          "'유 퀴즈' 수지, 송혜교X제니와 찐친 된 사연 푼다"
+        ],
+        "topic": "'100억 소녀' 수지가 털어놓은 주차장 물구나무의 사연",
+        "why_now": "'유 퀴즈' 관련 보도에서 수지의 혹독했던 시절 고백, 송혜교·제니와 친해진 사연, 유재석의 체육관 목격담이 화제",
+        "angle": "'화려한 타이틀 vs 주차장 물구나무' 반전 구성. 유재석의 '오는 순간 다른 느낌' 발언을 마무리 포인트로 활용",
+        "target": "20~30대, 예능·연예 관심층",
+        "fun_score": 8,
+        "risk": "medium",
+        "risk_note": "실존 인물이므로 방송에서 밝힌 내용만 사용하고 사생활 추측 금지. 방송 화면 저작권과 초상권 주의"
+      },
+      {
+        "rank": 4,
+        "keyword": "유기 발광 다이오드",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "삼성D, CES 2027서 최대 밝기 5천200니트 TV용 QD-OLED 첫 공개",
+          "삼성D, 5200니트 고휘도 QD-OLED 출격…83형 패널 신설",
+          "삼성D, OLED 밝기 한계 또 깼다…83형 QD-OLED 첫선"
+        ],
+        "topic": "TV가 5,200니트? 삼성디스플레이의 83형 QD-OLED",
+        "why_now": "삼성디스플레이가 CES 2027에서 최대 밝기 5,200니트 TV용 QD-OLED를 처음 공개한다는 소식",
+        "angle": "'거실에 태양 들이기' 과장 상황극. TV를 켜자 가족이 선글라스를 쓰고, 이어서 숫자와 83형 크기를 정리",
+        "target": "20~40대 남녀, IT·가전 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "5,200니트는 최대 밝기이므로 화면 전체가 항상 그 밝기인 것처럼 표현하지 말 것. 선글라스 장면은 과장 연출임을 분명히 할 것"
+      },
+      {
+        "rank": 5,
+        "keyword": "persib bandung vs bhayangkara fc",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Marc Klok Tebar Ambisi Persib: Sapu Bersih 3 Laga Tersisa di Putaran Pertama",
+          "DSP Persib vs Bhayangkara: Minus Loncar dan Haye, Pemain Bintang Diparkir di Bench Cadangan",
+          "Klasemen Super League usai Persib Ditahan Bhayangkara FC, Persija Kedinginan di Puncak"
+        ],
+        "topic": "선두권 페르십이 바양카라에 발목 잡힌 인도네시아 축구 경기",
+        "why_now": "페르십 반둥이 바양카라 FC를 상대로 승리하지 못했고, 경기 후 리그 순위가 관심을 받는 중. 주요 선수가 벤치에 앉은 점도 보도됨",
+        "angle": "'남은 3경기 싹쓸이 선언'과 실제 결과를 대비하는 30초 반전. 한국 검색창에 인도네시아 축구가 뜬 것을 도입 훅으로 사용",
+        "target": "해외축구 팬, 국내 거주 인도네시아인",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "싹쓸이 발언의 시점과 대상 경기를 원문에서 확인할 것. 팀·팬 조롱 금지"
+      },
+      {
+        "rank": 6,
+        "keyword": "허경영",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "허경영 ‘불로유’ 다룬 ‘악인취재기’ 2회 23일 방송",
+          "구더기 들끓는 '불로유'의 실체…'악인취재기' 허경영 편",
+          "\"구더기가 바글바글\"…허경영 '불로유' 실체 공개, 충격적인 현장 ('악인취재기')"
+        ],
+        "topic": "'악인취재기'가 다룬 허경영 '불로유' 논란, 이름은 '불로'인데 화면에는 구더기?",
+        "why_now": "'악인취재기' 2회(23일 방송)가 '불로유'의 실체를 다루며 구더기 장면이 화제",
+        "angle": "'늙지 않는다는 뜻의 이름 vs 방송이 보여준 현장' 대비. '방송에 따르면'을 명시하고 혐오 장면 없이 자막과 일러스트로 정리",
+        "target": "30~50대, 시사·탐사 프로그램 관심층",
+        "fun_score": 7,
+        "risk": "high",
+        "risk_note": "실존 인물 관련 의혹으로 명예훼손 소지. 방송 내용을 확정 사실로 단정하지 말고 당사자 반론과 법적 진행 상황 확인 필요. 구더기 장면은 플랫폼 제한 가능"
+      },
+      {
+        "rank": 7,
+        "keyword": "pce",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+          "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+          "Prices Remained Elevated in November Despite Falling Energy Costs"
+        ],
+        "topic": "미국 물가 3.8%인데 주식은 올랐다? PCE 발표 30초 정리",
+        "why_now": "11월 PCE 물가가 3.8% 오른 것으로 나오며 1월 금리 인상 전망이 굳어졌지만 S&P 500은 상승",
+        "angle": "'성적표는 뜨거운데 증시는 태연' 상황극. PCE 캐릭터가 문을 박차고 들어와도 S&P가 커피를 마시는 구성",
+        "target": "20~40대 미국주식 투자자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "금융 정보이므로 투자 권유나 금리 결정 단정 금지. 3.8%의 비교 기준(전년 대비 여부)을 원문에서 확인할 것"
+      },
+      {
+        "rank": 8,
+        "keyword": "항공 승무원",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "하나증권 “대한항공, 유가 하락으로 돋보일 수 있고 합병 시너지도 기대돼”…목표주가 상향",
+          "비즈니스석 더 싸게 탄다…사라진 아시아나 마일리지의 반전",
+          "[이슈빡] 내부 갈등 · 운임 인상?…통합 대한항공, 도약이냐 독점이냐"
+        ],
+        "topic": "통합 대한항공 시대, 내 마일리지와 비즈니스석은 어떻게 되나",
+        "why_now": "대한항공 합병 관련 전망, 아시아나 마일리지 활용, 내부 갈등과 운임 인상 우려가 보도됨. 제목에는 승무원 관련 직접 이슈가 없어 검색 이유는 확인되지 않음",
+        "angle": "기내 방송 말투의 상황극: '손님 여러분, 합병 관련 안내 말씀드립니다' 뒤에 마일리지 반전과 운임 우려를 정리",
+        "target": "20~40대 여행객, 마일리지 보유자",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "승무원 검색 급증 이유를 먼저 확인할 것. 마일리지 조건은 원문 확인 필요. 특정 직원이나 직군 희화화 금지"
+      },
+      {
+        "rank": 9,
+        "keyword": "보육",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "한가연, 2026년 보육인대회 개최… 영아 보육 4대 정책과제 제시",
+          "경기도의회 차유미 의원, 다문화 보육 현장과 머리 맞대고 제도 개선 모색",
+          "조국혁신당 시흥시지역위, 다문화·외국인 아동 보육 사각지대 짚었다"
+        ],
+        "topic": "지금 보육 현장이 말하는 숙제: 영아 보육과 다문화 아동 사각지대",
+        "why_now": "보육인대회에서 영아 보육 4대 정책과제가 제시됐고, 다문화·외국인 아동 보육 제도 개선 논의가 이어짐",
+        "angle": "'어린이집 문 앞에서 생기는 빈틈'을 보여주는 짧은 상황극 뒤에 현장에서 나온 과제를 정리",
+        "target": "영유아 부모, 보육교사",
+        "fun_score": 4,
+        "risk": "medium",
+        "risk_note": "정책·정당 관련 내용이 포함되어 정치적 중립 유지 필요. 다문화 가정에 대한 고정관념 표현과 아동 얼굴 노출 금지"
+      },
+      {
+        "rank": 10,
+        "keyword": "유진 박",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "‘천재 바이올리니스트’ 유진박, 제천 떡갈비집서 지내는 근황",
+          "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
+          "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)"
+        ],
+        "topic": "떡갈비집에서 울려 퍼진 유진박의 27만원 바이올린 연주",
+        "why_now": "'천재 바이올리니스트' 유진박이 제천 떡갈비집에서 지내는 근황과 연주가 또모 영상으로 화제",
+        "angle": "'악기는 27만원, 소리는?'이라는 훅으로 연주 자체에 집중하는 감동형 구성",
+        "target": "30~50대, 음악 팬",
+        "fun_score": 8,
+        "risk": "high",
+        "risk_note": "실존 인물의 사생활이 걸린 사안. 건강이나 과거사를 추측하거나 동정·조롱하는 연출 금지. 원본 영상 사용 허락 필요, 식당 방문을 부추기는 표현 주의"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 2,
+    "reason": "검색량 1위 '서현숙'(5000+)은 함께 묶인 뉴스 제목에 이름이 없어 검색이 터진 이유를 확인할 수 없어 제외했습니다. 그다음으로 검색량이 높은 '배구'(2000+)는 남자부 풀세트 접전과 여자부의 진땀 3-0을 '선두 가기 빡세다'는 한 흐름으로 묶을 수 있습니다. 점수는 뉴스 제목의 값(3-2, 26점, 17점, 3-0)만 사용했고 별도 계산은 없습니다.",
+    "title": "3대0인데 진땀? 지금 배구 선두 싸움 미쳤다",
+    "hook": "3대0으로 이겼는데 이긴 팀도 진땀 뺐을 경기, 실화냐?",
+    "bgm_mood": "hype",
+    "style": "vibrant 3D cartoon, cute animal characters, dramatic arena lighting, expressive faces, high detail",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "삼대영으로 이겼는데 진땀 승이래. 이게 말이 돼?",
+        "on_screen_text": "3대0인데?",
+        "image_prompt": "A sweaty exhausted cartoon cat volleyball player celebrating with wide shocked eyes on an indoor volleyball court"
+      },
+      {
+        "id": 2,
+        "narration": "도로공사가 지에스칼텍스를 잡았는데, 삼대영 승리 중에 점수 차가 역대 최소야.",
+        "on_screen_text": "역대급 쫄깃",
+        "image_prompt": "A cartoon rabbit and a cartoon fox volleyball players in a fierce close rally at the net, the ball squashed between them"
+      },
+      {
+        "id": 3,
+        "narration": "겉은 완승, 속은 심장 폭발. 아무튼 이번 시즌 지에스전 첫 승 챙기고 선두 질주!",
+        "on_screen_text": "그래도 선두",
+        "image_prompt": "A proud cartoon rabbit volleyball player sprinting ahead on a glowing running track, hugging a volleyball, a big red cartoon heart pounding on its chest"
+      },
+      {
+        "id": 4,
+        "narration": "근데 남자부도 만만치 않아. 한국전력이랑 우리카드는 아예 풀세트까지 갔어.",
+        "on_screen_text": "남자부도 난리",
+        "image_prompt": "A cartoon bear and a cartoon wolf volleyball players panting face to face across the net, steam rising from their heads"
+      },
+      {
+        "id": 5,
+        "narration": "쇼 선수 이십육 점, 방강호 선수 십칠 점! 한국전력이 삼대이로 이기고 일위 탈환.",
+        "on_screen_text": "1위 탈환",
+        "image_prompt": "A heroic cartoon bear volleyball player leaping high for a powerful spike, fiery trail behind the ball"
+      },
+      {
+        "id": 6,
+        "narration": "선두 가는 길에 공짜가 없네. 너라면 깔끔한 척 삼대영이야, 대놓고 쫄깃한 삼대이야?",
+        "on_screen_text": "너의 선택은",
+        "image_prompt": "A puzzled cartoon hamster referee standing between two glowing doors, one cool blue and one fiery red, holding a volleyball"
+      }
+    ],
+    "description": "3대0인데 진땀, 남자부는 풀세트 접전! 지금 배구 선두 싸움 30초 컷 🏐\n#배구 #V리그 #선두경쟁",
+    "tags": [
+      "배구",
+      "V리그",
+      "도로공사",
+      "GS칼텍스",
+      "한국전력",
+      "우리카드",
+      "선두경쟁",
+      "스포츠쇼츠"
+    ],
+    "comment_question": "직관 간다면 어느 쪽? 진땀 나는 3대0 vs 끝까지 가는 3대2, 댓글로 편 갈라보자 🏐"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 40.88,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Hyperfun",
+    "bgm_mood": "hype",
+    "bgm_credit": "Music: \"Hyperfun\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "삼대영으로 이겼는데 진땀 승이래. 이게 말이 돼?",
+      "on_screen_text": "3대0인데?",
+      "image": "runs/2026-12-24/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "도로공사가 지에스칼텍스를 잡았는데, 삼대영 승리 중에 점수 차가 역대 최소야.",
+      "on_screen_text": "역대급 쫄깃",
+      "image": "runs/2026-12-24/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "겉은 완승, 속은 심장 폭발. 아무튼 이번 시즌 지에스전 첫 승 챙기고 선두 질주!",
+      "on_screen_text": "그래도 선두",
+      "image": "runs/2026-12-24/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "근데 남자부도 만만치 않아. 한국전력이랑 우리카드는 아예 풀세트까지 갔어.",
+      "on_screen_text": "남자부도 난리",
+      "image": "runs/2026-12-24/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "쇼 선수 이십육 점, 방강호 선수 십칠 점! 한국전력이 삼대이로 이기고 일위 탈환.",
+      "on_screen_text": "1위 탈환",
+      "image": "runs/2026-12-24/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "선두 가는 길에 공짜가 없네. 너라면 깔끔한 척 삼대영이야, 대놓고 쫄깃한 삼대이야?",
+      "on_screen_text": "너의 선택은",
+      "image": "runs/2026-12-24/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-24/thumbnail.jpg",
+  "video_file": "videos/2026-12-24.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-24T00:20:43+09:00"
+}

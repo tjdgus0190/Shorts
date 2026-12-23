@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-24",
+    "status": "qa_failed",
+    "title": "3대0인데 진땀? 지금 배구 선두 싸움 미쳤다",
+    "overall": 63,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-24/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 40.88
+  },
+  {
     "date": "2026-12-23",
     "status": "success",
     "title": "15살이 국제경기를? 인도 크리켓 난리난 이유",
