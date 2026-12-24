@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-25",
+    "status": "qa_failed",
+    "title": "캐럴 틀 시간에 크리켓이 터졌다",
+    "overall": 60,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-25/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 45.6
+  },
+  {
     "date": "2026-12-24",
     "status": "qa_failed",
     "title": "3대0인데 진땀? 지금 배구 선두 싸움 미쳤다",

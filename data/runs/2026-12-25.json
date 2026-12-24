@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-25",
+  "status": "qa_failed",
+  "started_at": "2026-12-25T00:10:09+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-25T00:10:09+09:00",
+      "note": "",
+      "seconds": 23.2
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-25T00:10:32+09:00",
+      "note": "",
+      "seconds": 17.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-25T00:10:50+09:00",
+      "note": "",
+      "seconds": 25.9
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-25T00:11:16+09:00",
+      "note": "",
+      "seconds": 28.4
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-25T00:11:44+09:00",
+      "note": "1차",
+      "seconds": 16.0
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-25T00:12:00+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 17.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-25T00:12:18+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 26.0
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-25T00:12:44+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 31.1
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-25T00:13:15+09:00",
+      "note": "2차",
+      "seconds": 18.1
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-25T00:13:33+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 24.3
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-25T00:13:58+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 27.8
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-25T00:14:26+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 31.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-25T00:14:57+09:00",
+      "note": "3차",
+      "seconds": 16.7
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 48,
+        "hook": 75,
+        "clarity": 55,
+        "visual": 68,
+        "subtitle": 85,
+        "safety": 70
+      },
+      "overall": 64,
+      "pass": false,
+      "issues": [
+        "재미 부족: 중반(씬 2~5)이 대진 소개와 상황 설명 위주의 중계 요약 톤입니다. 드립은 씬 6의 '벼락치기' 정도이고 반전이 없습니다.",
+        "흐름 불명확: '인도는 하던 대로, 스리랑카는 훨씬 더 해야 하는 상황'만으로는 점수, 이닝, 목표가 무엇인지 알 수 없습니다. 왜 스리랑카가 벼락치기를 해야 하는지 시청자가 이해하기 어렵습니다.",
+        "시의성 위험: 설명란이 '경기 진행 중 기준'이고 마지막이 승부 예측 질문입니다. 경기 종료 후 업로드되거나 노출되면 낡은 정보가 되고 질문도 의미가 없어집니다.",
+        "확인 필요: 커탁 개최, 2차전, 12월 24일 일정, 이샨 키샨의 50점 돌파는 제공된 자료만으로 검증할 수 없습니다. 업로드 전에 공식 스코어카드로 대조해야 합니다.",
+        "장면 불일치(55% 프레임): 호랑이와 사자에 팀 유니폼이 없어 어느 팀인지 구분하는 단서가 사라졌습니다. 사자는 땀 흘리며 훈련하는 모습이 아니라 반바지 차림으로 포효하는 것처럼 보여 '온도차'와 '벼락치기 상황'이 약하게 전달됩니다.",
+        "장면 불일치(85% 프레임): 배경이 크리켓장이 아니라 골대와 라인이 있는 축구장처럼 보입니다. 밧줄 매듭 형태가 어색하고 유니폼도 없습니다.",
+        "이미지 디테일(30% 프레임): 주황색 공이 여러 개 떠 있어 타격한 공이 어느 것인지 불분명하고, 크리켓공보다 테니스공처럼 보입니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 경기가 끝났다면 최종 결과를 확인해 결과형 대본으로 바꾸고, '경기 진행 중' 문구와 승부 예측 질문을 빼세요. 2) 확인된 점수를 한 문장으로 넣어 격차를 바로 보여주세요(예: 몇 점을 몇 공 안에 따라가야 하는지). 3) 씬 2와 4의 설명형 문장을 줄이고 '캐럴 대신 크리켓' 콘셉트를 살리세요. 예를 들어 루돌프가 중간중간 리액션하다가 마지막에 반전을 주는 구성이 좋습니다. 4) '벼락치기' 드립은 앞당기고 끝에서 다시 회수하세요. 5) 재생성할 때 이미지 프롬프트에 호랑이는 파란 유니폼, 사자는 남색 유니폼을 반복해서 명시하고, 'cricket pitch with wickets, no football goal'을 추가하세요. 자막 스타일은 가독성이 좋으니 유지하세요."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 52,
+        "hook": 66,
+        "clarity": 58,
+        "visual": 74,
+        "subtitle": 88,
+        "safety": 72
+      },
+      "overall": 65,
+      "pass": false,
+      "issues": [
+        "재미: '벼락치기'와 '시험 전날' 비유가 2·5·6번 장면에서 반복됩니다. 중반(2~5번)은 경기 상황을 전하는 데 그쳐 긴장이 쌓이지 않습니다.",
+        "재미: 6번 반전(루돌프가 크리켓 규칙을 오늘 처음 봄)은 앞에 깔아둔 단서가 없고 뒤에 터지는 드립도 없어 약합니다.",
+        "훅: '크리켓이 터졌거든요'는 무슨 일이 터졌는지 알 수 없어, 크리켓에 관심 없는 시청자를 붙잡기 어렵습니다.",
+        "명확성: 스리랑카가 왜 '시작 전부터' 분발해야 하는지(1차전 결과 등) 설명이 없습니다. '인도는 하던 대로만, 스리랑카는 훨씬 더'도 근거 없이 들립니다.",
+        "명확성: '50점 돌파'가 이샨 키샨 개인 기록인지 인도 팀 점수인지 대본만으로는 모호합니다. 설명란은 키샨의 기록처럼 읽힙니다. 경기 결과나 이후 상황도 없습니다.",
+        "사실 확인 필요: 2026-12-24 인도 vs 스리랑카 T20 2차전 일정, 이샨 키샨의 출전과 50점 기록은 제공된 자료만으로 검증할 수 없습니다. 업로드 전에 공식 스코어카드와 대조해야 합니다.",
+        "업로드 시점 확인 필요: 대본이 '이브 밤'을 현재로 말합니다. 실행 폴더 날짜(2026-12-25)대로 25일에 올리면 시점이 어긋납니다.",
+        "이미지(0.6초): 썰매 앞의 위켓이 막대 4개로 썰매에 꽂힌 듯 보이며(위켓은 3개), 빨간 공은 야구공에 가까워 첫 화면에서 크리켓이 잘 드러나지 않습니다.",
+        "이미지(30%·55%): 호랑이의 얼굴, 유니폼, 모자가 장면마다 달라 같은 선수로 보이기 어렵습니다. 55% 프레임의 루돌프는 산타 모자가 없고 체형도 다릅니다.",
+        "이미지(85%): 배경 광고판에 'CALW'처럼 깨진 글자가 있고, 책상 위 배트 형태가 어색합니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 첫 문장에 구체적인 사건을 넣으세요. 예: '산타보다 먼저 날아온 게 있어요. 키샨의 50점!' 단, 기록이 확인된 경우에만 쓰세요. 2) 시험 비유는 한 번만 쓰고, 중반은 '캐럴 박자 → 타구에 썰매 종이 울림 → 루돌프 코가 전광판이 됨'처럼 장면마다 더 커지는 개그로 바꾸세요. 3) 반전은 앞에서 복선을 깔아 회수하세요. 예: 처음부터 루돌프가 전문가인 척 해설하다가, 마지막에 크리켓 배트를 썰매 노로 알고 있었음이 드러나는 식입니다. 4) 스리랑카가 몰린 이유를 확인된 사실로 한 줄 넣고, 50점이 누구의 기록인지 분명히 하세요. 확인이 안 되면 수치는 빼세요. 5) 업로드 시점에 맞춰 '이브 밤' 표현을 조정하세요. 6) 이미지 재생성 때는 루돌프(산타 모자)와 호랑이(유니폼·모자)의 외형 묘사를 모든 프롬프트에 똑같이 고정하고, 'no text, no signboards'와 'three stumps'를 명시하세요. 자막은 현재 가독성이 좋으니 그대로 유지하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 44,
+        "hook": 66,
+        "clarity": 45,
+        "visual": 64,
+        "subtitle": 76,
+        "safety": 80
+      },
+      "overall": 60,
+      "pass": false,
+      "issues": [
+        "마지막 반전이 성립하지 않음: '당신은 크리켓 룰 알아요, 아니면 루돌프예요?'는 누가 누구에게 하는 말인지 알 수 없고 웃음 포인트도 없음",
+        "'네, 노인 줄 알았답니다'는 귀로 들으면 '노인(老人)'으로 오해하기 쉬움. 85% 프레임 자막도 '노네요 네 노인'으로 끊겨 더 헷갈림",
+        "'아주 좋은 썰매 노네요'는 해설자 대사인지 구분이 안 됨. 화자 전환이 표시되지 않음",
+        "'인도는 하던 대로, 스리랑카는 훨씬 더 필요한 판'은 무엇이 더 필요한지 빠져 있음. '시험 범위가 두 배' 비유와 화면 자막 '훨씬 더 필요'도 뜻이 통하지 않음",
+        "훅에서 '키샨의 50점'을 던진 뒤 키샨의 활약이 구체적으로 이어지지 않음. 화면에서는 호랑이가 키샨인지도 설명되지 않음",
+        "'캐럴 박자', '썰매 종', '전광판급 코 폭발'이 인과 없이 나열돼 흐름과 리듬이 약함. 크리켓을 모르는 시청자는 따라가기 어려움",
+        "55% 프레임: 내레이션과 상단 자막은 '종까지 딸랑'인데 썰매 종이 화면에 없고 공만 폭발함 (장면 불일치)",
+        "55% 프레임: 위켓 기둥이 5개 안팎으로 겹쳐 그려짐 (위켓 한 세트는 3개)",
+        "85% 프레임: 배트가 두 개처럼 겹치고 손과의 연결이 어색함. 썰매에 바퀴가 달렸고 배경 위켓 기둥은 2개뿐임",
+        "확인 필요: 인도 대 스리랑카 T20 2차전, 이샨 키샨의 50점 기록은 이 자료만으로 검증할 수 없음. 경기 날짜와 스코어카드 대조 필요",
+        "확인 필요: '루돌프'는 캐릭터 상표권이 주장되는 이름이므로 수익화 영상에서 캐릭터로 쓰는 데 문제가 없는지 점검"
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 개그 축을 '루돌프 박사가 배트를 노로 안다' 하나로 잡고 초반에 심은 뒤 마지막에 터뜨리세요. 예: '박사님, 저 장비는 뭐죠?' → '노입니다.' → '방금 저걸로 50점 쳤는데요?' → '...그럼 아주 잘 젓는 선수네요.'\n2) 화자를 '박사님,' 같은 호칭으로 분명히 나누고, '노인 줄'처럼 오해되는 발음은 '배 젓는 노인 줄'이 아니라 '젓는 도구인 줄'로 바꾸세요. 마지막 '루돌프예요?' 문장은 삭제하세요.\n3) 상황 설명은 '스리랑카는 이번에 꼭 이겨야 하는 판'처럼 한 문장으로 쓰되, 사실인지 확인하고 넣으세요.\n4) 키샨 역할의 호랑이를 첫 등장 때 이름으로 소개하세요.\n5) 재생성 시 종 장면에는 큰 황금 썰매 종이 공에 맞는 모습을 확실히 넣고, 위켓은 기둥 3개 한 세트, 배트는 1개만 나오게 하세요.\n6) 자막은 '노네요 / 네'처럼 문장 경계에서 끊으세요."
+    }
+  ],
+  "marketer": {
+    "summary": "성탄절 트렌드는 이상민의 채무 대위변제 공방이 검색량 1위이고, 인도-스리랑카 크리켓, 박시환 검색, '나 홀로 집에', 유럽의 현금 보유 권고가 뒤를 잇습니다.",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "이상민",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "news": [
+          "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+          "이상민, 이혜영과의 40억 논란 종결 선언…\"지난 20년 부정당할 수 없어\"",
+          "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]"
+        ],
+        "topic": "이상민·이혜영 '40억 논란', 지금 쟁점은 뭔가: 빚 대위변제가 있었나 없었나",
+        "why_now": "이상민이 채권자들에게 확인한 결과 7~8년간 누군가 채무를 대위변제한 사실이 없다고 밝혔고, 논란 종결을 선언했다는 보도가 나왔습니다.",
+        "angle": "30초 쟁점 정리. '한쪽 주장 / 이상민 측 해명 / 아직 확인할 것' 3칸 카드로 구성하고, '대위변제'라는 말은 '남이 대신 갚아주는 것'이라고 한 줄로 풀어줍니다. 누가 맞는지는 단정하지 않고 조롱성 드립은 뺍니다.",
+        "target": "30~50대 예능·연예 이슈 관심층",
+        "fun_score": 7,
+        "risk": "high",
+        "risk_note": "실존 인물의 사생활과 금전 분쟁입니다. 양측 주장을 사실처럼 단정하면 명예훼손 소지가 있습니다. 게시 전 원문과 양측의 최신 입장을 확인하고 '주장'임을 표기해야 합니다."
+      },
+      {
+        "rank": 2,
+        "keyword": "india vs sri lanka",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "India vs Sri Lanka Live Score, 2nd T20I: Ishan Kishan hits fifty to keep India on course for a big total"
+        ],
+        "topic": "인도 vs 스리랑카 T20 2차전, 이샨 키샨 50점 돌파에 검색 폭발",
+        "why_now": "커탁에서 열리는 두 번째 T20 국제경기가 진행 중이며, 이샨 키샨이 50점을 넘겨 인도가 큰 점수를 향해 가고 있다는 실시간 보도가 있습니다.",
+        "angle": "'성탄절에 한국 검색어에 크리켓이?' 하는 반전으로 시작해 지금 경기 상황을 야구 중계 톤으로 과장해 전합니다. 최종 결과는 경기 종료 후 확인해 넣습니다.",
+        "target": "해외 스포츠 팬, 국내 거주 남아시아 출신 시청자, 호기심 많은 20~30대",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "실시간 경기라 점수와 결과가 바뀝니다. 중계 영상과 사진은 저작권 문제로 사용하지 않습니다."
+      },
+      {
+        "rank": 3,
+        "keyword": "박시환",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "택배 뛰던 슈스케 준우승자, ‘두 딸 아빠’ V.O.S 김경록... 성탄전야 달궈",
+          "'미스터트롯4' 김용빈 \"전혀 몰라\"…'구로 김용빈' 누구?[노컷트롯]",
+          "'미스터트롯4' 박선주 \"감히 제2의 임영웅 봤다\" 극찬 누구?"
+        ],
+        "topic": "'슈스케 준우승자' 박시환, 다시 검색창에 뜬 이유",
+        "why_now": "'택배 뛰던 슈스케 준우승자'와 '미스터트롯4' 관련 기사들이 함께 노출되고 있어, 방송 출연을 계기로 관심이 몰린 것으로 추정됩니다.",
+        "angle": "'슈스케 준우승 → 택배 → 다시 무대' 흐름의 재도전 서사를 자막 타임라인으로 보여주고 '이 목소리 기억나는 사람?'으로 댓글을 유도합니다. 출연 프로그램과 무대 내용은 원문 확인 후 확정합니다.",
+        "target": "슈스케를 보던 30~40대, 트롯·오디션 팬",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "뉴스 제목만으로는 어느 방송에 어떻게 출연했는지 불분명합니다. 생계 관련 이야기를 동정이나 비하로 다루지 않아야 합니다."
+      },
+      {
+        "rank": 4,
+        "keyword": "치매",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "[진천소식]문백 옥성리·백곡 석현리 우수 치매안심마을 지정 등",
+          "진천군, 문백 옥성리·백곡 석현리 우수 치매안심마을 지정",
+          "진천군, 치매 친화 공동체 확산… 옥성리·석현리 우수마을 추가 선정"
+        ],
+        "topic": "마을 전체가 치매 안심? 진천 '우수 치매안심마을' 두 곳",
+        "why_now": "진천군이 문백 옥성리와 백곡 석현리를 우수 치매안심마을로 추가 지정했다는 보도가 이어졌습니다.",
+        "angle": "'이 동네는 길 잃은 어르신을 그냥 안 지나친다'는 콘셉트의 따뜻한 상황극으로 열고, 지정 소식을 30초에 정리합니다. 마을의 실제 활동은 기사 본문에서 확인한 것만 넣습니다.",
+        "target": "부모님 건강을 걱정하는 40~60대",
+        "fun_score": 4,
+        "risk": "medium",
+        "risk_note": "치매 환자를 웃음거리로 만들지 않아야 합니다. 예방이나 치료 효과를 단정하는 표현은 피합니다."
+      },
+      {
+        "rank": 5,
+        "keyword": "단발",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [],
+        "topic": "성탄절에 갑자기 '단발' 검색, 다들 머리 자를 생각?",
+        "why_now": "관련 뉴스가 없어 급상승 이유는 확인되지 않았습니다.",
+        "angle": "'자를까 말까' 내적 갈등 상황극. 미용실 예약 버튼 앞에서 30초 동안 흔들리다가 '당신의 선택은?' 댓글 투표로 끝냅니다. 특정 연예인 때문이라고 연결하지 않습니다.",
+        "target": "헤어스타일 변화를 고민하는 10~30대",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "검색 이유가 확인되지 않았으니 게시 전에 실제 계기를 찾아봐야 합니다."
+      },
+      {
+        "rank": 6,
+        "keyword": "나홀로집에2",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
+          "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+          "‘나 홀로 집에’ 케빈 털모자, 경매가1억3000만 원 낙찰"
+        ],
+        "topic": "올해도 돌아온 케빈, 털모자가 1억3000만 원?",
+        "why_now": "크리스마스 영화 편성과 함께 '36년째 케빈', 케빈 털모자 1억3000만 원 낙찰 기사가 나왔습니다.",
+        "angle": "숫자 충격 비교. '내 털모자 vs 케빈 털모자 1억3000만 원'으로 시작해 '36년째 크리스마스 근무 중인 케빈' 드립으로 마무리합니다.",
+        "target": "크리스마스에 집에 있는 전 연령",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": "영화 장면, 포스터, 음악은 저작권이 있으므로 직접 그린 소품이나 자체 연출을 사용합니다. 모자가 어느 편의 소품인지는 원문에서 확인해야 합니다."
+      },
+      {
+        "rank": 7,
+        "keyword": "유럽 중앙은행",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+          "AI 해킹에 현금 챙기라는 유럽 … '지갑 없는 한국'의 금융망은 안전한가",
+          "캐나다 정부가 시민들에게 '현금 보유' 당부하는 이유"
+        ],
+        "topic": "'현금 챙겨두세요', 유럽에서 이런 말이 나오는 이유",
+        "why_now": "AI 해킹 우려 속에 유럽과 캐나다에서 현금 보유를 권고한다는 보도가 잇따랐습니다.",
+        "angle": "'지갑 없이 사는 나, 결제가 멈춘다면?' 편의점 상황극으로 시작해 왜 난리인지 정리하고, '지금 지갑에 현금 얼마 있음?' 댓글을 유도합니다.",
+        "target": "간편결제를 주로 쓰는 20~40대",
+        "fun_score": 8,
+        "risk": "medium",
+        "risk_note": "금융 불안이나 사재기를 부추기지 않아야 합니다. 권고한 기관이 어디이고 내용이 무엇인지 원문에서 확인해야 합니다."
+      },
+      {
+        "rank": 8,
+        "keyword": "중소벤처기업진흥공단",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "'중소벤처기업진흥공단'이 검색어에? 무슨 일인지 확인부터",
+        "why_now": "관련 뉴스가 없어 급상승 이유는 확인되지 않았습니다.",
+        "angle": "공지나 접수 일정 등 실제 계기를 확인한 뒤 '사장님들이 지금 검색하는 그것' 형식으로 30초 정리합니다. 계기를 못 찾으면 제작을 보류하는 편이 좋습니다.",
+        "target": "중소기업 대표, 창업 준비자",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "근거 없이 지원금이나 마감 정보를 만들면 시청자에게 피해가 갈 수 있습니다."
+      },
+      {
+        "rank": 9,
+        "keyword": "물류",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
+          "동원그룹, 임원 16명 인사…물류·글로벌 사업에 힘",
+          "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사"
+        ],
+        "topic": "동원그룹 임원 16명 인사, 물류에 힘 실었다",
+        "why_now": "동원그룹이 임원 인사를 발표했고, 박성순 동원로엑스 대표가 사장으로 승진했으며 물류·글로벌 사업에 힘을 실었다는 보도가 나왔습니다.",
+        "angle": "'참치로 아는 그 회사, 이번 인사의 키워드는 물류' 반전형 구성으로 승진과 인사 방향을 숫자 중심으로 정리합니다.",
+        "target": "직장인, 취업 준비생, 투자 관심층",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": "'물류' 검색량이 이 인사 때문인지는 확실하지 않습니다. 주가 전망이나 투자 권유로 보이는 표현은 피합니다."
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "서장훈",
+        "blocked_by": "폭행"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 2,
+    "reason": "후보 중 검색량이 2000+로 가장 높습니다. 보고서의 news 제목에는 최종 결과, 팀 점수, 남은 공 수가 없고 실시간으로 조회할 수단도 없어, QA가 요청한 결과형 전환과 점수 격차 문장은 반영하지 못했습니다. 확인된 숫자인 이샨 키샨의 50점만 사용했고, '경기 진행 중' 문구와 승부 예측 질문은 뺐습니다. 업로드 전에 최종 스코어를 확인해 씬 4에 결과를 넣는 것을 권합니다. 'no football goal'은 이미지 AI가 오히려 골대를 그릴 수 있어 빼고, 'cricket pitch with wooden wickets'로 긍정형 지정했습니다. 벼락치기 드립은 씬 2로 앞당기고 마지막 루돌프 반전으로 회수했습니다.",
+    "title": "캐럴 틀 시간에 크리켓이 터졌다",
+    "hook": "루돌프도 썰매 세웠어요. 캐럴 대신 크리켓이 터졌거든요.",
+    "bgm_mood": "hype",
+    "style": "vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "루돌프도 썰매 세웠어요. 캐럴 대신 크리켓이 터졌거든요.",
+        "on_screen_text": "캐럴 대신 크리켓",
+        "image_prompt": "A shocked cute reindeer with a glowing red nose and a Santa hat stopping a sleigh and staring wide-eyed at a flying red cricket ball, snowy night beside a cricket pitch with wooden wickets, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 2,
+        "narration": "인도 대 스리랑카 티트웬티 2차전. 스리랑카는 시작 전부터 벼락치기급 분발이 필요했는데요.",
+        "on_screen_text": "벼락치기 각",
+        "image_prompt": "A panicked cartoon lion wearing a navy blue cricket uniform frantically practicing with a wooden bat, a cartoon tiger wearing a bright blue cricket uniform calmly watching, cricket pitch with wooden wickets, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 3,
+        "narration": "루돌프가 어디 보자 하는 순간, 이샨 키샨이 방망이로 캐럴 박자를 탑니다.",
+        "on_screen_text": "키샨 등판",
+        "image_prompt": "An energetic cartoon tiger wearing a bright blue cricket uniform swinging a wooden cricket bat with huge power on a cricket pitch with wooden wickets, a red ball blazing like a comet, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 4,
+        "narration": "50점 돌파! 인도는 큰 점수 고속도로 진입! 루돌프 코가 더 빨개졌어요.",
+        "on_screen_text": "50점 돌파",
+        "image_prompt": "An amazed cute reindeer with an extremely bright glowing red nose cheering next to a proud cartoon tiger wearing a bright blue cricket uniform raising a wooden bat, cricket pitch with wooden wickets, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 5,
+        "narration": "인도는 하던 대로만, 스리랑카는 훨씬 더. 시험 전날 온도차 그 자체죠.",
+        "on_screen_text": "온도차 실화",
+        "image_prompt": "A relaxed cartoon tiger wearing a bright blue cricket uniform sipping juice beside a sweating cartoon lion wearing a navy blue cricket uniform doing push-ups, cricket pitch with wooden wickets, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 6,
+        "narration": "근데 반전. 제일 급하게 벼락치기 중인 건 루돌프예요. 크리켓 규칙을 오늘 처음 봤거든요.",
+        "on_screen_text": "여기서 반전",
+        "image_prompt": "A panicked cute reindeer with a glowing red nose and a Santa hat cramming at a desk at night surrounded by tall stacks of plain books, a wooden cricket bat leaning on the desk, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      },
+      {
+        "id": 7,
+        "narration": "이브 밤, 당신은 캐럴파예요, 크리켓 벼락치기파예요?",
+        "on_screen_text": "너는 무슨 파",
+        "image_prompt": "A cute reindeer with a glowing red nose holding a golden bell in one hoof and a wooden cricket bat in the other, looking puzzled on a snowy cricket pitch with wooden wickets, vibrant 3D cartoon, cute expressive animal characters, bright stadium lighting, festive colors, high detail"
+      }
+    ],
+    "description": "성탄 이브 검색창에 캐럴 대신 크리켓! 인도 vs 스리랑카 T20 2차전, 이샨 키샨 50점 돌파\n루돌프도 벼락치기 들어갔습니다.\n#크리켓 #인도스리랑카 #이샨키샨",
+    "tags": [
+      "크리켓",
+      "인도 스리랑카",
+      "india vs sri lanka",
+      "T20",
+      "이샨 키샨",
+      "크리스마스 이브",
+      "스포츠 이슈",
+      "쇼츠"
+    ],
+    "comment_question": "이브 밤 당신은 캐럴파 vs 크리켓 벼락치기파? 크리켓 처음 본 루돌프 동지도 손 드세요!"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 45.6,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Volatile Reaction",
+    "bgm_mood": "hype",
+    "bgm_credit": "Music: \"Volatile Reaction\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "루돌프도 썰매 세웠어요. 캐럴 대신 크리켓이 터졌거든요.",
+      "on_screen_text": "캐럴 대신 크리켓",
+      "image": "runs/2026-12-25/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "인도 대 스리랑카 티트웬티 2차전. 스리랑카는 시작 전부터 벼락치기급 분발이 필요했는데요.",
+      "on_screen_text": "벼락치기 각",
+      "image": "runs/2026-12-25/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "루돌프가 어디 보자 하는 순간, 이샨 키샨이 방망이로 캐럴 박자를 탑니다.",
+      "on_screen_text": "키샨 등판",
+      "image": "runs/2026-12-25/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "50점 돌파! 인도는 큰 점수 고속도로 진입! 루돌프 코가 더 빨개졌어요.",
+      "on_screen_text": "50점 돌파",
+      "image": "runs/2026-12-25/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "인도는 하던 대로만, 스리랑카는 훨씬 더. 시험 전날 온도차 그 자체죠.",
+      "on_screen_text": "온도차 실화",
+      "image": "runs/2026-12-25/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "근데 반전. 제일 급하게 벼락치기 중인 건 루돌프예요. 크리켓 규칙을 오늘 처음 봤거든요.",
+      "on_screen_text": "여기서 반전",
+      "image": "runs/2026-12-25/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "이브 밤, 당신은 캐럴파예요, 크리켓 벼락치기파예요?",
+      "on_screen_text": "너는 무슨 파",
+      "image": "runs/2026-12-25/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-25/thumbnail.jpg",
+  "video_file": "videos/2026-12-25.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-25T00:15:14+09:00"
+}
