@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-26",
+    "status": "qa_failed",
+    "title": "새벽 2시에 줄 선 곳이 빵집? 대전의 엔비디아",
+    "overall": 68,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-26/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 42.69
+  },
+  {
     "date": "2026-12-25",
     "status": "qa_failed",
     "title": "캐럴 틀 시간에 크리켓이 터졌다",

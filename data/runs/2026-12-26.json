@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-26",
+  "status": "qa_failed",
+  "started_at": "2026-12-26T00:17:42+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-26T00:17:42+09:00",
+      "note": "",
+      "seconds": 20.9
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-26T00:18:03+09:00",
+      "note": "",
+      "seconds": 16.7
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-26T00:18:19+09:00",
+      "note": "",
+      "seconds": 29.0
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-26T00:18:48+09:00",
+      "note": "",
+      "seconds": 33.1
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-26T00:19:21+09:00",
+      "note": "1차",
+      "seconds": 16.2
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-26T00:19:37+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 40.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-26T00:20:18+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 28.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-26T00:20:46+09:00",
+      "note": "2차",
+      "seconds": 20.5
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-26T00:21:07+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 24.1
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-26T00:21:31+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 25.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-26T00:21:56+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 30.1
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-26T00:22:26+09:00",
+      "note": "3차",
+      "seconds": 13.8
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 68,
+        "hook": 75,
+        "clarity": 70,
+        "visual": 45,
+        "subtitle": 70,
+        "safety": 65
+      },
+      "overall": 67,
+      "pass": false,
+      "issues": [
+        "55% 프레임(장면 4): 고양이 얼굴이 심하게 깨졌습니다. 감은 눈처럼 보이는 눈 위에 큰 초록 눈이 따로 있어 눈이 네 개처럼 보이고, 코와 입의 배치도 어색합니다. 케이스 안 케이크 뒤에 고양이가 들어가 있는 구도도 '진열장 밖에서 보고 놀란다'는 의도와 다릅니다.",
+        "85% 프레임(장면 7): 우하단에 '© Cardi...' 형태의 워터마크 같은 글자가 노출됩니다. 타인 저작물로 오해받거나 저작권 문제를 지적받을 수 있습니다.",
+        "0.6초 프레임(장면 1): 빵집 창의 작은 간판 글자가 깨져 있습니다.",
+        "장면 4 대본: '4만 9천 원짜리 케이크에 20만 원을 달라는 사례'에 되팔이라는 주체가 없어, 성심당이 20만 원을 받는 것처럼 오해될 수 있습니다. (배수 계산은 200,000 ÷ 49,000 ≈ 4.08배로 '네 배가 넘어요'는 맞습니다.)",
+        "확인 필요: 4만 9천 원 가격, 20만 원 요구 사례, '대전의 엔비디아' 별칭, '대만에서도 주목'의 출처와 시점(올해 상황인지 지난해 보도인지)",
+        "확인 필요: 30%·55% 프레임에는 하단 내레이션 자막이 없고 상단 문구만 보입니다. 자막이 끊기는 구간이거나 누락됐을 수 있습니다.",
+        "장면 6은 '대전의 엔비디아'가 왜 그런 별명인지 연결이 약합니다. 기획상의 가죽 재킷 연출은 특정 실존 인물을 연상시킬 수 있으니 결과 이미지를 확인해야 합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 장면 4 이미지를 다시 생성하세요. 고양이는 진열장 '밖'에 두고 유리 너머로 케이크를 보게 하며, 눈 두 개·코 하나·입 하나인 정상 얼굴이어야 합니다(프롬프트 예: 'cat standing outside the glass case, two eyes, simple face'). 2) 장면 7은 워터마크와 글자가 없는 이미지로 교체하세요(프롬프트에 'no text, no watermark, no logo' 추가). 잘라내기만 할 경우 캐릭터가 잘리지 않는지 확인하세요. 3) 장면 1도 'no signage text'를 넣어 다시 생성하세요. 4) 전 구간에서 내레이션 자막이 빠짐없이 나오는지 확인하세요. 5) 재작업 때 장면 4 대본을 '4만 9천 원짜리를 20만 원에 되팔겠다는 사례까지 등장'처럼 고치고(출처 확인 후), 음성과 자막도 함께 갱신하세요. 확인되지 않는 '대만 주목' 문장은 빼는 편이 안전합니다."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 68,
+        "hook": 72,
+        "clarity": 66,
+        "visual": 60,
+        "subtitle": 80,
+        "safety": 68
+      },
+      "overall": 69,
+      "pass": false,
+      "issues": [
+        "[대본] 장면 4의 '4만 9천 원짜리 케이크에 20만 원을 달라는 사례'에 '되팔이'라는 말이 없습니다. 누가 20만 원을 요구했는지 알 수 없어, 성심당이 그 값을 받는다고 오해할 수 있습니다. 실존 업체라 명예훼손·허위 정보 위험이 있고, 반전의 재미도 흐려집니다.",
+        "[대본] 배수 계산은 맞습니다. 200,000 ÷ 49,000 ≈ 4.08배이므로 '네 배가 넘어요'는 문제없습니다.",
+        "[확인 필요] 올해 크리스마스 새벽 2시 대기, 딸기시루 가격 4만 9천 원(어느 크기 기준인지), 20만 원 되팔이 사례, '대전의 엔비디아'라는 별명, '대만에서도 주목'의 출처를 업로드 전에 확인해야 합니다. 업로드 시점이 크리스마스 이후라면 '지금 대란'이라는 시제도 점검하세요.",
+        "[이미지] 첫 프레임 간판에 'Thej Ciaken Bakery'처럼 깨진 영문이 크게 보입니다. 펭귄 목도리에도 의미 없는 글자가 있습니다. 훅이자 썸네일이 될 수 있는 화면이라 AI 생성 티가 바로 드러납니다.",
+        "[이미지] 첫 장면의 펭귄들은 옆으로 뭉쳐 서 있어 '긴 줄'로 읽히지 않습니다. 새벽 2시의 긴 대기라는 충격이 약합니다.",
+        "[이미지] 딸기시루 장면이 전구 달린 다단 타워 케이크로 그려져 실제 '시루' 형태의 제품과 다릅니다. 주변 캐릭터도 정체가 모호합니다.",
+        "[자막, 확인 필요] 30%·55% 지점 프레임에는 상단 문구만 있고 내레이션 자막이 없습니다. 단어 사이 공백일 수 있으나 자막 누락 여부를 확인하세요.",
+        "[구성] 장면 2는 '추워도 꼭 사야 한다'는 설명에 그쳐 초반 리듬이 처집니다."
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 장면 4 내레이션에 되팔이임을 분명히 넣으세요. 예: '근데 여기서 반전. 4만 9천 원짜리를 20만 원에 되팔겠다는 사람까지 등장.' 상단 문구도 '되팔이 20만 원?'으로 바꾸세요. 사례가 확인되지 않으면 해당 내용을 빼세요.\n2) 가격, 별명, 대만 관련 내용은 출처를 확인하고, 확인되지 않는 문장은 삭제하세요.\n3) 장면 2는 짧게 줄이거나 '패딩 입고 밤샘' 같은 상황 드립으로 바꿔 딸기시루 공개를 앞당기세요.\n4) 장면 1 이미지는 다시 생성하세요. 'bakery'와 간판·차양 윗벽이 보이는 구도를 피하고, 빵이 보이는 창문을 가까이 잡으세요. 'no signs, no letters, plain scarves'를 넣고, 줄은 화면 깊숙이 한 줄로 이어지는 대각선 구도로 지정하세요.\n5) 장면 3은 '둥글고 높은 원통형 한 덩어리 케이크에 딸기가 수북이 쌓인 모습'으로 지정하고 전구와 주변 캐릭터는 빼세요.\n6) 내레이션 전 구간에 자막이 나오는지 확인하세요. 마지막 장면 자막은 자는 펭귄 얼굴에 닿지 않게 조금 아래로 내리면 좋습니다."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 68,
+        "hook": 65,
+        "clarity": 80,
+        "visual": 45,
+        "subtitle": 85,
+        "safety": 70
+      },
+      "overall": 68,
+      "pass": false,
+      "issues": [
+        "55% 지점(장면 5) 오른쪽 아래에 '© Milla…'로 보이는 워터마크가 찍혀 있음. 생성 이미지의 가짜 워터마크일 수 있지만, 시청자에게는 남의 그림을 도용한 것처럼 보여 저작권 신고나 신뢰도 문제가 생길 수 있음",
+        "장면 5는 '딸기 케이크가 로켓을 타는' 컷인데 케이크가 없고, 눈 같은 무늬가 달린 거대한 딸기 모양 로켓만 있음. '케이크가 아니라 급등주' 드립이 전달되지 않음",
+        "첫 프레임(장면 1)의 빵이 빵이 아니라 노란 공이나 귤 더미처럼 보임. 창도 왼쪽 가장자리에 잘려 있어 '빵집 앞 줄'이 첫눈에 읽히지 않고 훅이 약해짐",
+        "자막이 '부르는 값이 네 / 배를…'처럼 수 표현 중간에서 끊겨 읽는 흐름이 어색함",
+        "확인 필요: 올해 크리스마스 새벽 2시 대기 상황, 딸기시루 가격 4만 9천 원, 20만 원 되팔이 호가, '대만도 주목'의 최신 근거를 업로드 전에 출처로 확인할 것 (계산 자체는 20만 ÷ 4.9만 ≈ 4.08배로 '네 배를 넘어요'가 맞음)"
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 장면 5를 다시 생성하세요. 흰 크림 시트와 생딸기가 분명한 원통형 케이크 전체가 로켓 위에 올라탄 구도로 하고, 딸기 모양 로켓이나 눈 달린 딸기는 피하세요. 프롬프트에 'no watermark, no text, no signature, no logo'를 넣고, 결과물의 네 모서리에 워터마크가 없는지 확인하세요. 2) 장면 1은 결이 보이는 갈색 식빵·크루아상·바게트가 진열된 빵집 쇼윈도가 화면 안에 크게 들어오게 하고, 그 앞에서부터 펭귄 줄이 이어지게 하세요. 3) 재렌더할 때 자막 '네 배를'은 한 덩어리로 묶으세요. 4) 가격, 되팔이 호가, 대만 언급, 새벽 줄서기는 업로드 전에 기사로 확인하고, 올해 상황이 확인되지 않으면 기획 담당에게 표현 수정을 요청하세요."
+    }
+  ],
+  "marketer": {
+    "summary": "크리스마스 직후 트렌드는 성심당 케이크 대란과 드라마·음악방송 등 연말 콘텐츠가 이끌고, 집값·증시·환율 같은 연말 돈 이슈와 축구 소식이 함께 검색되는 흐름",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "한강 벨트",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "서울 아파트의 매매수급지수 100.8…강남권 매도 쏠림에 '균형' 근접",
+          "\"5억 전세 살다 2500만원 더 내라고?\"…내년 서울 집값 흔들 변수는",
+          "목동도 꺾였다…전셋값은 98주째 올라"
+        ],
+        "topic": "서울 아파트 매매수급지수 100.8, '사자'와 '팔자'가 거의 균형이라는데 전셋값은 왜 98주째 오를까",
+        "why_now": "강남권 매도 쏠림으로 서울 매매수급지수가 균형에 근접했고, 목동도 꺾였지만 전셋값은 98주째 오른다는 보도가 나옴",
+        "angle": "'집주인 vs 세입자' 줄다리기 상황극. 매매 쪽 줄은 팽팽해지는데 전세 쪽 줄만 98주째 끌려가는 반전을 숫자 자막으로 보여주기",
+        "target": "2040 무주택자·세입자·내 집 마련 관심층",
+        "fun_score": 6,
+        "risk": "medium",
+        "risk_note": "부동산 정책·정치 논쟁으로 번질 수 있음. 집값 전망이나 매수·매도 권유는 피할 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "시가총액",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
+          "[2026 리와인드] 금투(증권·운용·가상자산)업계 10대뉴스",
+          "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?"
+        ],
+        "topic": "'코스피 3100조원 증발' 헤드라인과 개미들의 산타 기다리기",
+        "why_now": "연말 결산 시즌을 맞아 작년 주도주 '조방원'이 지고 금융주가 버텼다는 정리 기사와 시총 증발 기사가 나옴",
+        "angle": "산타를 기다리는 개미 상황극. '작년의 주인공 조방원 퇴장, 금융주 생존' 연말 시상식 패러디",
+        "target": "2040 개인 투자자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "3100조원의 산정 기간과 기준은 제목만으로 알 수 없으므로 원문 확인 필요. 종목 추천과 손실 조롱은 피할 것"
+      },
+      {
+        "rank": 3,
+        "keyword": "성심당",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "“큰돈 마다치 않는 한국인들”…성심당 ‘딸기시루 대란’ [잇슈 키워드]",
+          "\"추워도 이건 꼭 사야죠\"…크리스마스 새벽 2시부터 '북새통'",
+          "\"대전의 엔비디아, 성심당\" 4만9000원짜리 케이크에 20만원 요구…대만도 주목"
+        ],
+        "topic": "새벽 2시 줄서기, 4만9000원 딸기시루에 20만원 요구까지 '대전의 엔비디아' 현상",
+        "why_now": "크리스마스 딸기시루 대란으로 새벽부터 북새통이 벌어졌고, 웃돈 요구 사례가 대만에서도 주목받음",
+        "angle": "케이크를 주식처럼 중계하는 증시 뉴스 패러디. '시루 4만9000원 상장, 장외가 20만원 호가' 차트 연출",
+        "target": "전 연령, 특히 1030 디저트·밈 소비층",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": "20만원은 '요구'한 가격이므로 실제 거래가처럼 표현하지 말 것. 되팔이를 부추기는 연출은 피할 것"
+      },
+      {
+        "rank": 4,
+        "keyword": "천천히 강렬 하게",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
+          "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
+          "공유, 송혜교 진짜 여친처럼 챙기네..추울까봐 난로도 샀다 '스윗' [핫피플]"
+        ],
+        "topic": "시대극 싫어하는 사람도 빠진다는 '천천히 강렬하게', 왜 다들 '천강' 얘기일까",
+        "why_now": "'제목다운 작품'이라는 평가와 '천강'으로 공유의 힘이 부활했다는 보도가 이어지고, 촬영 관련 미담도 화제",
+        "angle": "'나 시대극 안 봐' 하던 친구가 천천히, 그러다 강렬하게 빠져드는 과몰입 단계별 상황극",
+        "target": "2040 드라마 시청자",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "배우 간 미담을 열애설처럼 연출하지 말 것. 드라마 장면·스틸 사용 시 저작권 확인"
+      },
+      {
+        "rank": 5,
+        "keyword": "성시경",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "성시경 - 사랑에 빠지고 싶다 | KBS 261225 방송",
+          "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
+          "‘더 시즌즈’ 로이킴·규현, 시스루 패션→‘미사’ 소지섭 재현"
+        ],
+        "topic": "크리스마스 밤 음악방송에서 흘러나온 '사랑에 빠지고 싶다'",
+        "why_now": "12월 25일 KBS 방송의 성시경 '사랑에 빠지고 싶다' 무대가 기사화되며, 같은 시기 음악 예능 화제도 이어짐",
+        "angle": "'크리스마스에 혼자 이 노래 들은 사람 특징' 공감 상황극. 제목은 사랑에 빠지고 싶은데 현실은 이불에 빠지는 반전",
+        "target": "2040 발라드 팬·연말 솔로",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "방송 영상과 음원은 저작권 확인 필요. 가수의 사생활은 언급하지 말 것"
+      },
+      {
+        "rank": 6,
+        "keyword": "너의 그라운드",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
+          "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
+          "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여"
+        ],
+        "topic": "13년 만에 재회한 첫사랑에 야구까지, 한효주·공명의 '너의 그라운드'",
+        "why_now": "크리스마스 안방극장 출격을 알렸고, 고우림 합류와 정수민의 OST 참여 소식이 함께 나옴",
+        "angle": "'13년 만에 첫사랑을 다시 만나면' 현실 vs 드라마 비교 상황극. 야구 중계 톤으로 '첫사랑, 13년 만에 타석에 들어섭니다'",
+        "target": "2030 로맨스 드라마 팬·야구 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "드라마 장면과 OST 사용 시 저작권 확인"
+      },
+      {
+        "rank": 7,
+        "keyword": "전북 현대 모터스 fc",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "'왼발 스페셜리스트' 이영재, 평생의 동반자 만났다...26일 서울서 결혼식",
+          "전북현대 이영재, 12월 26일 백년가약…새로운 인생의 출발",
+          "국가대표 축구선수 이영재, 예비 신부 최예나 씨와 화촉 “좋은 사람과 평생 함께 할게요”"
+        ],
+        "topic": "전북현대 '왼발 스페셜리스트' 이영재, 12월 26일 결혼",
+        "why_now": "이영재가 26일 서울에서 예비 신부와 결혼식을 올린다는 보도가 나옴",
+        "angle": "축구 중계식 축하 영상. '왼발 스페셜리스트, 인생 최고의 어시스트를 만났습니다' 콘셉트",
+        "target": "K리그 팬·전북 팬",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "실존 인물의 사생활이므로 축하 톤을 유지하고, 배우자의 신상이나 사진은 다루지 말 것"
+      },
+      {
+        "rank": 8,
+        "keyword": "배준호",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+          "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+          "\"계약 1년 반 남았는데 빨리 붙잡아라\" 英 BBC, 엄지성 재계약 촉구… '126G 경쟁자' 밀어낸 24세의 반란"
+        ],
+        "topic": "남들 쉴 때 뛴다, 배준호·백승호·엄지성의 박싱데이 출격",
+        "why_now": "성탄절 연휴 영국 박싱데이에 한국 선수들이 출격한다는 보도가 나옴",
+        "angle": "'크리스마스 다음 날 나: 이불 속 / 배준호: 그라운드' 비교 밈과 코리안리거 3인 관전 포인트 30초 정리",
+        "target": "1030 해외축구 팬",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "경기 결과와 출전 여부는 업로드 시점에 확인할 것. 경기 영상은 중계권 문제로 사용 주의"
+      },
+      {
+        "rank": 9,
+        "keyword": "유로",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+          "美달러화 올해 8% 넘게 상승…4년 만에 최대 강세",
+          "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전"
+        ],
+        "topic": "올해 달러가 4년 만에 최대로 뛰는 동안 유로·엔화·원화는 어땠나",
+        "why_now": "달러화가 올해 8% 안팎 올라 4년 만에 최대 상승률을 앞두고 있고, 유로·엔화 약세 속 원화의 반전이 보도됨",
+        "angle": "통화 달리기 시합 상황극. 달러가 독주하고 유로·엔이 헉헉대는 사이 원화가 반전 주자로 등장",
+        "target": "2040 해외여행 준비층·환테크 관심층",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "'원화의 반전'의 구체적 내용과 수치는 원문 확인 필요. 환전 시점 권유는 피할 것"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "미디어오늘",
+        "blocked_by": "탄핵"
+      }
+    ]
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 3,
+    "reason": "검색량은 1위 '한강 벨트'(1000+)가 더 높지만 성심당(500+)은 재미 포인트가 압도적입니다(fun_score 9, 위험도 낮음). 새벽 2시 줄서기, 4만9000원 케이크에 20만원 요구, '대전의 엔비디아'까지 훅과 반전이 갖춰졌고 크리스마스 당일에 맞는 이슈입니다. 계산: 200,000원 ÷ 49,000원 = 약 4.08이므로 '네 배가 넘는다'(49,000 × 4 = 196,000원 < 200,000원). 20만원은 실거래가가 아니라 요구한 가격으로만 표현했습니다.",
+    "title": "새벽 2시에 줄 선 곳이 빵집? 대전의 엔비디아",
+    "hook": "크리스마스 새벽 2시, 사람들이 줄 선 곳이 빵집입니다.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, cute characters, exaggerated expressions, warm Christmas lighting, high detail",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "크리스마스 새벽 2시, 사람들이 줄 선 곳이 빵집입니다.",
+        "on_screen_text": "새벽 2시 실화",
+        "image_prompt": "A long line of cute cartoon penguins in winter scarves waiting on a snowy sidewalk at night outside a cozy bakery, plain smooth brick storefront, solid red striped awning, wide clear windows glowing warmly with round bread loaves inside, clean unmarked surfaces, vibrant 3D cartoon, warm Christmas lighting, high detail"
+      },
+      {
+        "id": 2,
+        "narration": "대전 성심당이요. 추워도 이건 꼭 사야 한다며 아주 북새통.",
+        "on_screen_text": "성심당 북새통",
+        "image_prompt": "A shivering cartoon penguin wrapped in a thick scarf with sparkling determined eyes in front of a warm bakery window, snow falling, vibrant 3D cartoon, cute characters, exaggerated expressions, warm Christmas lighting, high detail"
+      },
+      {
+        "id": 3,
+        "narration": "범인은 바로 딸기시루. 지금 이 케이크 때문에 대란이 났어요.",
+        "on_screen_text": "딸기시루 대란",
+        "image_prompt": "A giant tall cake piled high with fresh red strawberries glowing like a treasure on a pedestal, golden light rays, vibrant 3D cartoon, cute characters, exaggerated expressions, warm Christmas lighting, high detail"
+      },
+      {
+        "id": 4,
+        "narration": "근데 여기서 반전. 4만 9천 원짜리 케이크에 20만 원을 달라는 사례까지 등장.",
+        "on_screen_text": "20만 원이요?",
+        "image_prompt": "Side view of one cute orange cartoon cat standing on the floor outside a closed glass display case, looking through the clear glass at one strawberry cake inside the case, the glass pane between the cat and the cake, simple friendly face with two round eyes, one small nose and one small open mouth, surprised expression, clean plain background, vibrant 3D cartoon, warm Christmas lighting"
+      },
+      {
+        "id": 5,
+        "narration": "네 배가 넘어요. 이쯤 되면 케이크가 아니라 급등주죠.",
+        "on_screen_text": "케이크 급등주",
+        "image_prompt": "A strawberry cake riding a rocket blasting upward into a starry night sky, a cartoon cat in a business suit cheering below, vibrant 3D cartoon, cute characters, exaggerated expressions, warm Christmas lighting, high detail"
+      },
+      {
+        "id": 6,
+        "narration": "오죽하면 대전의 엔비디아래요. 대만에서도 주목하는 중.",
+        "on_screen_text": "대전 엔비디아",
+        "image_prompt": "A proud strawberry cake wearing a golden crown and a shiny black leather jacket, surrounded by amazed cartoon animals, vibrant 3D cartoon, cute characters, exaggerated expressions, warm Christmas lighting, high detail"
+      },
+      {
+        "id": 7,
+        "narration": "케이크 하나에 새벽 2시 줄서기. 너라면 선다, 안 선다? 댓글로 붙어봅시다.",
+        "on_screen_text": "선다 vs 잔다",
+        "image_prompt": "Vertical composition split into two halves, top half: one cute cartoon penguin in a red scarf standing in falling snow at night; bottom half: one cute cartoon penguin sleeping happily under a soft blanket in a warm bed, both characters fully visible and centered with generous space around them, plain simple backgrounds, clean smooth surfaces, vibrant 3D cartoon, warm Christmas lighting, high detail"
+      }
+    ],
+    "description": "크리스마스 새벽 2시부터 북새통, 성심당 딸기시루 대란. 케이크 하나에 줄 선다 vs 그냥 잔다, 당신의 선택은?\n#성심당 #딸기시루 #크리스마스케이크",
+    "tags": [
+      "성심당",
+      "딸기시루",
+      "성심당케이크",
+      "대전",
+      "대전의엔비디아",
+      "크리스마스케이크",
+      "케이크대란",
+      "쇼츠"
+    ],
+    "comment_question": "딸기시루 사려고 새벽 2시 줄서기, 선다 vs 그 시간에 잔다! 당신은 어느 쪽인가요?"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 42.69,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Daily Beetle",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Daily Beetle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "크리스마스 새벽 2시, 사람들이 줄 선 곳이 빵집입니다.",
+      "on_screen_text": "새벽 2시 실화",
+      "image": "runs/2026-12-26/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "대전 성심당이요. 추워도 이건 꼭 사야 한다며 아주 북새통.",
+      "on_screen_text": "성심당 북새통",
+      "image": "runs/2026-12-26/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "범인은 바로 딸기시루. 지금 이 케이크 때문에 대란이 났어요.",
+      "on_screen_text": "딸기시루 대란",
+      "image": "runs/2026-12-26/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "근데 여기서 반전. 4만 9천 원짜리 케이크에 20만 원을 달라는 사례까지 등장.",
+      "on_screen_text": "20만 원이요?",
+      "image": "runs/2026-12-26/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "네 배가 넘어요. 이쯤 되면 케이크가 아니라 급등주죠.",
+      "on_screen_text": "케이크 급등주",
+      "image": "runs/2026-12-26/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "오죽하면 대전의 엔비디아래요. 대만에서도 주목하는 중.",
+      "on_screen_text": "대전 엔비디아",
+      "image": "runs/2026-12-26/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "케이크 하나에 새벽 2시 줄서기. 너라면 선다, 안 선다? 댓글로 붙어봅시다.",
+      "on_screen_text": "선다 vs 잔다",
+      "image": "runs/2026-12-26/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-26/thumbnail.jpg",
+  "video_file": "videos/2026-12-26.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2026-12-26T00:22:40+09:00"
+}
