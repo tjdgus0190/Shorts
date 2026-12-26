@@ -1,14 +1,14 @@
 [
   {
     "date": "2026-12-26",
-    "status": "qa_failed",
-    "title": "새벽 2시에 줄 선 곳이 빵집? 대전의 엔비디아",
-    "overall": 68,
-    "qa_attempts": 3,
+    "status": "success",
+    "title": "라인업 보는 사이 사라진 케이크 딸기",
+    "overall": 72,
+    "qa_attempts": 2,
     "thumbnail": "runs/2026-12-26/thumbnail.jpg",
     "youtube_url": null,
     "upload_status": "skipped",
-    "duration": 42.69
+    "duration": 44.11
   },
   {
     "date": "2026-12-25",
