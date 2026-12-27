@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-27",
+  "status": "success",
+  "started_at": "2026-12-27T23:54:04+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-27T23:54:04+09:00",
+      "note": "",
+      "seconds": 25.0
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-27T23:54:29+09:00",
+      "note": "",
+      "seconds": 18.8
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-27T23:54:48+09:00",
+      "note": "",
+      "seconds": 32.1
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-27T23:55:20+09:00",
+      "note": "",
+      "seconds": 39.5
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-27T23:56:00+09:00",
+      "note": "1차",
+      "seconds": 12.1
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-27T23:56:12+09:00",
+      "note": "",
+      "seconds": 0.1
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 66,
+        "hook": 76,
+        "clarity": 66,
+        "visual": 80,
+        "subtitle": 84,
+        "safety": 78
+      },
+      "overall": 74,
+      "pass": true,
+      "issues": [
+        "'AI 투자가 늘어도 벌고, 줄어도 번다'의 주어와 이유가 빠져 있음. 누가 왜 버는지 알 수 없고, 앞 장면에서 뒷줄로 간 엔비디아·애플·테슬라 이야기로 오해할 수 있음",
+        "'월가'의 어느 기관·인물의 전망인지 대본과 설명란에 출처가 없음. 네 종목 선정과 '매그니피센트 세븐은 잊으라'는 발언은 원문 확인 필요",
+        "엔비디아·애플·테슬라가 '뒷줄행'이라는 표현은 원 전망이 이 세 종목을 부정적으로 평가한 것이 아니라면 과장일 수 있음 (확인 필요)",
+        "55% 지점 프레임(고양이 장면)에 하단 자막이 보이지 않음. 문장 사이 공백인지 자막 누락인지 확인 필요",
+        "장면 4의 시소가 빨간 원통 모양으로 뭉개져 시소로 알아보기 어려움",
+        "장면 7의 동물 넷이 빈 센터로 달려가기보다 제자리에서 춤추는 모습이라 '센터 쟁탈' 느낌이 약함",
+        "중반이 정보 나열과 비유 설명 위주라 반전과 드립이 약함"
+      ],
+      "retry_target": null,
+      "feedback": "업로드는 가능합니다. 올리기 전에 원 전망의 출처를 확인해 설명란에 기관명과 발표 시점을 적고, 55% 지점 전후의 자막이 정상 출력되는지 재생해서 확인하세요. 개선 팁: 장면 4는 '이 넷은 AI 투자가 늘어도 벌고, 줄어도 번다'처럼 주어를 넣고(원 전망이 이 넷을 가리키는 경우에 한해), 이유를 한 줄 덧붙이세요. 또 네 동물에 회사별 색이나 소품을 주면 마지막 '센터 고르기' 질문의 댓글 참여가 쉬워집니다."
+    }
+  ],
+  "marketer": {
+    "summary": "크리켓·EPL 경기 관심에 내년 AI 주도주, 청담동 초고가 부동산, 방송·드라마 화제, 한겨울 꽃무늬 유행이 섞인 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "india vs sri lanka",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "Live Blog - Sooryavanshi's 25-ball 66 sets India up for big total",
+          "India vs Sri Lanka, 3rd T20I: Preview",
+          "IND vs SL Live Score, 3rd T20I: Vaibhav Sooryavanshi departs after 66, Iyer & Tilak keep India's innings on track"
+        ],
+        "topic": "공 25개로 66점! 인도 vs 스리랑카 3차 T20에서 터진 수리야반시의 폭격",
+        "why_now": "3차 T20 경기가 화제이며, 뉴스 제목에 수리야반시가 25구 66점을 기록해 인도의 대량 득점 발판을 놓았다고 나옴",
+        "angle": "숫자 충격 비교: '공 하나당 2.6점 이상'을 카운터로 보여주고, 크리켓을 몰라도 알 수 있게 야구식 홈런 더비 상황극으로 표현. 경기 영상 대신 자체 그래픽을 사용하고 최종 결과는 업로드 전에 확인",
+        "target": "스포츠 팬, 해외 화제에 관심 있는 10~30대, 국내 거주 남아시아 시청자",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "경기 진행 상황에 따라 내용이 바뀔 수 있음. 중계 화면은 저작권 주의"
+      },
+      {
+        "rank": 2,
+        "keyword": "한경",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "\"AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+          "엔비디아, 애플, 테슬라 가고 아마존, MS, 알파벳, 메타플랫폼스 뜬다",
+          "\"매그니피센트7은 잊어라\"…월가, 내년 AI 초대형 기술주 주목"
+        ],
+        "topic": "\"매그니피센트7은 잊어라\"? 월가가 꼽았다는 내년 주도주",
+        "why_now": "월가가 내년 AI 초대형 기술주를 주목하며 아마존·MS·알파벳·메타가 뜬다는 한경 기사들이 나옴",
+        "angle": "아이돌 그룹 개편 상황극: 'M7 해체설? 내년 센터는 누구'. 아마존·MS·알파벳·메타를 새 유닛 멤버처럼 소개하고, 'AI 투자가 늘어도 줄어도 번다'는 주장은 월가 전망이라고 분명히 표시",
+        "target": "미국 주식에 투자하는 20~40대 직장인",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "투자 권유로 보이지 않게 '전망일 뿐이며 수익을 보장하지 않음'을 명시"
+      },
+      {
+        "rank": 3,
+        "keyword": "이원석",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "Lee Won-seok Turns Out to Be the Fifth-Generation Eldest Grandson of a 'Golden Spoon' Family of Doctors and Lawyers... Cast Stunned by Impressive Family Tree ('My Little Old Boy')"
+        ],
+        "topic": "알고 보니 의사·법조인 집안 5대 장손? '미우새' 출연진이 놀란 이원석의 가계도",
+        "why_now": "'미운 우리 새끼'에서 이원석의 집안 내력이 공개돼 출연진이 놀랐다는 뉴스",
+        "angle": "RPG 캐릭터 스탯창 패러디: '히든 설정 해금: 5대 장손'. 스튜디오의 놀란 반응은 자체 캐릭터 상황극으로 재현하고 '내 친구가 알고 보니' 공감 드립으로 마무리",
+        "target": "예능 시청자, 20~50대",
+        "fun_score": 7,
+        "risk": "medium",
+        "risk_note": "실존 인물의 가족 정보이므로 방송·기사에 공개된 내용만 사용하고 가족 개인에 대한 추가 추적은 피할 것. 방송 화면 저작권 주의"
+      },
+      {
+        "rank": 4,
+        "keyword": "청담동",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
+          "이정재·정우성 550억 청담 빌딩, 월 2800만원 적자",
+          "“배우인 줄만 알았는데 아파트를 지었다?” 이정재·정우성 삼성동 90억 집의 비밀 [초고가 주택 그들이 사는 세상]"
+        ],
+        "topic": "65억이 33억으로? 청담동 초고가 집이 세 번이나 유찰된 사연",
+        "why_now": "김태희·비가 살던 청담동 집이 세 번 유찰됐다는 기사와 청담 초고가 부동산 기사가 함께 화제",
+        "angle": "경매 가격표가 뚝뚝 떨어지는 숫자 연출: '거의 반값인데 왜 아무도 안 사?' 뒤에 '반값도 33억'이라는 반전. 유명인보다 유찰 자체에 초점",
+        "target": "부동산에 관심 있는 30~50대",
+        "fun_score": 8,
+        "risk": "high",
+        "risk_note": "실존 인물의 재산·주거 정보. '살던 집'이므로 현재 소유자나 손실 당사자로 단정하지 말 것. 유찰 원인은 제목에 없으니 추측 금지"
+      },
+      {
+        "rank": 5,
+        "keyword": "coventry vs chelsea",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
+          "Coventry vs Chelsea Prediction, Betting Tips, Odds & Lineups (27 Dec 2026)",
+          "Preview: Coventry City vs. Chelsea - prediction, team news, lineups"
+        ],
+        "topic": "코번트리 vs 첼시, 킥오프 전 30초 체크",
+        "why_now": "12월 27일 프리미어리그 경기를 앞두고 프리뷰·라인업·예측 기사가 나옴",
+        "angle": "친구끼리 스코어 내기 상황극: '첼시가 당연히 이긴다'파와 '이변 간다'파의 티키타카 후 댓글로 예상 스코어 받기. 경기가 끝났다면 결과 확인 후 반응형으로 교체",
+        "target": "해외축구 팬 10~30대",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "배팅 정보나 배당률은 다루지 말 것. 경기 시작 전후 시의성 확인"
+      },
+      {
+        "rank": 6,
+        "keyword": "기프트",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
+          "‘기프트’ 한시현, 父 양동근에 결별 선언…3억 빚에도 야구 택했다",
+          "야구선수 아이를 둔 아버지가 드라마 '기프트'를 보는 복잡한 마음"
+        ],
+        "topic": "3억 빚에도 야구! 드라마 '기프트' 속 부녀 결별 선언",
+        "why_now": "드라마 '기프트'에서 한시현이 아버지 양동근에게 결별을 선언하고 야구를 택했다는 전개가 화제",
+        "angle": "과장된 상황극: '아빠, 나 야구할래' vs '빚이 3억인데?' 후 '당신이 부모라면?' 투표. 극 중 설정임을 자막으로 표시",
+        "target": "드라마 시청자, 야구 팬, 학부모",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "'부녀 결별'은 드라마 속 이야기임을 제목에서부터 밝힐 것. 방송 화면 저작권과 스포일러 주의"
+      },
+      {
+        "rank": 7,
+        "keyword": "한국경제신문사",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "'꽃무늬 대란' 벌어졌다…요즘 여성들 푹 빠진 '핫템' 뭐길래 [장서우의 하입:hype]",
+          "플라워스커트 유행이라는데…'영하 10도' 연말엔 입을 수 있을까 [살까말까]",
+          "몇 년 전만 해도 촌스럽다더니 '반전'…불티나는 겨울옷 [박수림의 트렌딧(Trend:it)]"
+        ],
+        "topic": "영하 10도에 꽃무늬? 한겨울에 터진 플라워 패턴 대란",
+        "why_now": "꽃무늬 아이템과 플라워스커트가 겨울에 인기라는 한경 기사들이 나옴",
+        "angle": "'촌스럽다던 게 반전' 상황극: 할머니 이불 무늬라고 놀리던 친구가 다음 날 꽃무늬를 입고 등장. 영하 10도에 살까 말까 투표로 마무리",
+        "target": "패션에 관심 있는 10~30대 여성",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "특정 브랜드 광고처럼 보이지 않게 하고 기사 사진은 무단 사용하지 말 것"
+      },
+      {
+        "rank": 8,
+        "keyword": "천위페이",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "'천위페이' 갑자기 왜 검색해? 이유 확인 후 제작",
+        "why_now": "제공된 뉴스 제목이 없어 급상승 이유를 확인할 수 없음",
+        "angle": "보류 권장. 배드민턴 선수 천위페이를 가리키는 것으로 추정되지만, 최신 경기나 발언을 확인한 뒤 '30초 이슈 정리'로 제작",
+        "target": "배드민턴 팬",
+        "fun_score": 3,
+        "risk": "medium",
+        "risk_note": "동일 인물 여부와 이슈가 미확인. 경기 결과나 발언을 지어내지 말 것"
+      },
+      {
+        "rank": 9,
+        "keyword": "김지영",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
+          "“뽑아죠” 한마디에 팬심 대폭발…올스타 1위 ‘벚꽃 열풍’ 女 농구판 흔든다",
+          "김지영 KB스타즈 경기서 12점·6어시스트"
+        ],
+        "topic": "12점 6어시스트! KB스타즈 김지영의 활약 30초 정리",
+        "why_now": "김지영이 KB스타즈 경기에서 12점·6어시스트를 기록했다는 뉴스가 있고, 여자농구 올스타 화제도 함께 나옴",
+        "angle": "게임 스탯창 연출로 '득점 12, 어시스트 6'을 띄우고, 요즘 여자농구 올스타 열기를 짧게 덧붙이기",
+        "target": "여자농구 팬, 스포츠 팬",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "동명이인이 많아 검색 대상이 이 선수인지 확인 필요. 자매 올스타 기사는 변소정·변하정 이야기이므로 김지영과 혼동하지 말 것"
+      },
+      {
+        "rank": 10,
+        "keyword": "한국남부발전",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [],
+        "topic": "'한국남부발전' 검색 급상승, 이유 확인 후 제작",
+        "why_now": "제공된 뉴스 제목이 없어 급상승 이유를 확인할 수 없음",
+        "angle": "보류 권장. 공식 발표나 보도를 확인한 뒤 '이게 왜 검색어에 떴냐면' 형식으로 제작",
+        "target": "취업준비생, 공기업에 관심 있는 20~30대(추정)",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "채용·사고 등 원인을 추측해서 다루지 말 것"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 2,
+    "reason": "검색량이 2000+로 1위 후보와 동률이고, 재미 점수는 7로 더 높습니다. 크리켓보다 한국 시청자에게 익숙한 빅테크 이야기이고, 아이돌 그룹 개편에 빗대면 편 가르기 댓글이 붙기 좋습니다. 검산: 매그니피센트7의 7곳 중 뜬다고 꼽힌 곳이 4곳(아마존, MS, 알파벳, 메타), 빠진다고 언급된 곳이 3곳(엔비디아, 애플, 테슬라)으로 4+3=7입니다. 투자 권유로 보이지 않게 전망이라는 점을 내레이션에 넣었습니다.",
+    "title": "M7 해체설?! 월가가 꼽은 내년 센터는",
+    "hook": "월가에서 매그니피센트 세븐은 잊으라는 말이 나왔어요.",
+    "bgm_mood": "funny",
+    "style": "vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "월가에서 매그니피센트 세븐은 잊으라는 말이 나왔어요. 아니, 해체설이야?",
+        "on_screen_text": "M7 해체설?",
+        "image_prompt": "A shocked cartoon hamster manager with wide eyes and open mouth, standing on a concert stage under a dramatic spotlight, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 2,
+        "narration": "내년에 뜬다고 꼽힌 건 아마존, 마이크로소프트, 알파벳, 메타.",
+        "on_screen_text": "새 유닛 등장",
+        "image_prompt": "Four cute animal idols in shiny stage outfits posing confidently together on a bright stage with confetti, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 3,
+        "narration": "그럼 엔비디아, 애플, 테슬라는요? 잘나가던 형들이 갑자기 뒷줄행.",
+        "on_screen_text": "형들 어디 가",
+        "image_prompt": "Three surprised cartoon bears in glittery stage jackets standing in the dim back corner of a concert stage, looking toward a distant spotlight, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 4,
+        "narration": "더 웃긴 건 이 말이에요. 에이아이 투자가 늘어도 벌고, 줄어도 번다.",
+        "on_screen_text": "무적 논리",
+        "image_prompt": "A smug cartoon cat in a business suit relaxing on a seesaw while gold coins rain down, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 5,
+        "narration": "이 정도면 동전 앞면도 내 편, 뒷면도 내 편이라는 거잖아요.",
+        "on_screen_text": "자신감 뭔데",
+        "image_prompt": "A grinning cartoon fox flipping a giant shiny golden coin high into the air with a victorious pose, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 6,
+        "narration": "근데 어디까지나 전망이에요. 월가가 내 계좌까지 책임져 주진 않아요.",
+        "on_screen_text": "전망일 뿐",
+        "image_prompt": "A nervous cartoon penguin hugging a pink piggy bank tightly while sweating, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      },
+      {
+        "id": 7,
+        "narration": "자, 내년 센터는 누구일까요? 아마존, 마소, 알파벳, 메타 중 딱 하나만 골라요.",
+        "on_screen_text": "센터는 누구",
+        "image_prompt": "A single empty golden center spot on a concert stage with four excited cute animals racing toward it, vibrant 3D cartoon, cute animal characters, colorful stage lighting, expressive faces, high detail"
+      }
+    ],
+    "description": "월가에서 나온 매그니피센트7은 잊으라는 말, 내년 센터는 누구일까요?\n전망을 소개하는 영상이며 투자 권유가 아니고 수익을 보장하지 않습니다.\n#매그니피센트7 #AI주도주 #월가",
+    "tags": [
+      "매그니피센트7",
+      "M7",
+      "AI주도주",
+      "월가",
+      "아마존",
+      "마이크로소프트",
+      "알파벳",
+      "메타",
+      "엔비디아",
+      "애플",
+      "테슬라",
+      "한경"
+    ],
+    "comment_question": "내년 센터 한 자리, 아마존 vs MS vs 알파벳 vs 메타! 아니면 구관이 명관이라 엔비디아·애플·테슬라? 당신의 원픽은? (재미로 하는 예측이며 투자 권유가 아닙니다)"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 7
+    }
+  },
+  "effects": {
+    "duration": 44.18,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Fluffing a Duck",
+    "bgm_mood": "funny",
+    "bgm_credit": "Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "월가에서 매그니피센트 세븐은 잊으라는 말이 나왔어요. 아니, 해체설이야?",
+      "on_screen_text": "M7 해체설?",
+      "image": "runs/2026-12-27/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "내년에 뜬다고 꼽힌 건 아마존, 마이크로소프트, 알파벳, 메타.",
+      "on_screen_text": "새 유닛 등장",
+      "image": "runs/2026-12-27/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "그럼 엔비디아, 애플, 테슬라는요? 잘나가던 형들이 갑자기 뒷줄행.",
+      "on_screen_text": "형들 어디 가",
+      "image": "runs/2026-12-27/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "더 웃긴 건 이 말이에요. 에이아이 투자가 늘어도 벌고, 줄어도 번다.",
+      "on_screen_text": "무적 논리",
+      "image": "runs/2026-12-27/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "이 정도면 동전 앞면도 내 편, 뒷면도 내 편이라는 거잖아요.",
+      "on_screen_text": "자신감 뭔데",
+      "image": "runs/2026-12-27/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "근데 어디까지나 전망이에요. 월가가 내 계좌까지 책임져 주진 않아요.",
+      "on_screen_text": "전망일 뿐",
+      "image": "runs/2026-12-27/scene_06.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 7,
+      "narration": "자, 내년 센터는 누구일까요? 아마존, 마소, 알파벳, 메타 중 딱 하나만 골라요.",
+      "on_screen_text": "센터는 누구",
+      "image": "runs/2026-12-27/scene_07.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-27/thumbnail.jpg",
+  "video_file": "videos/2026-12-27.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-27T23:56:12+09:00"
+}
