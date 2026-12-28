@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-29",
+  "status": "success",
+  "started_at": "2026-12-29T03:15:12+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2026-12-29T03:15:12+09:00",
+      "note": "",
+      "seconds": 24.3
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2026-12-29T03:15:37+09:00",
+      "note": "",
+      "seconds": 17.7
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2026-12-29T03:15:54+09:00",
+      "note": "",
+      "seconds": 28.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2026-12-29T03:16:23+09:00",
+      "note": "",
+      "seconds": 47.3
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2026-12-29T03:17:10+09:00",
+      "note": "1차",
+      "seconds": 18.0
+    },
+    {
+      "name": "uploader",
+      "label": "업로드",
+      "status": "done",
+      "started_at": "2026-12-29T03:17:28+09:00",
+      "note": "",
+      "seconds": 0.0
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 66,
+        "hook": 70,
+        "clarity": 79,
+        "visual": 77,
+        "subtitle": 82,
+        "safety": 72
+      },
+      "overall": 73,
+      "pass": true,
+      "issues": [
+        "[확인 필요] '22년 만에 완전체': 핑클 네 멤버는 2019년 JTBC '캠핑클럽'에서 다시 모여 신곡도 낸 것으로 알고 있음. '22년 만'이 정식 그룹 활동 기준(2005년→2027년)이라면 계산은 맞지만(2027-2005=22), 제목만 보면 22년 동안 한 번도 안 모인 것처럼 읽힐 수 있음",
+        "[확인 필요] KBS 설 특집 '나우핑클'의 편성과 2월 7일 공개, 멤버들의 홍보 활동, '옥주현 검색량 급증'은 주어진 자료만으로 검증하지 못함. 업로드 전 공식 보도와 대조 필요",
+        "2번 장면에서 설명 없이 '옥주현 검색량'이 먼저 나와 흐름이 갑작스러움. 옥주현이 핑클 멤버라는 연결이 없음",
+        "2~4번 장면은 소식 전달 위주라 중반 재미가 약함. 드립은 5~6번에 몰려 있음",
+        "첫 문장 '22년 전에 태어난 아기가 어른이 됐는데'는 당연한 말이라 핑클이 나오기 전까지 당기는 힘이 약함. 이미지도 어른이 된 모습보다 정장 입은 아기로 보임",
+        "마지막 고양이 장면 상단 천장에 깨진 영문 글자('RAICT EASIT' 등)가 보임",
+        "2번 장면의 캐릭터 넷이 복제한 듯 똑같고, 4번 장면 토끼의 확성기는 방향이 어색하며 오른쪽 끝에 잘린 확성기가 하나 더 있음",
+        "자막이 화면 중앙에 놓여 4번 토끼와 6번 고양이의 얼굴 아래쪽·소품을 일부 가림"
+      ],
+      "retry_target": null,
+      "feedback": "합격. 단, 업로드 전에 방송 편성·날짜·홍보 내용을 공식 보도로 확인하고, '22년 만'의 기준이 정식 활동이라면 제목이나 설명에 '22년 만의 정식 활동'처럼 밝혀 주세요(보도 표현이 다르면 그에 맞게 수정). 개선 팁: ① 훅은 '핑클 마지막 활동 때 태어난 아기, 지금 대학생입니다'처럼 시간 차가 바로 느껴지게 바꾸기(마지막 활동 연도 확인 후) ② 2번 장면은 '옥주현 포함 핑클 완전체'처럼 연결해 주기 ③ 3~4번 장면에 짧은 드립 한 줄 추가 ④ 6번 이미지는 글자 없는 배경으로 재생성 ⑤ 자막을 조금 아래로 내려 캐릭터 얼굴을 덜 가리기"
+    }
+  ],
+  "marketer": {
+    "summary": "핑클의 22년 만 완전체 복귀가 가장 뜨겁고, 새해 카운트다운·자율주행택시·화사 출연료설·K리그2 영입·달 착륙 AI 검증이 뒤를 잇는 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "옥주현",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
+          "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
+          "핑클, KBS 설 특집 컴백쇼 ‘나우핑클’ 내년 2월 7일 공개 [공식]"
+        ],
+        "topic": "핑클 22년 만의 완전체 컴백, KBS 설 특집 '나우핑클' 2월 7일 공개",
+        "why_now": "핑클이 22년 만에 완전체 활동을 재개하고 KBS가 설 특집 '나우핑클'을 편성했으며, 멤버들이 나란히 홍보에 나섰다는 보도",
+        "angle": "'22년이면 그때 태어난 아기가 성인' 식의 시간 체감 드립으로 시작해 컴백 소식을 30초 정리. '노래방에서 핑클 부르던 사람 소환' 상황극 후 '당신의 최애 곡은?' 댓글 유도",
+        "target": "핑클 활동기를 기억하는 30~40대, K팝 1세대에 관심 있는 20대",
+        "fun_score": 9,
+        "risk": "low",
+        "risk_note": "방송 영상, 음원, 사진은 저작권 확인 필요. 멤버 사생활이나 과거 불화설은 다루지 않기"
+      },
+      {
+        "rank": 2,
+        "keyword": "서울 이랜드 fc",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
+          "K리그2 서울이랜드, 측면 수비수 김주성 영입",
+          "서울 이랜드, ‘공격형 풀백’ 김주성 영입 “목표는 오직 승격뿐”"
+        ],
+        "topic": "'목표는 오직 승격' 서울 이랜드, 풀백 김주성 영입",
+        "why_now": "서울 이랜드가 측면 수비수 김주성 영입을 공식 발표했고 'K리그2 베스트 11급' 보강이라는 보도",
+        "angle": "게임 선수 카드 뽑기 연출로 '양발 풀백 획득!'을 보여주고, 공격형 풀백 보강이 승격 도전에 어떤 의미인지 30초 정리. '올해는 승격 간다 vs 지켜본다' 댓글 투표",
+        "target": "K리그 팬, 서울 이랜드 서포터, 20~30대 축구 팬",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "구단 로고와 경기 영상 사용 권리 확인 필요"
+      },
+      {
+        "rank": 3,
+        "keyword": "달 착륙",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+          "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도"
+        ],
+        "topic": "달 착륙 조작설, AI가 중력가속도를 계산해 반박 단서를 찾았다",
+        "why_now": "AI가 영상에서 중력가속도를 계산해 달 착륙 조작설을 반박할 새 단서를 제시했다는 보도",
+        "angle": "'조작이다!'를 외치는 친구와 계산기를 든 AI의 법정 상황극. 마지막 반전은 '이제 AI가 팩트체크하러 달까지 감'",
+        "target": "과학·미스터리 콘텐츠를 좋아하는 10~40대",
+        "fun_score": 8,
+        "risk": "medium",
+        "risk_note": "음모론이 사실처럼 보이지 않게 구성해야 함. 분석 방법과 수치는 기사 원문 확인 후 사용"
+      },
+      {
+        "rank": 4,
+        "keyword": "카카오",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+          "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+          "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시"
+        ],
+        "topic": "강남 심야 자율주행택시 '3파전', 카카오T 텃밭에 도전자 등장",
+        "why_now": "카카오모빌리티의 서울시 자율주행 사업 연장과 티머니GO의 자율주행택시 호출 서비스 개시, 셔클까지 더한 경쟁 구도 보도",
+        "angle": "'기사님 없는 택시 호출 대전'을 격투 게임 캐릭터 선택 화면처럼 연출. 카카오T, 티머니GO, 셔클을 소개하고 '새벽에 혼자 타기 가능? 불가능?' 투표",
+        "target": "서울 직장인, 심야 귀가가 잦은 20~30대, IT에 관심 있는 층",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "특정 업체 우열을 단정하지 않기. 운행 구역, 시간, 요금은 확인 후 언급"
+      },
+      {
+        "rank": 5,
+        "keyword": "전라남도",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
+          "전남전문건설협, 꿈실현금1000만 원 기탁",
+          "강원도회 철원군협의회, 철원군에 지역인재 육성 장학금 4100만원 전달"
+        ],
+        "topic": "전남 전문건설업계의 인재 육성 기탁, 꿈실현금 1000만 원",
+        "why_now": "뉴스 제목상으로는 대한전문건설협회 전라남도회의 5년 연속 미래인재 육성 지원과 꿈실현금 1000만 원 기탁 보도가 확인됨. 검색량이 늘어난 직접적인 이유는 제목만으로 불분명",
+        "angle": "'5년 연속 출석 도장' 콘셉트의 훈훈한 30초 뉴스. 도장이 하나씩 찍히다가 '꿈실현금 1000만 원'이 등장",
+        "target": "전남 지역민, 학부모, 지역 소식에 관심 있는 층",
+        "fun_score": 3,
+        "risk": "low",
+        "risk_note": "트렌드 원인이 다른 이슈일 수 있어 제작 전 확인 필요. 철원 장학금 기사는 강원 지역 소식이라 섞지 않기"
+      },
+      {
+        "rank": 6,
+        "keyword": "롯데그룹",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
+          "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
+          "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다"
+        ],
+        "topic": "창립 60주년 롯데, 롯데월드타워 새해 카운트다운과 2만8000발 불꽃쇼",
+        "why_now": "새해 창립 60주년을 맞은 롯데의 롯데월드타워 카운트다운과 불꽃쇼, 광화문·명동 전광판 16곳 동시 카운트다운 관련 보도",
+        "angle": "'2만8000발, 1초에 한 발씩 쏘면 7시간 넘게 걸림'이라는 숫자 체감으로 시작해 '새해 카운트다운 어디서 볼래? 잠실 vs 광화문·명동' 선택 게임",
+        "target": "연말연시 나들이를 계획하는 연인, 가족, 20~40대",
+        "fun_score": 8,
+        "risk": "low",
+        "risk_note": "행사 일시, 장소, 교통 통제, 불꽃 발수는 게시 전 공식 안내 확인. 인파 안전 문구 권장. 새해 이후에는 시의성이 떨어지므로 바로 게시"
+      },
+      {
+        "rank": 7,
+        "keyword": "화사",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
+          "화사 공연료 4억원설…젠슨 황이 좋아하는 가수 부른 대만 기업",
+          "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]"
+        ],
+        "topic": "30분 공연에 4억? 대만 기업 송년회 화사 출연료설",
+        "why_now": "젠슨 황이 좋아하는 가수로 알려진 화사를 대만 기업이 송년회에 부르며 4억 원을 썼다는 설이 보도되어 현지에서 화제",
+        "angle": "'4억설이 맞다면 30분 공연에 1분당 약 1333만 원'이라는 숫자 비교와 '우리 회사 송년회는 경품이 에어프라이어'식 직장인 상황극",
+        "target": "직장인, K팝 팬, 20~40대",
+        "fun_score": 9,
+        "risk": "medium",
+        "risk_note": "출연료는 확정 사실이 아닌 '설'이므로 화면과 제목에 명시. 실존 인물의 수입을 조롱하거나 젠슨 황의 관여를 단정하지 않기"
+      },
+      {
+        "rank": 8,
+        "keyword": "2028",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "news": [
+          "VOTE: Who are the front runners for 2028?",
+          "The 2028 Democratic presidential primary tiers",
+          "Poll: Americans are all over the place on who should run in 2028"
+        ],
+        "topic": "아직 2026년인데 벌써 2028년 미국 대선 이야기",
+        "why_now": "2028년 미국 민주당 대선 경선 후보군과 여론조사를 다룬 영문 기사들이 나오고 있음. 한국에서 검색이 늘어난 직접적인 이유는 제목만으로 불분명",
+        "angle": "'새해 계획도 못 세웠는데 미국은 벌써 2028년' 시간여행 상황극. 여론조사에서 의견이 크게 갈린다는 점만 짧게 소개",
+        "target": "국제 뉴스에 관심 있는 20~40대",
+        "fun_score": 5,
+        "risk": "high",
+        "risk_note": "정치 이슈이므로 특정 후보나 정당의 우열 평가와 조롱은 피하기. 검색 의도 확인 전에는 제작 우선순위를 낮게 두기"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": [
+      {
+        "keyword": "삼성",
+        "blocked_by": "전쟁"
+      },
+      {
+        "keyword": "에이티즈",
+        "blocked_by": "전쟁"
+      }
+    ]
+  },
+  "selected_attempt": 1,
+  "plan": {
+    "chosen_rank": 1,
+    "reason": "검색량이 2000+로 가장 높고 재미 점수(9)도 가장 높음. 22년이라는 시간 체감 드립과 설 명절 떼창 상황극으로 공유와 댓글을 유도하기 좋음. 사실 관계는 뉴스 제목의 '22년 만 완전체 활동 재개', 'KBS 설 특집 나우핑클', '내년 2월 7일 공개', '멤버들 열혈 홍보'만 사용함. 22년 전에 태어난 아기는 현재 22세 전후이므로 '어른이 됐다'는 표현이 맞음.",
+    "title": "22년 만에 핑클 완전체, 이게 실화라고?",
+    "hook": "22년 전에 태어난 아기가 어른이 됐는데, 핑클이 돌아온대요.",
+    "bgm_mood": "upbeat",
+    "style": "vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "22년 전에 태어난 아기가 어른이 됐는데, 핑클이 돌아온대요.",
+        "on_screen_text": "22년 만이라고?",
+        "image_prompt": "A shocked cartoon baby wearing a grown-up business suit, jaw dropped and eyes wide, sitting in a cozy living room, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      },
+      {
+        "id": 2,
+        "narration": "지금 옥주현 검색량 터진 이유, 바로 이거예요. 핑클 완전체 활동 재개!",
+        "on_screen_text": "완전체 컴백",
+        "image_prompt": "Four cute fluffy animal idols in sparkly pink stage outfits posing together under bright spotlights, confetti falling, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      },
+      {
+        "id": 3,
+        "narration": "KBS 설 특집 나우핑클. 내년 2월 7일에 공개된대요.",
+        "on_screen_text": "2월 7일",
+        "image_prompt": "A retro television glowing with a sparkling pink concert stage on its screen, surrounded by Korean Lunar New Year lucky pouches, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      },
+      {
+        "id": 4,
+        "narration": "심지어 이효리부터 성유리까지, 멤버들이 나란히 열혈 홍보 중. 진심이 느껴지죠.",
+        "on_screen_text": "진심 모드",
+        "image_prompt": "Two excited cute cartoon bunnies in pink jackets shouting joyfully into megaphones, fiery determined eyes, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      },
+      {
+        "id": 5,
+        "narration": "이번 설에 전 부치다가 뒤집개 들고 떼창 터지는 집, 분명 나옵니다.",
+        "on_screen_text": "전 타는 중",
+        "image_prompt": "A cartoon bear in an apron passionately singing into a spatula like a microphone, a smoking frying pan on the stove behind, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      },
+      {
+        "id": 6,
+        "narration": "핑클 노래 첫 소절, 바로 나온다 안 나온다? 나오면 나이 자백한 겁니다.",
+        "on_screen_text": "나이 자백",
+        "image_prompt": "A sweating cartoon cat holding a microphone in an interrogation room under a single bright lamp, guilty funny expression, vibrant 3D cartoon, cute exaggerated expressions, warm pastel lighting, high detail, vertical composition"
+      }
+    ],
+    "description": "22년 만에 핑클 완전체 활동 재개! KBS 설 특집 '나우핑클'은 내년 2월 7일 공개.\n당신의 핑클 최애곡을 댓글로 자백하세요.\n#핑클 #옥주현 #나우핑클",
+    "tags": [
+      "핑클",
+      "옥주현",
+      "이효리",
+      "성유리",
+      "나우핑클",
+      "핑클컴백",
+      "KBS설특집",
+      "완전체"
+    ],
+    "comment_question": "핑클 노래 중 첫 소절 바로 나오는 곡은? 최애곡 한 줄 적고 나이 자백하고 가세요"
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 6
+    }
+  },
+  "effects": {
+    "duration": 36.25,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Off to Osaka",
+    "bgm_mood": "upbeat",
+    "bgm_credit": "Music: \"Off to Osaka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "22년 전에 태어난 아기가 어른이 됐는데, 핑클이 돌아온대요.",
+      "on_screen_text": "22년 만이라고?",
+      "image": "runs/2026-12-29/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "지금 옥주현 검색량 터진 이유, 바로 이거예요. 핑클 완전체 활동 재개!",
+      "on_screen_text": "완전체 컴백",
+      "image": "runs/2026-12-29/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "KBS 설 특집 나우핑클. 내년 2월 7일에 공개된대요.",
+      "on_screen_text": "2월 7일",
+      "image": "runs/2026-12-29/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "심지어 이효리부터 성유리까지, 멤버들이 나란히 열혈 홍보 중. 진심이 느껴지죠.",
+      "on_screen_text": "진심 모드",
+      "image": "runs/2026-12-29/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "이번 설에 전 부치다가 뒤집개 들고 떼창 터지는 집, 분명 나옵니다.",
+      "on_screen_text": "전 타는 중",
+      "image": "runs/2026-12-29/scene_05.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 6,
+      "narration": "핑클 노래 첫 소절, 바로 나온다 안 나온다? 나오면 나이 자백한 겁니다.",
+      "on_screen_text": "나이 자백",
+      "image": "runs/2026-12-29/scene_06.jpg",
+      "provider": "cloudflare"
+    }
+  ],
+  "thumbnail": "runs/2026-12-29/thumbnail.jpg",
+  "video_file": "videos/2026-12-29.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "YT_* 시크릿 없음"
+  },
+  "finished_at": "2026-12-29T03:17:28+09:00"
+}
