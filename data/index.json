@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "status": "qa_failed",
+    "title": "손끝 콕 대신 팔에 삑? 혈당 검색 터진 이유",
+    "overall": 60,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2026-12-31/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 36.64
+  },
+  {
     "date": "2026-12-30",
     "status": "success",
     "title": "2조 잭팟 삼성전기, 근데 땅이 없다?",
