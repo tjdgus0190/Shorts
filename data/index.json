@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "status": "success",
+    "title": "치지직 vs SOOP, 방송판 한판 붙었다",
+    "overall": 72,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2027-01-01/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 39.8
+  },
+  {
     "date": "2026-12-31",
     "status": "qa_failed",
     "title": "손끝 콕 대신 팔에 삑? 혈당 검색 터진 이유",
