@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-02",
+    "status": "qa_failed",
+    "title": "새해 첫날부터 방구석 감독 출근? 스완지 대 찰턴",
+    "overall": 59,
+    "qa_attempts": 3,
+    "thumbnail": "runs/2027-01-02/thumbnail.jpg",
+    "youtube_url": null,
+    "upload_status": "skipped",
+    "duration": 36.49
+  },
+  {
     "date": "2027-01-01",
     "status": "success",
     "title": "치지직 vs SOOP, 방송판 한판 붙었다",

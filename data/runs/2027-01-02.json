@@ -1,0 +1,481 @@
+{
+  "date": "2027-01-02",
+  "status": "qa_failed",
+  "started_at": "2027-01-02T01:09:41+09:00",
+  "llm_provider": "claude_cli",
+  "stages": [
+    {
+      "name": "marketer",
+      "label": "마케터",
+      "status": "done",
+      "started_at": "2027-01-02T01:09:41+09:00",
+      "note": "",
+      "seconds": 27.9
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2027-01-02T01:10:09+09:00",
+      "note": "",
+      "seconds": 13.9
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2027-01-02T01:10:23+09:00",
+      "note": "",
+      "seconds": 22.7
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2027-01-02T01:10:45+09:00",
+      "note": "",
+      "seconds": 24.2
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2027-01-02T01:11:09+09:00",
+      "note": "1차",
+      "seconds": 17.7
+    },
+    {
+      "name": "planner",
+      "label": "기획자",
+      "status": "done",
+      "started_at": "2027-01-02T01:11:27+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 16.6
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2027-01-02T01:11:44+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 52.3
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2027-01-02T01:12:36+09:00",
+      "note": "QA 1차 피드백 반영",
+      "seconds": 21.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2027-01-02T01:12:58+09:00",
+      "note": "2차",
+      "seconds": 13.2
+    },
+    {
+      "name": "producer",
+      "label": "제작자",
+      "status": "done",
+      "started_at": "2027-01-02T01:13:11+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 151.2
+    },
+    {
+      "name": "effector",
+      "label": "이펙터",
+      "status": "done",
+      "started_at": "2027-01-02T01:15:42+09:00",
+      "note": "QA 2차 피드백 반영",
+      "seconds": 18.6
+    },
+    {
+      "name": "qa",
+      "label": "QA",
+      "status": "done",
+      "started_at": "2027-01-02T01:16:01+09:00",
+      "note": "3차",
+      "seconds": 13.4
+    }
+  ],
+  "qa": [
+    {
+      "attempt": 1,
+      "scores": {
+        "fun": 48,
+        "hook": 55,
+        "clarity": 45,
+        "visual": 78,
+        "subtitle": 85,
+        "safety": 60
+      },
+      "overall": 59,
+      "pass": false,
+      "issues": [
+        "[clarity] '프레이르 알렉산데르손'이 누구인지, 스완지·찰턴과 무슨 관계인지 설명이 없음. 시청자는 왜 이 사람 말이 나오는지 알 수 없어 핵심 반전이 끊김",
+        "[safety·확인 필요] 실존 인물의 발언('자기 연민할 때가 아니다. 다음 시험을 준비해야 한다')을 직접 인용하는데 기획서에 출처, 발언 시점, 상황이 없음. 알렉산데르손과 이 경기의 연관성도 확인 필요. 동명 뉴스나 다른 팀 경기 발언이 섞였다면 허위 인용이 됨",
+        "[fun] 2~3번 장면은 '검색량이 튀었다, 전적·라인업을 찾는다'는 검색 트렌드 설명이라 경기 정보도 웃음도 없음. 중반 이탈 위험이 큼",
+        "[fun] '왜 내가 혼나?' 드립은 발언의 맥락이 없어 힘이 약함",
+        "[hook] '검색한 당신, 진짜다'는 실제로 검색하지 않은 대다수 쇼츠 시청자에게 남 얘기로 들림. 0.6초 화면에도 축구나 두 팀을 알 수 있는 단서가 없음(놀란 고양이와 폭죽뿐)",
+        "[시의성·확인 필요] '새해 첫날', '지금 검색량이 튀었다', 승부 예측 질문은 경기 전에만 유효함. 업로드 시점에 경기가 이미 시작했거나 끝났다면 예측 유도가 어색해짐",
+        "[visual] 마지막 장면의 붉은 여우는 찰턴을 상징하는 캐릭터로 알아보기 어려움. 펭귄 장면은 머리띠와 붉은 천이 부리 아래에 겹쳐 입가리개처럼 보이고, 감독 강아지의 전술판은 축구 전술판보다 장난감 자석판에 가까움 (경미)"
+      ],
+      "retry_target": "planner",
+      "feedback": "1) 알렉산데르손 발언의 원문 출처, 날짜, 상황을 먼저 확인하세요. 이 경기와 관련이 확인되지 않으면 인용과 제목의 '이 한마디'를 통째로 빼세요. 관련이 있으면 '○○팀 감독(직책) 알렉산데르손이 △△ 뒤에 한 말'처럼 누가, 언제, 왜 했는지 한 문장으로 붙이세요. 2) 첫 문장은 검색 여부와 상관없이 누구나 걸리게 바꾸세요. 예: '새해 첫날부터 축구 보다가 혼난 사람?' (발언이 확인된 경우). 첫 화면에는 축구공이나 백조처럼 축구 단서를 넣으세요. 3) 2~3번의 검색량 설명은 한 문장으로 줄이고, 확인된 순위·최근 전적·관전 포인트 하나를 넣은 뒤 거기에 드립을 붙이세요. 4) 업로드가 경기 시작 이후라면 승부 예측 대신 경기 결과 기반으로 다시 구성하세요. 5) 마지막 장면의 여우는 붉은 유니폼을 입은 다른 상징 캐릭터로 바꾸는 것을 검토하세요(구단 로고는 사용하지 말 것). 자막 크기와 위치는 지금대로 유지해도 됩니다."
+    },
+    {
+      "attempt": 2,
+      "scores": {
+        "fun": 56,
+        "hook": 70,
+        "clarity": 76,
+        "visual": 45,
+        "subtitle": 70,
+        "safety": 82
+      },
+      "overall": 65,
+      "pass": false,
+      "issues": [
+        "85% 지점(6번 장면, 선택 유도)이 캐릭터와 경기장 없이 초록 그라데이션만 있는 placeholder 이미지입니다. 댓글 참여를 끌어내야 할 마지막 장면이라 미완성 영상으로 보이며, 업로드 불가 사유입니다.",
+        "6번 장면은 화면 상단 박스와 중앙에 '너의 선택'이 두 번 겹쳐 나와 placeholder 티가 더 납니다.",
+        "6번 장면 자막이 '승 찰턴 승'처럼 끊겨, 그 화면만 보면 무슨 선택지인지 알기 어렵습니다.",
+        "3번 장면은 하단 자막이 강아지가 든 전술판을 가로질러 핵심 소품을 일부 가립니다.",
+        "55% 지점(4번 장면) 프레임에는 하단 자막이 없습니다. 자막 전환 순간인지 누락인지 확인 필요합니다.",
+        "1번 장면의 백조는 손 들기를 양 날개 펼치기로 표현했고 거위처럼 보여, 스완지를 상징하는 백조라는 느낌이 약합니다(경미).",
+        "대본의 중반부가 '라인업, 상대 전적, 검색량' 나열에 가깝고 반전이 약합니다. '월급은 없어요', '뛰는 건 검색량뿐' 외에는 웃음 포인트가 적습니다.",
+        "'새해 첫날' 표현은 업로드 날짜에 따라 어긋날 수 있습니다. 작업 폴더는 2027-01-02로 되어 있으니 게시 시점을 확인하세요.",
+        "경기 일정과 대회(챔피언십 스완지 대 찰턴), 검색량 급증은 확인 필요합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) 6번 장면 이미지를 반드시 다시 생성하세요. 백조와 빨간 민무늬 유니폼의 불독이 축구공을 사이에 두고 조명 켜진 경기장에서 코를 맞대는 구도이며, 엠블럼과 글자는 넣지 않습니다. 생성에 실패하면 다른 생성기로 재시도하고 placeholder 상태로는 내보내지 마세요. 2) 재렌더 후 2번과 5번 장면 이미지도 직접 확인하세요. 이번 QA 프레임에는 포함되지 않았습니다. 3) 자막 위치를 조금 아래로 내려 전술판 같은 핵심 피사체를 가리지 않게 하고, 4번 장면 자막이 정상 표시되는지 확인하세요. 4) 선택지는 '스완지 승 / 무승부 / 찰턴 승'이 한 화면에 함께 보이면 좋습니다. 5) 업로드 전에 경기 일정과 게시 날짜를 확인하고, 1월 1일이 지나 게시한다면 '새해 첫날' 문구를 수정하세요."
+    },
+    {
+      "attempt": 3,
+      "scores": {
+        "fun": 60,
+        "hook": 55,
+        "clarity": 70,
+        "visual": 20,
+        "subtitle": 68,
+        "safety": 82
+      },
+      "overall": 59,
+      "pass": false,
+      "issues": [
+        "6개 장면 중 3개가 placeholder 이미지입니다(자동 측정 기준). 확인한 프레임 중 55% 지점('무급 취업')과 85% 지점('너의 선택')은 그림 없이 그라데이션 배경과 글자만 나옵니다. 마지막 투표 장면까지 비어 있어 업로드할 수 없는 수준입니다.",
+        "첫 프레임 우하단에 'pollinations.ai' 워터마크가 보입니다.",
+        "장면 1이 기획과 다릅니다. 파티 모자, 호루라기, 축구공, 번쩍 든 날개가 보이지 않아 '감독 된 사람, 손!'이라는 훅이 그림으로 전달되지 않습니다. 새 머리에는 깃털 뭉치가 어색하게 솟아 있고, 오른쪽에는 정체가 불분명한 형체가 있습니다.",
+        "장면 3이 기획과 일부 다릅니다. 전술판과 자석이 없고 초록 벽만 보여 '베스트 일레븐 완성'이라는 드립이 살지 않습니다. 축구 감독이라는 느낌도 약합니다.",
+        "placeholder 장면에서는 같은 문구('무급 취업', '너의 선택')가 상단 라벨과 화면 중앙에 중복 표시되고, 85% 지점에서는 내레이션 자막까지 겹쳐 세 줄이 됩니다.",
+        "85% 지점 자막이 '승 찰턴 승'으로 끊겨, 그 화면만 보면 선택지를 바로 이해하기 어렵습니다.",
+        "확인 필요: 스완지 대 찰턴의 경기 일시와 '지금 검색이 튀었다'는 표현이 업로드 시점에도 맞는지 확인해야 합니다. 작업 폴더 날짜는 2027-01-02인데 대본은 '새해 첫날'을 전제로 합니다."
+      ],
+      "retry_target": "producer",
+      "feedback": "1) placeholder 3장면을 모두 실제 이미지로 다시 생성하세요. 생성이 실패하면 재시도하거나 다른 생성기를 쓰고, placeholder가 하나라도 남으면 렌더링하지 마세요. 2) 워터마크가 없는 생성 설정이나 생성기를 사용하세요. 3) 장면 1은 소파에 앉아 한쪽 날개를 번쩍 든 백조, 목에 건 호루라기, 옆의 축구공이 분명히 보이게 다시 만드세요. 4) 장면 3은 빨강·흰색 자석이 붙은 전술판이 강아지 옆에 크게 보이게 하세요. 5) 장면 6은 백조와 불독이 마주 보고 가운데 공이 있는 대결 구도를 반드시 확보하세요. 참고(편집·기획): 선택지 자막은 '스완지 승 / 찰턴 승 / 무승부' 단위로 끊고, 업로드가 1월 1일을 넘기거나 경기 이후가 되면 '새해 첫날'과 예측 투표 문구를 수정해야 합니다."
+    }
+  ],
+  "marketer": {
+    "summary": "유럽 AI 해킹발 '현금 대란'이 압도적 1위이고, 새해 연예 화제(가요대제전·열애 12주년)와 해외축구 경기 검색, 데이터센터 전력 이슈가 뒤를 잇는 하루",
+    "topics": [
+      {
+        "rank": 1,
+        "keyword": "현금",
+        "traffic": "50000+",
+        "traffic_num": 50000,
+        "news": [
+          "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+          "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
+          "유럽 덮친 사이버 공격…이탈리아선 피해 10배 이상 급증"
+        ],
+        "topic": "AI 해킹에 멈춘 유럽, 지갑에 현금이 없다면 벌어지는 일",
+        "why_now": "사이버 공격으로 유럽에서 주유, 은행, 관공서 업무, 여권 신청, 계좌 개설이 막혔고 이탈리아는 피해가 10배 이상 급증했다는 보도",
+        "angle": "'카드만 들고 다니는 나'의 하루 상황극. 주유소, 은행, 관공서에서 차례로 막히다가 서랍 속 비상금이 주인공이 되는 반전. 마지막에 '당신 지갑엔 지금 얼마 있나요?'로 댓글 유도",
+        "target": "간편결제를 주로 쓰는 20~40대",
+        "fun_score": 9,
+        "risk": "high",
+        "risk_note": "실제 진행 중인 사이버 범죄 사건. 해킹 수법 묘사, 국내에도 곧 닥친다는 식의 공포 조장, 확인되지 않은 배후 추측은 피할 것"
+      },
+      {
+        "rank": 2,
+        "keyword": "임세령",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "news": [
+          "이정재·임세령, 공개 열애 12주년…지인들과 새해 맞이",
+          "공개 열애 12주년…이정재·임세령, 장동건·고소영 부부와 '포착'",
+          "고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다!"
+        ],
+        "topic": "공개 열애 12주년, 새해에 다시 포착된 '황금 인맥' 모임",
+        "why_now": "이정재·임세령이 공개 열애 12주년을 맞았고, 장동건·고소영 부부, GD, 대성 등과의 새해 모임이 보도됨",
+        "angle": "'12년이면 강산도 변하고도 남는 시간' 콘셉트의 숫자 정리. 새해 모임 라인업을 이름 자막으로 소개하는 '연말 시상식급 송년·신년회' 드립",
+        "target": "연예 뉴스를 즐겨 보는 30~50대",
+        "fun_score": 6,
+        "risk": "high",
+        "risk_note": "실존 인물의 사생활. 결혼설, 과거사, 재산, 가족 이야기는 다루지 말고 보도된 내용만 사용. 파파라치성 사진 무단 사용 금지"
+      },
+      {
+        "rank": 3,
+        "keyword": "스완지 시티 대 찰턴",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [
+          "Swansea City v Charlton Athletic: Championship stats & head-to-head",
+          "Preview: Swansea City vs Charlton Athletic - prediction, team news, lineups",
+          "Freyr Alexandersson | We cannot feel sorry for ourselves, we have to ready ourselves for the next test"
+        ],
+        "topic": "스완지 대 찰턴, 경기 전 30초 관전 포인트",
+        "why_now": "잉글랜드 챔피언십 스완지 시티와 찰턴의 경기를 앞두고 전적, 라인업, 예측 기사가 나옴",
+        "angle": "'새벽에 이 경기를 챙겨 보는 당신은 진짜' 드립으로 시작해 스완지 쪽의 '자기 연민할 때가 아니다, 다음 시험을 준비해야 한다'는 발언을 시험 기간 밈으로 연결",
+        "target": "해외축구 팬 10~30대 남성",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "제목만으로는 결과를 알 수 없으므로 업로드 전 경기 진행 여부와 스코어 확인 필요. 경기 영상은 저작권 주의"
+      },
+      {
+        "rank": 4,
+        "keyword": "대한민국 행정안전부",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "news": [],
+        "topic": "지금 갑자기 '행정안전부'를 검색하는 이유 확인하기",
+        "why_now": "관련 뉴스 제목이 없어 급상승 이유를 확인할 수 없음",
+        "angle": "제작 보류 권장. 원인이 확인되면 '오늘 다들 행안부를 찾은 이유' 30초 정리 형식으로 제작",
+        "target": "전 연령",
+        "fun_score": 2,
+        "risk": "medium",
+        "risk_note": "정부 기관 관련이라 재난, 사고, 정책 논란과 연결될 수 있음. 원인 확인 전에는 추측성 제작 금지"
+      },
+      {
+        "rank": 5,
+        "keyword": "브리스틀 시티 대 웨스트 햄",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "news": [
+          "Bristol City v West Ham United: Championship stats & head-to-head",
+          "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+          "Preview: Bristol City vs West Ham United - prediction, team news, lineups"
+        ],
+        "topic": "챔피언십에서 만난 웨스트햄, 브리스틀 원정 관전 포인트",
+        "why_now": "챔피언십 브리스틀 시티와 웨스트햄의 경기를 앞두고 전적, 라인업, 예측, 라이브 기사가 나옴",
+        "angle": "'웨스트햄이 왜 챔피언십에서 나와?'라는 오랜만에 축구 본 사람의 리액션 상황극으로 시작해 관전 포인트 정리",
+        "target": "프리미어리그를 보던 해외축구 팬",
+        "fun_score": 6,
+        "risk": "low",
+        "risk_note": "업로드 시점의 경기 결과 확인 필요. 구단 엠블럼과 중계 화면은 저작권 주의"
+      },
+      {
+        "rank": 6,
+        "keyword": "챔피언십",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [],
+        "topic": "챔피언십 경기 몰린 날, 팬의 멀티뷰 상황극",
+        "why_now": "직접 관련 뉴스는 없음. 같은 목록의 스완지·찰턴, 브리스틀·웨스트햄 경기 검색과 연관된 것으로 추정",
+        "angle": "화면 여러 개를 켜 놓고 '우승 대회 아니고 리그 이름입니다'라며 헷갈리는 친구에게 설명할 틈도 없이 골 알림에 휘둘리는 상황극",
+        "target": "해외축구 입문자와 팬",
+        "fun_score": 4,
+        "risk": "low",
+        "risk_note": "검색 이유가 추정이므로 다른 종목의 '챔피언십' 이슈인지 확인 필요"
+      },
+      {
+        "rank": 7,
+        "keyword": "네옴 sc 대 알아흘리 사우디",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "NEOM vs Al Ahli: Saudi Pro League stats & head-to-head",
+          "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+          "NEOM vs Al-Ahli Prediction: Expecting A Close Game Here"
+        ],
+        "topic": "알아흘리 겹악재, 멘디 부상에 토니 출전 정지",
+        "why_now": "네옴 SC전을 앞두고 알아흘리의 멘디 부상과 토니 출전 정지가 보도됨",
+        "angle": "게임 스쿼드 화면처럼 두 선수 카드에 '부상', '정지' 도장이 찍히는 연출. '감독님 지금 표정' 드립 후 승부 예측 댓글 유도",
+        "target": "해외축구 팬, 축구 게임 유저",
+        "fun_score": 5,
+        "risk": "low",
+        "risk_note": "선수 부상은 조롱하지 말 것. 업로드 전 경기 결과 확인"
+      },
+      {
+        "rank": 8,
+        "keyword": "도심",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "Only 221,000 housing units to be built in the metropolitan area…47,000 units short of the target"
+        ],
+        "topic": "수도권 주택 22만 1천 가구, 목표보다 4만 7천 가구 부족",
+        "why_now": "수도권 주택 공급이 22만 1천 가구에 그쳐 목표에 4만 7천 가구 모자란다는 보도. 검색어 '도심'과의 직접 연결은 불확실",
+        "angle": "의자 뺏기 게임으로 4만 7천 가구의 빈자리를 시각화. '내 집은 어디에' 상황극",
+        "target": "내 집 마련에 관심 있는 20~40대",
+        "fun_score": 5,
+        "risk": "medium",
+        "risk_note": "부동산 정책은 정치적 논쟁 소지가 있음. 특정 정부나 정당 평가, 집값 전망은 피하고 원문에서 기간과 수치를 확인할 것"
+      },
+      {
+        "rank": 9,
+        "keyword": "김신영",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "\"한번 별은 영원한 별\"…아이들 소연X이상미, 'MBC 가요대제전' 손편지 감동",
+          "[스경X이슈] 김신영, ‘짧은 치마’ 소연 배려한 기민한 ‘매너손’…누리꾼 반응 폭발",
+          "악플러 정면돌파..전소연, '표절의혹' 익스 이상미와 '합동' 듀엣 [2026 MBC 가요대제전]"
+        ],
+        "topic": "가요대제전에서 화제 된 김신영의 '매너손'",
+        "why_now": "MBC 가요대제전에서 김신영이 짧은 치마를 입은 소연을 배려한 손동작에 누리꾼 반응이 폭발했다는 보도",
+        "angle": "'센스 만렙 선배' 콘셉트. 0.5초의 배려를 슬로모션식 일러스트로 재현하고 '회사에 이런 선배 있으면' 상황극으로 확장",
+        "target": "방송·아이돌에 관심 있는 10~40대",
+        "fun_score": 8,
+        "risk": "medium",
+        "risk_note": "신체나 의상을 부각하지 말고 배려에 초점. 표절 의혹과 악플 이야기는 제외. 방송 화면 무단 사용 금지"
+      },
+      {
+        "rank": 10,
+        "keyword": "ai 데이터 센터",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "news": [
+          "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+          "전력 부족에 ‘자가 발전’ 나선 빅테크…달라지는 전력주 지형도",
+          "[AI 고속도로] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까"
+        ],
+        "topic": "데이터센터가 신청한 전기 12GW, 대체 얼마나 큰 걸까",
+        "why_now": "데이터센터 전력 신청이 12GW에 달하고 빅테크가 전력 부족으로 자가 발전에 나섰으며, 정부가 외국인 투자 가이드북을 발간했다는 보도",
+        "angle": "AI를 '전기 먹방 유튜버'로 의인화. 12GW를 대형 원전 설비용량 약 1~1.4GW 기준 9~12기 분량으로 환산해 보여주고 '내 질문 하나도 밥값이었어?'로 마무리",
+        "target": "AI를 쓰는 직장인·학생, 주식에 관심 있는 30~40대",
+        "fun_score": 7,
+        "risk": "low",
+        "risk_note": "12GW는 신청량이며 실제 공급·사용량이 아님을 명시. 전력 관련 종목 추천은 금지"
+      }
+    ],
+    "trend_count": 10,
+    "excluded": []
+  },
+  "selected_attempt": 2,
+  "plan": {
+    "chosen_rank": 3,
+    "reason": "뉴스 근거가 있는 후보 중 검색량이 가장 높습니다(1000+). 행정안전부는 급상승 이유를 알 수 없고, 브리스틀 대 웨스트햄은 검색량이 500+입니다. 알렉산데르손 발언은 원문 출처, 날짜, 상황, 이 경기와의 관련성을 확인하지 못해 인용과 '이 한마디'를 모두 뺐습니다. 순위와 최근 전적 수치도 보고서에 없어 넣지 않았고, 관전 포인트는 프리뷰 제목에 있는 선발 라인업으로 잡았습니다. 경기 시작 시각과 결과는 확인하지 못해 경기 전 기준으로 구성했습니다. 업로드 전에 반드시 확인하고, 이미 시작했거나 끝났다면 예측 장면을 결과 기반으로 바꿔야 합니다.",
+    "title": "새해 첫날부터 방구석 감독 출근? 스완지 대 찰턴",
+    "hook": "새해 첫날부터 방구석 감독 된 사람, 손!",
+    "bgm_mood": "hype",
+    "style": "vibrant 3D cartoon, cute expressive characters, soft cinematic lighting, high detail",
+    "scenes": [
+      {
+        "id": 1,
+        "narration": "새해 첫날부터 방구석 감독 된 사람, 손!",
+        "on_screen_text": "감독님 손",
+        "image_prompt": "A cute white swan wearing a party hat and a coach whistle, sitting on a cozy sofa and raising one wing high, a large soccer ball beside it, fireworks outside the window"
+      },
+      {
+        "id": 2,
+        "narration": "지금 잉글랜드 챔피언십 스완지 시티 대 찰턴, 검색이 확 튀었어요.",
+        "on_screen_text": "검색 폭발",
+        "image_prompt": "A giant cartoon magnifying glass bursting with sparks above a soccer ball on a bright green pitch"
+      },
+      {
+        "id": 3,
+        "narration": "관전 포인트는 선발 라인업. 근데 내 머릿속 베스트 일레븐은 벌써 완성.",
+        "on_screen_text": "이미 완성",
+        "image_prompt": "A smug cartoon puppy dressed as a soccer coach, proudly presenting a green tactics board covered with colorful round magnets"
+      },
+      {
+        "id": 4,
+        "narration": "상대 전적까지 뒤지면 전력분석관 취업 완료. 월급은 없어요.",
+        "on_screen_text": "무급 취업",
+        "image_prompt": "A tired cartoon owl wearing glasses, buried under stacks of blank paper, holding an empty open wallet, a soccer ball on the desk"
+      },
+      {
+        "id": 5,
+        "narration": "아니 새해 목표는 운동이라면서요. 지금 뛰는 건 검색량뿐.",
+        "on_screen_text": "운동 어디감",
+        "image_prompt": "A chubby cartoon hamster in pajamas lounging on a sofa with a smartphone, dusty sneakers and a soccer ball on the floor"
+      },
+      {
+        "id": 6,
+        "narration": "자, 골라요. 스완지 승, 찰턴 승, 아니면 무승부. 틀리면 벤치행!",
+        "on_screen_text": "너의 선택",
+        "image_prompt": "A white swan and a cheerful bulldog in a plain solid red jersey facing off nose to nose over a soccer ball in a floodlit stadium"
+      }
+    ],
+    "description": "새해 첫날부터 전원 감독 모드, 스완지 시티 대 찰턴!\n당신의 예측은? #스완지시티 #찰턴 #챔피언십",
+    "tags": [
+      "스완지시티",
+      "찰턴",
+      "챔피언십",
+      "잉글랜드축구",
+      "해외축구",
+      "승부예측",
+      "축구쇼츠"
+    ],
+    "comment_question": "스완지 승, 찰턴 승, 무승부 중 어디에 거실래요? 틀린 감독님은 댓글로 사퇴 선언 부탁드립니다."
+  },
+  "production": {
+    "image_providers": {
+      "cloudflare": 4,
+      "pollinations": 1,
+      "placeholder": 1
+    }
+  },
+  "effects": {
+    "duration": 36.49,
+    "tts_provider": "edge",
+    "voice": "ko-KR-SunHiNeural",
+    "bgm": "Hyperfun",
+    "bgm_mood": "hype",
+    "bgm_credit": "Music: \"Hyperfun\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  },
+  "storyboard": [
+    {
+      "id": 1,
+      "narration": "새해 첫날부터 방구석 감독 된 사람, 손!",
+      "on_screen_text": "감독님 손",
+      "image": "runs/2027-01-02/scene_01.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 2,
+      "narration": "지금 잉글랜드 챔피언십 스완지 시티 대 찰턴, 검색이 확 튀었어요.",
+      "on_screen_text": "검색 폭발",
+      "image": "runs/2027-01-02/scene_02.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 3,
+      "narration": "관전 포인트는 선발 라인업. 근데 내 머릿속 베스트 일레븐은 벌써 완성.",
+      "on_screen_text": "이미 완성",
+      "image": "runs/2027-01-02/scene_03.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 4,
+      "narration": "상대 전적까지 뒤지면 전력분석관 취업 완료. 월급은 없어요.",
+      "on_screen_text": "무급 취업",
+      "image": "runs/2027-01-02/scene_04.jpg",
+      "provider": "cloudflare"
+    },
+    {
+      "id": 5,
+      "narration": "아니 새해 목표는 운동이라면서요. 지금 뛰는 건 검색량뿐.",
+      "on_screen_text": "운동 어디감",
+      "image": "runs/2027-01-02/scene_05.jpg",
+      "provider": "pollinations"
+    },
+    {
+      "id": 6,
+      "narration": "자, 골라요. 스완지 승, 찰턴 승, 아니면 무승부. 틀리면 벤치행!",
+      "on_screen_text": "너의 선택",
+      "image": "runs/2027-01-02/scene_06.jpg",
+      "provider": "placeholder"
+    }
+  ],
+  "thumbnail": "runs/2027-01-02/thumbnail.jpg",
+  "video_file": "videos/2027-01-02.mp4",
+  "upload": {
+    "status": "skipped",
+    "reason": "QA 불합격"
+  },
+  "finished_at": "2027-01-02T01:16:14+09:00"
+}
